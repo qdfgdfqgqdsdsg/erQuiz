@@ -1,0 +1,1838 @@
+{
+  "titre": "Théorie des organisations",
+  "questions": [
+    {
+      "question": "Quels sont les deux sens du mot « organisation » ? Donnez un exemple de chacun.",
+      "choix": [
+        "Une association à but non lucratif (« une ONG ») ou une entreprise commerciale (« un groupe du CAC 40 »)",
+        "Un lieu de travail (« le siège de l'entreprise ») ou un règlement interne (« le règlement intérieur »)",
+        "L'action d'organiser (« organisation d'une fête ») ou un ensemble d'éléments organisés (« une entreprise »)",
+        "Une hiérarchie (« l'organigramme de la société ») ou un métier (« le métier d'organisateur »)"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète : L'action d'organiser (« l'organisation d'une fête ») ou un ensemble d'éléments organisés (« une entreprise est une organisation »)"
+    },
+    {
+      "question": "Qu'est-ce que le phénomène organisationnel ?",
+      "choix": [
+        "L'organisation répond au problème de la rareté : dès que les ressources manquent, il faut organiser leur répartition",
+        "L'organisation répond au problème de l'autorité : dès qu'il y a un chef, il faut organiser la hiérarchie",
+        "L'organisation répond au problème de la concurrence : dès qu'un marché existe, il faut organiser la production",
+        "L'organisation répond au problème de l'action collective : un individu seul ne peut mener certaines activités à bien"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète : L'organisation répond au problème de l'action collective : dès qu'un individu seul ne peut mener une activité à bien, se pose le problème de l'organisation. Dorion, 2017."
+    },
+    {
+      "question": "Comment définit-on une organisation ? (Robbins, 1987)",
+      "choix": [
+        "Un groupement de personnes qui produisent des biens et des services pour les vendre sur un marché dans le but de réaliser un profit",
+        "Des moyens structurés formant une unité de coordination aux frontières identifiables, en continu, pour des objectifs partagés",
+        "Une structure hiérarchique dirigée par un propriétaire qui répartit les tâches entre ses subordonnés selon leurs compétences",
+        "Un ensemble de règles et de procédures écrites qui encadrent le travail des salariés et définissent leurs droits et leurs devoirs"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète : Un ensemble de moyens structurés, formant une unité de coordination aux frontières identifiables, fonctionnant en continu pour des objectifs partagés par ses membres"
+    },
+    {
+      "question": "Quelles sont les 5 caractéristiques d'une organisation ?",
+      "choix": [
+        "Un patrimoine (ressources matérielles et immatérielles)",
+        "Une cotation en Bourse",
+        "Un système de coordination",
+        "Une raison d'être (une vocation)",
+        "Des membres participants",
+        "Une ouverture vers l'extérieur (approvisionnement, débouchés, règles)"
+      ],
+      "reponse": [
+        "Un patrimoine (ressources matérielles et immatérielles)",
+        "Un système de coordination",
+        "Une raison d'être (une vocation)",
+        "Des membres participants",
+        "Une ouverture vers l'extérieur (approvisionnement, débouchés, règles)"
+      ]
+    },
+    {
+      "question": "Quelle est la structure du cours de théorie des organisations ?",
+      "choix": [
+        "Relations humaines, école classique, approche moderne, puis contingence (« adapter l'organisation »)",
+        "Contingence, école classique, relations humaines, puis bureaucratie (« l'organisation par la loi »)",
+        "École classique, relations humaines, contingence, puis approche moderne (« l'organisation flexible »)",
+        "École classique, contingence, leadership, puis relations humaines (« l'organisation par la motivation »)"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Qui est Frederick Winslow Taylor et quelle est son obsession ?",
+      "choix": [
+        "Industriel américain (1863-1947), père de la production de masse, obsédé par la baisse du prix des automobiles",
+        "Sociologue allemand (1864-1920), père de la bureaucratie, obsédé par la légitimité du pouvoir dans les organisations",
+        "Ingénieur français (1841-1925), père de l'administration, obsédé par la formation des dirigeants au management",
+        "Ingénieur américain (1856-1915), père de l'OST, obsédé par l'augmentation de la productivité des ouvriers"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Qu'est-ce que les « time studies » de Taylor et que cherche-t-il avec le « One Best Way » ?",
+      "choix": [
+        "Observer le comportement des ouvriers en petits groupes pour comprendre comment le groupe influence la productivité de chacun",
+        "Comparer les méthodes de plusieurs usines pour adapter la structure de chacune à son environnement et à sa taille",
+        "Mesurer l'effet des conditions physiques de travail (éclairage, pauses) sur la productivité des ouvriers dans l'usine",
+        "Chronométrer chaque mouvement de l'ouvrier pour définir le geste optimal, la meilleure méthode unique pour réaliser une tâche"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Quels sont les trois postulats de Taylor ?",
+      "choix": [
+        "Les ouvriers cherchent avant tout la reconnaissance du groupe",
+        "Un manager doit adapter son style à la situation",
+        "Les gens sont motivés uniquement par l'argent",
+        "Les méthodes de travail sont inefficaces",
+        "Les structures informelles contrôlent les individus",
+        "Les ouvriers flânent systématiquement"
+      ],
+      "reponse": [
+        "Les gens sont motivés uniquement par l'argent",
+        "Les méthodes de travail sont inefficaces",
+        "Les ouvriers flânent systématiquement"
+      ]
+    },
+    {
+      "question": "Pourquoi Taylor veut-il rompre avec l'« organisation traditionnelle » ?",
+      "choix": [
+        "Ouvriers trop encadrés par des syndicats qui limitent les cadences, salaires trop élevés, aucune sélection, dirigeants trop nombreux",
+        "Ouvriers sans salaire fixe qui travaillent à la tâche, horaires de travail trop longs, aucune sécurité, dirigeants peu autoritaires",
+        "Ouvriers peu qualifiés qui refusent la formation, machines trop anciennes, stocks mal gérés, dirigeants éloignés du terrain",
+        "Ouvriers non encadrés qui se forment seuls, temps inconnus, aucun contrôle, dirigeants aux qualifications disparates"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète : Ouvriers non encadrés qui se forment seuls et choisissent leurs tâches, temps de production inconnus, aucun contrôle, dirigeants aux qualifications disparates"
+    },
+    {
+      "question": "Pourquoi Taylor pense-t-il que les ouvriers « flânent » ? En quoi le salaire aux pièces y contribue-t-il ?",
+      "choix": [
+        "Les hommes sont rationnels et égoïstes : avec un salaire aux pièces, ils n'ont aucune incitation à accélérer leur rythme",
+        "Les hommes sont influencés par leur groupe : avec un salaire au rendement, ils se surveillent entre eux",
+        "Les hommes sont mal formés : avec un salaire aux pièces, ils ne savent pas comment augmenter leur production",
+        "Les hommes sont paresseux par nature : avec un salaire fixe, ils n'ont aucune raison de rester dans l'entreprise"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Quels sont les 5 principes de l'OST ?",
+      "choix": [
+        "Division du travail, autorité, discipline, unité de commandement, unité de direction",
+        "Étude du travail, sélection et formation, division du travail, salaire au rendement, contrôle",
+        "Étude du travail, polyvalence, rémunération fixe, autonomie, contrôle par le groupe",
+        "Prévoir, organiser, commander, coordonner et contrôler l'activité de l'entreprise"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète : Étude scientifique du travail, sélection et formation, division du travail, rémunération au rendement, contrôle"
+    },
+    {
+      "question": "En quoi consiste le principe de sélection et de formation scientifiques des ouvriers ?",
+      "choix": [
+        "Recruter des ouvriers polyvalents et les former à tous les postes de l'atelier, pour qu'ils puissent tourner (prémices de l'autonomie)",
+        "Recruter des hommes adaptés à chaque tâche et les former pour un travail de première qualité (prémices de la GRH)",
+        "Recruter selon les qualifications techniques et les former à l'ancienneté (prémices de la bureaucratie)",
+        "Recruter des ingénieurs pour concevoir les tâches et les former à l'encadrement des ouvriers (prémices du management)"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Quelle différence entre la division horizontale et la division verticale du travail chez Taylor ?",
+      "choix": [
+        "Horizontale : séparer concepteurs et exécutants ; verticale : parcellisation en tâches répétitives et spécialisées",
+        "Horizontale : rotation des ouvriers entre les postes ; verticale : promotion à l'ancienneté dans la hiérarchie",
+        "Horizontale : un seul supérieur par employé ; verticale : plusieurs contremaîtres pour un même ouvrier",
+        "Horizontale : tâches parcellisées, répétitives ; verticale : concepteurs séparés des exécutants (« aux bureaux de penser »)"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète : Horizontale : parcellisation en tâches répétitives et spécialisées ; verticale : séparer concepteurs et exécutants (« aux bureaux de penser, aux ateliers d'exécuter »)"
+    },
+    {
+      "question": "Quels gains Taylor attend-il de la division horizontale du travail ? Comment répond-il au problème de son acceptation par les ouvriers ?",
+      "choix": [
+        "Motivation et créativité accrues, meilleure ambiance de travail ; pour lui l'acceptation est un problème, qu'il faut régler par la négociation syndicale",
+        "Meilleure qualité des produits, moins d'accidents du travail ; pour lui l'acceptation passe par une prime, versée à tous les ouvriers",
+        "Habileté et dextérité accrues, gain de temps ; l'acceptation ne pose pas de problème, car les intérêts des deux parties sont les mêmes",
+        "Réduction des coûts de formation, baisse du nombre de contremaîtres ; pour lui l'acceptation s'obtient par la contrainte, car les intérêts divergent"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète : Habileté et dextérité accrues, temps non perdu à changer d'activité ; pour lui l'acceptation ne pose pas de problème, car les intérêts des deux parties sont les mêmes"
+    },
+    {
+      "question": "Comment fonctionne la rémunération au rendement selon Taylor ?",
+      "choix": [
+        "Un salaire fixe mensuel, au montant négocié avec les syndicats, avec une prime annuelle versée à tous les ouvriers",
+        "Un salaire au temps passé, au taux variable selon la demande, avec des primes décidées par les contremaîtres",
+        "Un salaire à l'ancienneté, au montant révisé chaque année, avec une retraite garantie au terme de la carrière",
+        "Un salaire à la pièce, au taux fixé scientifiquement, avec de fortes incitations monétaires au-delà des standards"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète : Un salaire à la pièce, au taux fixé scientifiquement (équitable, invariable), avec de fortes incitations monétaires au-delà des standards"
+    },
+    {
+      "question": "En quoi le « management fonctionnel » de Taylor rompt-il avec l'unité de commandement ?",
+      "choix": [
+        "Plusieurs contremaîtres contrôlent chaque geste (préparation, qualité, entretien) : l'ouvrier a plusieurs supérieurs",
+        "Un seul contremaître contrôle l'ensemble du travail de l'ouvrier : l'ouvrier n'a plus de supérieur direct dans l'atelier",
+        "Les ouvriers choisissent leur contremaître selon leur spécialité : le supérieur change à chaque nouvelle tâche",
+        "Les ingénieurs commandent directement les ouvriers, sans contremaîtres : la hiérarchie intermédiaire disparaît"
+      ],
+      "reponse": 0,
+      "explication": "Réponse complète : Plusieurs contremaîtres contrôlent chaque geste (préparation, mise en œuvre, qualité, entretien) : l'ouvrier a plusieurs supérieurs"
+    },
+    {
+      "question": "Comment le taylorisme a-t-il été introduit en France ?",
+      "choix": [
+        "Renault dès 1912 malgré les résistances (Michelin aussi), grèves en 1913-1914, puis après la 2nde Guerre mondiale",
+        "Chez Renault dès 1936 après le Front populaire, puis dans les années 1980 avec l'arrivée de la robotique",
+        "Chez Peugeot dès 1900 avec l'accord des syndicats, puis lors de la crise de 1929 avec le soutien de l'État",
+        "Chez Citroën dès 1925 sans aucune résistance, puis pendant la 1ère Guerre mondiale avec le recours aux femmes"
+      ],
+      "reponse": 0,
+      "explication": "Réponse complète : Chez Renault dès 1912 malgré les résistances (Michelin chronomètre aussi), avec de larges grèves en 1913-1914, puis après la 2nde Guerre mondiale"
+    },
+    {
+      "question": "Quels sont les apports du taylorisme ?",
+      "choix": [
+        "Spécialisation des tâches et élimination des mouvements inutiles",
+        "Autonomie et initiative des ouvriers dans l'atelier",
+        "Objectivité scientifique (choix des méthodes, des hommes, des standards)",
+        "Séparation de la planification et des opérations",
+        "Prise en compte des groupes informels dans l'usine",
+        "Rémunération incitative des travailleurs"
+      ],
+      "reponse": [
+        "Spécialisation des tâches et élimination des mouvements inutiles",
+        "Objectivité scientifique (choix des méthodes, des hommes, des standards)",
+        "Séparation de la planification et des opérations",
+        "Rémunération incitative des travailleurs"
+      ]
+    },
+    {
+      "question": "Quelles sont les critiques adressées au taylorisme ? Donnez un exemple.",
+      "choix": [
+        "Vision trop coûteuse du travail (salaires élevés, formation longue), ouvriers trop qualifiés (ex. la Ford T)",
+        "Vision trop optimiste de l'humain (autonomie excessive, groupe seul moteur), travailleurs trop libres (ex. les ateliers à la japonaise)",
+        "Vision trop complexe de l'organisation (trop de niveaux, trop de règles), managers trop nombreux (ex. l'organigramme de Fayol)",
+        "Vision appauvrie (autonomie supprimée, argent seul moteur), travailleurs traités comme des machines (ex. Les Temps modernes)"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète : Vision appauvrie de l'humain (autonomie supprimée, argent seul moteur), travailleurs traités comme des machines (ex. « Les Temps modernes », Chaplin, 1936)"
+    },
+    {
+      "question": "Pourquoi les expériences de Taylor sont-elles discutables ?",
+      "choix": [
+        "Choix arbitraires (qu'est-ce que le travail ? qui est chronométré ? dans quelles conditions ?), donc standardisation discutable",
+        "Les expériences n'ont jamais été publiées, ce qui empêche de vérifier les chiffres de gains de productivité",
+        "Les expériences ont été menées sur un trop petit échantillon d'usines, ce qui empêche de généraliser les résultats à l'industrie",
+        "Les expériences ont été financées par les actionnaires, ce qui rend les conclusions favorables aux détenteurs de capitaux"
+      ],
+      "reponse": 0,
+      "explication": "Réponse complète : Les calculs reposent sur des choix arbitraires : qu'est-ce qui constitue le travail ? Qui est chronométré ? Dans quelles conditions ? D'où un problème de standardisation du travail humain"
+    },
+    {
+      "question": "Qui est Henry Ford et en quoi est-il un « continuateur de Taylor » ?",
+      "choix": [
+        "Ingénieur américain (1856-1915), fondateur de la Midvale Steel Company (1878), il applique le chronométrage à la gestion des ateliers",
+        "Industriel américain (1863-1947), fondateur de Ford Motor Company (1903) : il applique l'OST à la production de masse",
+        "Ingénieur français (1841-1925), fondateur d'une compagnie minière (1888), il applique l'administration à la production de masse",
+        "Ingénieur japonais, fondateur de Toyota (1937), il applique la méthode de Taylor à la production en petites séries"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète : Industriel américain (1863-1947), fondateur de Ford Motor Company (1903), il applique l'OST à la production de masse (parcellisation puis mécanisation par la chaîne)"
+    },
+    {
+      "question": "Ford a-t-il inventé la voiture ou la chaîne de montage ? Qu'a-t-il apporté ?",
+      "choix": [
+        "Oui : il a inventé la chaîne de montage mais pas la voiture ; la durée de production passe de 2 h 30 à 1 h",
+        "Oui : il a inventé la voiture en 1908 avec la Ford T et la chaîne de montage en 1913 ; la durée passe de 10 h à 2 h 30",
+        "Non : il a seulement racheté les brevets de Taylor ; la durée de production passe de 10 h à 5 h",
+        "Non : il a démocratisé la voiture et appliqué l'OST à la production de masse ; la durée de production passe de 10 h à 2 h 30"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Quelles sont les 3 innovations du fordisme ?",
+      "choix": [
+        "Chronométrage, salaire à la pièce, management fonctionnel",
+        "Travail à la chaîne, standardisation, « five dollars a day »",
+        "Division du travail, centralisation, organigramme hiérarchique",
+        "Juste-à-temps, absence de stock, production en petites séries"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Comment fonctionne le travail à la chaîne chez Ford ?",
+      "choix": [
+        "Division verticale accentuée et automatisation : les machines remplacent les ouvriers, le contremaître supervise le flux",
+        "Division horizontale accentuée et mécanisation : un convoyeur assure un flux continu, le produit circule et non l'ouvrier",
+        "Division horizontale atténuée et rotation : les ouvriers circulent d'un poste à l'autre, le produit reste sur place",
+        "Division du travail supprimée et polyvalence : chaque ouvrier assemble seul un véhicule entier sur son poste"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "En quoi consiste la standardisation chez Ford et quels effets a-t-elle ?",
+      "choix": [
+        "Grandes séries de pièces propres à chaque modèle : spécialisation des usines, forte différenciation (Ford T)",
+        "Petites séries de pièces variées : hausse des coûts unitaires, personnalisation, prix premium (Ford T)",
+        "Pièces fabriquées à la demande : stocks supprimés, flux tendu, réactivité au marché (Ford T)",
+        "Grandes séries de pièces interchangeables : baisse des coûts unitaires, économies d'échelle, prix compétitif (Ford T)"
+      ],
+      "reponse": 3,
+      "explication": "Adage de Ford : « tout client pourra choisir la couleur de sa voiture, pourvu qu'elle soit noire »."
+    },
+    {
+      "question": "Que signifie le « five dollars a day » (1914) et quelle est sa logique ?",
+      "choix": [
+        "Salaires presque doublés, pour fidéliser les ouvriers et leur permettre d'acheter les voitures : production de masse associée à une consommation de masse",
+        "Salaires maintenus mais primes de rendement ajoutées, pour stimuler les ouvriers et réduire les coûts : production de masse sans consommation de masse",
+        "Salaires réduits mais logement fourni, pour attirer les ouvriers pauvres : production de masse à bas coût",
+        "Salaires doublés mais temps de travail doublé, pour amortir les machines : production continue sans hausse du pouvoir d'achat"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Sur quels effets complémentaires repose la hausse de productivité fordiste ?",
+      "choix": [
+        "La baisse des prix de vente, la hausse des salaires et l'élévation des profits",
+        "La baisse des salaires, la hausse des prix de vente et la baisse des profits",
+        "La hausse des prix de vente, la baisse des stocks et la hausse des profits",
+        "La baisse des prix de vente, la hausse des stocks et la baisse des salaires"
+      ],
+      "reponse": 0,
+      "explication": "Ford a eu cette vision de l'action sur le pouvoir d'achat avant Keynes."
+    },
+    {
+      "question": "Qu'est-ce que le compromis salarial fordiste ?",
+      "choix": [
+        "Le refus de la rationalisation en échange d'un salaire élevé garantissant l'embauche de tous les ouvriers",
+        "L'acceptation de la participation aux décisions en échange d'un salaire variable lié aux résultats de l'entreprise",
+        "L'acceptation de la flexibilité en échange d'un emploi à vie garantissant la sécurité des ouvriers",
+        "L'acceptation de la rationalisation en échange d'un salaire stable garantissant une progression du niveau de vie"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Quelles sont les limites du fordisme ?",
+      "choix": [
+        "Prix trop élevés pour les consommateurs (Ford T luxueuse) et travail trop qualifié : complexe, stressant, chacun doit prendre des décisions",
+        "Manque de choix pour les consommateurs (Ford T noire) et travail déshumanisant, sans initiative ni vue sur le résultat final",
+        "Manque de débouchés pour les entreprises (marché saturé) et salaires trop bas : insuffisants pour acheter les voitures produites",
+        "Stocks excessifs et gaspillages (production à la demande) et trop de contrôle : chaque ouvrier est surveillé par plusieurs contremaîtres"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète : Manque de choix pour les consommateurs (Ford T noire) et travail déshumanisant : répétitif, aliénant, personne ne voit le résultat final ni n'a d'initiative"
+    },
+    {
+      "question": "Qu'est-ce que le toyotisme et pourquoi est-il né ?",
+      "choix": [
+        "Une stratégie managériale (planification, organigramme, 14 principes), née pour s'adapter aux grands groupes japonais et à la demande de formation",
+        "Une stratégie fordiste (grands stocks, grandes séries standardisées, production continue), née pour s'adapter au marché mondial ouvert et à la demande de prix bas",
+        "Une stratégie taylorienne (chronométrage, salaire à la pièce, management fonctionnel), née pour s'adapter aux usines américaines et à la demande de cadences élevées",
+        "Stratégie post-fordiste (sans stock, flux tendu, juste-à-temps), née du marché japonais protégé et de la demande de variété et de qualité"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète : Une stratégie post-fordiste (pas de stock, flux tendu de petites quantités, juste-à-temps), née pour s'adapter au marché japonais protégé et à la demande de variété et de qualité"
+    },
+    {
+      "question": "Quel lien le toyotisme entretient-il avec Taylor et Ford ?",
+      "choix": [
+        "Son inventeur Ohno reconnaît sa dette envers eux : de Taylor à l'école japonaise, la rationalisation reste recherchée",
+        "Son inventeur Ohno s'inspire de Fayol : le toyotisme reprend les 14 principes de l'administration",
+        "Son inventeur Ohno rejette totalement leur héritage : le toyotisme rompt avec toute forme de rationalisation du travail",
+        "Son inventeur Ohno s'oppose à Taylor mais reprend Ford : le toyotisme garde la chaîne mais abandonne l'OST"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Qui est Henri Fayol et à quoi son nom est-il associé ?",
+      "choix": [
+        "Psychologue américain (1906-1964), associé à la théorie X et Y et à l'humanisation du management (il parle de « dimension humaine »)",
+        "Ingénieur américain (1856-1915), associé à l'Organisation Scientifique du Travail (OST) et à la rationalisation des ateliers (il parle de « management scientifique »)",
+        "Ingénieur français (1841-1925), associé à l'Organisation Administrative du Travail (OAT) et à la rationalisation du management (il parle d'« administration »)",
+        "Sociologue allemand (1864-1920), associé à la bureaucratie et à la rationalisation du pouvoir (il parle de « domination légitime »)"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Quel constat Fayol fait-il sur les dirigeants de son époque ?",
+      "choix": [
+        "Formés sur le tas dans les ateliers, trop proches du terrain, sans formation scientifique : il n'existe pas de « méthode de production » en France",
+        "Formés par leurs pères dans l'entreprise familiale, trop traditionnels, sans diplôme : il n'existe pas de « marché des cadres » en France",
+        "Formés en écoles d'ingénieurs (maths, technique), éloignés du terrain : pas de « doctrine administrative » en France",
+        "Formés à l'université en sciences sociales, trop théoriciens, sans expérience industrielle : il n'existe pas de « doctrine sociale » en France"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète : Formés en écoles d'ingénieurs (maths et technique), éloignés du terrain, sans cours de management : il n'existe pas de « doctrine administrative » en France"
+    },
+    {
+      "question": "Quelles sont les 5 missions de l'entreprise selon Fayol ?",
+      "choix": [
+        "Étudier, sélectionner, diviser, rémunérer, contrôler le travail",
+        "Concevoir, produire, vendre, financer, administrer l'entreprise",
+        "Prévoir/planifier, organiser, commander, coordonner, contrôler",
+        "Motiver, communiquer, déléguer, évaluer, récompenser le personnel"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Citez au moins 6 des 14 principes de Fayol.",
+      "choix": [
+        "Division du travail, autorité, discipline",
+        "Standardisation, chaîne, juste-à-temps",
+        "Hiérarchie, ordre, équité, stabilité du personnel, initiative, union du personnel",
+        "Chronométrage, one best way, salaire à la pièce",
+        "Unité de commandement, unité de direction",
+        "Subordination des intérêts individuels, rémunération équitable, centralisation"
+      ],
+      "reponse": [
+        "Division du travail, autorité, discipline",
+        "Hiérarchie, ordre, équité, stabilité du personnel, initiative, union du personnel",
+        "Unité de commandement, unité de direction",
+        "Subordination des intérêts individuels, rémunération équitable, centralisation"
+      ]
+    },
+    {
+      "question": "Que signifient l'unité de commandement et l'unité de direction chez Fayol ?",
+      "choix": [
+        "Unité de commandement : chaque groupe d'activités vise un même but ; unité de direction : un employé ne relève que d'un seul supérieur",
+        "Unité de commandement : un employé relève de plusieurs contremaîtres spécialisés ; unité de direction : un seul ingénieur conçoit le travail",
+        "Unité de commandement : un employé ne relève que d'un seul supérieur ; unité de direction : chaque groupe d'activités est dirigé vers un même but",
+        "Unité de commandement : un seul dirigeant décide pour toute l'entreprise ; unité de direction : un seul service gère toutes les activités"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Quelle est la portée de la pensée de Fayol ?",
+      "choix": [
+        "Premier à analyser le management, applicable à toutes les organisations ; il pense qu'il peut et doit être enseigné ; on lui doit l'organigramme et la notion d'anticipation",
+        "Premier à analyser le pouvoir, applicable aux seules administrations ; il pense qu'il se fonde sur la loi ; on lui doit la bureaucratie et la notion de légitimité",
+        "Premier à analyser le travail ouvrier, applicable aux seules usines ; il pense qu'il se transmet par l'expérience ; on lui doit le chronométrage et la notion de rendement",
+        "Premier à analyser les groupes, applicable aux seules équipes ; il pense qu'ils se régulent seuls ; on lui doit les groupes informels et la notion d'appartenance"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Quelles sont les principales différences entre Fayol et Taylor ? Quel est leur point commun ?",
+      "choix": [
+        "Taylor se concentre sur la tâche, Fayol sur la gestion (théorie plus large, employés plus humains, initiative encouragée) ; point commun : la rationalisation",
+        "Taylor se concentre sur le groupe, Fayol sur l'individu (théorie plus psychologique, employés plus autonomes, délégation) ; point commun : la flexibilité",
+        "Taylor se concentre sur l'ouvrier, Fayol sur le client (théorie plus commerciale, employés plus motivés, primes) ; point commun : le marché",
+        "Taylor se concentre sur la gestion, Fayol sur la tâche (théorie plus étroite, employés plus mécaniques, spécialisation maximale) ; point commun : l'humanisation"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "En quoi l'approche de Fayol peut-elle être critiquée ?",
+      "choix": [
+        "Son approche est presque militaire : peut-on dire qu'une liste générale d'activités est vraiment efficace ?",
+        "Son approche est trop psychologique : peut-on dire qu'une attention aux émotions est vraiment rentable ?",
+        "Son approche est trop artisanale : peut-on dire qu'une absence de règles garantit vraiment l'efficacité ?",
+        "Son approche est trop commerciale : peut-on dire qu'une orientation client est vraiment compatible avec l'administration ?"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Qui est Max Weber et en quoi se distingue-t-il de Taylor et Fayol ?",
+      "choix": [
+        "Économiste et historien allemand (Économie et Société, 1922), un consultant : il analyse le rôle de la stratégie et utilise la « diversification »",
+        "Psychologue et philosophe allemand (Économie et Société, 1922), un chercheur : il analyse le rôle du groupe et utilise l'« appartenance »",
+        "Sociologue et juriste allemand (Économie et Société, 1922), pas un praticien : il analyse le rôle du leader et utilise le « charisme »",
+        "Ingénieur et industriel allemand (Économie et Société, 1922), un praticien : il analyse le rôle du chronomètre et utilise le « rendement »"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Quelle différence entre pouvoir et autorité chez Weber ?",
+      "choix": [
+        "Pouvoir : capacité d'inspirer les autres ; autorité : capacité de planifier le travail (domination charismatique)",
+        "Pouvoir : capacité de décider seul ; autorité : capacité de déléguer ses décisions (domination partagée)",
+        "Pouvoir : capacité de forcer l'obéissance ; autorité : capacité de se faire obéir volontairement (domination légitime)",
+        "Pouvoir : capacité de se faire obéir volontairement ; autorité : capacité de forcer l'obéissance (domination légale)"
+      ],
+      "reponse": 2,
+      "explication": "Question de Weber : « le pouvoir est-il légitime ? »"
+    },
+    {
+      "question": "Quelles sont les caractéristiques de la bureaucratie selon Weber ? Donnez un exemple d'organisation qui les applique.",
+      "choix": [
+        "Hiérarchie plate, compétences partagées, relation de confiance, sélection par le groupe, salaire collectif, promotion tournante, contrôle mutuel (ex. une coopérative)",
+        "Hiérarchie militaire, compétences héritées, relation de dépendance, sélection par la naissance, rémunération en nature, promotion par faveur (ex. une cour royale)",
+        "Hiérarchie claire, compétences légales, contrat libre, sélection technique, salaire fixe, promotion à l'ancienneté, contrôle strict (ex. une administration)",
+        "Hiérarchie souple, compétences élargies, relation informelle, sélection par cooptation, salaire variable, promotion au mérite, autocontrôle (ex. une start-up)"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète : Hiérarchie claire, compétences légales définies, relation contractuelle, sélection technique, salaire fixe et retraite, promotion à l'ancienneté, contrôle strict (ex. une administration)"
+    },
+    {
+      "question": "Selon Weber, qu'est-ce qui fait la supériorité de la bureaucratie ?",
+      "choix": [
+        "C'est un système rationnel, pilier d'une administration efficace, qui conjugue les efforts des individus au travail",
+        "C'est un système charismatique, pilier d'un leadership fort, qui rassemble les individus autour d'un chef",
+        "C'est un système informel, pilier d'une cohésion sociale, qui rapproche les individus au travail",
+        "C'est un système souple, pilier d'une adaptation rapide, qui laisse chacun libre de ses efforts au travail"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Quel type d'organisation a dominé le 20e siècle selon Weber, et ses critères sont-ils toujours utilisés ?",
+      "choix": [
+        "La forme divisionnelle ; ses critères, bien que dépassés par les théoriciens du management, sont limités aux grands groupes",
+        "L'adhocratie ; ses critères, bien que reconnus par les théoriciens du management, ont disparu des organisations",
+        "La structure simple ; ses critères, bien que valorisés par les théoriciens du management, sont réservés aux PME",
+        "La bureaucratie ; ses critères, bien que critiqués par les théoriciens du management, sont en vigueur dans beaucoup d'organisations"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Comment résumer l'école classique (1900-1930) ?",
+      "choix": [
+        "Mettre de l'ordre par des règles strictes : l'organisation est un mécanisme dont chaque individu est un rouage, avec foi dans le One Best Way",
+        "Laisser l'organisation s'adapter par des règles souples : l'organisation est un système ouvert dont chaque individu est un acteur, avec foi dans la contingence",
+        "Laisser les marchés décider par la concurrence : l'organisation est un contrat dont chaque individu est un agent, avec foi dans le marché",
+        "Placer l'humain au centre par l'écoute : l'organisation est un groupe dont chaque individu est un membre, avec foi dans la motivation"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Pourquoi l'école classique a-t-elle conduit à l'école des relations humaines ?",
+      "choix": [
+        "Ses apports ont été limités aux usines, et les critiques appellent à étendre la méthode, champ d'action de l'école de la contingence",
+        "Ses apports ont créé des richesses, mais les critiques appellent à humaniser les relations de travail, champ d'action de l'école des relations humaines",
+        "Ses apports ont ruiné les entreprises concernées, et les critiques appellent à revenir au travail artisanal, champ d'action de l'organisation traditionnelle",
+        "Ses apports ont échoué à créer des gains de productivité, et les critiques appellent à renforcer le contrôle, champ d'action de la bureaucratie"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Dans quel contexte l'école des relations humaines naît-elle et que cherche-t-elle à explorer ?",
+      "choix": [
+        "Années 30, après la légalisation de l'action syndicale (1935) : le lien entre satisfaction des employés et productivité",
+        "Années 10, après la création des premières usines à la chaîne (1913) : le lien entre cadences de travail et salaires",
+        "Années 60, après la crise du pétrole (1973) : le lien entre environnement de l'entreprise et structure",
+        "Années 90, après la révolution numérique (1995) : le lien entre flexibilité du travail et innovation"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Comment l'expérience de Hawthorne (Mayo) a-t-elle été menée ?",
+      "choix": [
+        "Western Electric, 1925-1932 : effet de l'éclairage sur la productivité, 2 groupes dont un éclairé",
+        "Ford Motor Company, 1908-1914 : étude de l'effet du salaire sur la productivité avec 2 groupes, l'un payé 5 dollars, l'autre non",
+        "Midvale Steel, 1878-1890 : étude de l'effet du chronométrage sur la productivité avec 2 groupes, l'un chronométré, l'autre libre",
+        "Western Electric, 1935-1940 : étude de l'effet du syndicat sur la productivité avec 2 groupes, l'un syndiqué, l'autre non"
+      ],
+      "reponse": 0,
+      "explication": "Réponse complète : Western Electric, 1925-1932 : étude de l'effet de l'éclairage sur la productivité avec 2 groupes, l'un avec éclairage amélioré, l'autre inchangé"
+    },
+    {
+      "question": "Quels sont les résultats de l'expérience d'Hawthorne et que concluent les chercheurs ?",
+      "choix": [
+        "La productivité reste stable dans les deux groupes quel que soit l'éclairage : les ouvriers travaillent à un rythme imposé",
+        "La productivité baisse dans les deux groupes quand les pauses sont modifiées : les conditions physiques gênent le travail",
+        "La productivité augmente seulement dans le groupe éclairé et retombe au retour aux conditions initiales : l'éclairage est le facteur clé",
+        "La productivité monte dans les deux groupes, même au retour aux conditions initiales : ce ne sont pas les conditions physiques"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète : La productivité augmente dans les deux groupes (même quand les lumières se rééteignent) : ce ne sont pas les conditions physiques qui l'influencent"
+    },
+    {
+      "question": "Comment Mayo interprète-t-il l'effet Hawthorne ?",
+      "choix": [
+        "Effet de fatigue : les travailleurs ralentissent leur rythme à mesure que l'expérience avance",
+        "Groupes informels qui contrôlent les individus : une structure informelle coexiste avec la structure formelle",
+        "Effet de salaire : les travailleurs augmentent leur effort quand la prime au rendement est relevée",
+        "Besoin d'appartenir à un groupe : le travail est une activité collective",
+        "Effet de motivation : les travailleurs à qui l'on porte de l'intérêt améliorent leur comportement quand ils sont observés"
+      ],
+      "reponse": [
+        "Groupes informels qui contrôlent les individus : une structure informelle coexiste avec la structure formelle",
+        "Besoin d'appartenir à un groupe : le travail est une activité collective",
+        "Effet de motivation : les travailleurs à qui l'on porte de l'intérêt améliorent leur comportement quand ils sont observés"
+      ]
+    },
+    {
+      "question": "Quels sont les principes mis en avant par Mayo ?",
+      "choix": [
+        "Le pouvoir de la hiérarchie prime socialement, la communication doit être descendante, les dirigeants contrôlent les ouvriers et assurent le rendement",
+        "Le pouvoir de l'argent prime socialement, la communication doit être écrite, les dirigeants fixent les salaires et assurent la discipline",
+        "Le pouvoir des groupes informels prime socialement, communication réciproque, dirigeants qui communiquent les objectifs",
+        "Le pouvoir du marché prime socialement, la communication doit être externe, les dirigeants surveillent la concurrence et assurent la stratégie"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète : Le pouvoir des groupes informels prime socialement, la communication doit être réciproque, les dirigeants communiquent les objectifs et assurent une décision cohérente"
+    },
+    {
+      "question": "Quelles compétences interpersonnelles Mayo juge-t-il importantes pour les managers ?",
+      "choix": [
+        "Interpréter les émotions des autres",
+        "Appliquer strictement les règles de la hiérarchie",
+        "Être capable de résoudre des conflits",
+        "Communiquer et transmettre l'information avec succès",
+        "Maîtriser les techniques de chronométrage des tâches",
+        "Être ouvert aux sentiments des autres"
+      ],
+      "reponse": [
+        "Interpréter les émotions des autres",
+        "Être capable de résoudre des conflits",
+        "Communiquer et transmettre l'information avec succès",
+        "Être ouvert aux sentiments des autres"
+      ]
+    },
+    {
+      "question": "Quel est l'apport de Mayo pour le management ?",
+      "choix": [
+        "Traiter les travailleurs comme des experts, soutenir leur autonomie, voir la formation comme seul moyen de motivation, ignorer le groupe : un prolongement de la bureaucratie",
+        "Traiter les travailleurs comme des personnes, soutenir leur bien-être, ne pas réduire la motivation à l'argent, prendre en compte l'informel : un contrepoids à la gestion scientifique",
+        "Traiter les travailleurs comme des clients, soutenir leur pouvoir d'achat, voir le marché comme moyen de motivation, prendre en compte la concurrence : un complément de la stratégie",
+        "Traiter les travailleurs comme des ressources, surveiller leur rendement, voir l'argent comme le meilleur moyen de motivation, ignorer l'informel : un prolongement de la gestion scientifique"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète : Traiter les travailleurs comme des personnes, soutenir leur bien-être, ne pas voir l'argent comme seul moyen de motivation, prendre en compte l'informel : un « contrepoids » à la gestion scientifique"
+    },
+    {
+      "question": "Quels sont les trois besoins mis en avant par l'école des relations humaines ?",
+      "choix": [
+        "La sécurité d'emploi, la rémunération et la promotion interne",
+        "Le sentiment d'appartenance, la reconnaissance, le climat social",
+        "Les besoins physiologiques, la nourriture et la protection",
+        "L'autonomie, la compétence et l'appartenance sociale"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Comment définit-on la motivation ? (Ryan et Deci, 2001)",
+      "choix": [
+        "Une contrainte extérieure qui oblige les individus à agir : l'ensemble des règles qui encadrent l'activité et la dirigent vers des objectifs fixés",
+        "Un état de satisfaction durable de l'individu au travail, qui provient de ses conditions matérielles et se maintient tant qu'elles ne changent pas",
+        "Un trait de personnalité stable qui distingue les individus entre eux : l'ensemble des qualités innées qui déclenchent l'activité sans influence extérieure",
+        "Une force qui pousse les individus à agir : l'ensemble des facteurs qui déclenchent l'activité et la dirigent vers des buts, tant que ceux-ci ne sont pas atteints"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Quelle différence entre motivation intrinsèque et extrinsèque ? Donnez un exemple de chaque.",
+      "choix": [
+        "Intrinsèque : l'intérêt est dans l'activité (salarié passionné) ; extrinsèque : on agit pour une récompense extérieure (prime, bonne note)",
+        "Intrinsèque : la motivation est stable (carrière longue) ; extrinsèque : elle est passagère (mission courte)",
+        "Intrinsèque : la motivation vient du groupe (équipe soudée) ; extrinsèque : elle vient de la direction (consignes claires)",
+        "Intrinsèque : on agit pour une récompense extérieure (prime, bonne note) ; extrinsèque : l'intérêt est dans l'activité (salarié passionné)"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Qui est Maslow et que propose-t-il ?",
+      "choix": [
+        "Psychologue américain (1908-1970) qui prolonge Mayo : une pyramide de 5 besoins hiérarchisés (Motivation and Personality, 1954)",
+        "Psychologue américain (1923-2000) qui prolonge Taylor : une échelle de 3 facteurs de satisfaction (Work and the Nature of Man, 1959)",
+        "Sociologue australien (1880-1949) qui prolonge Fayol : une liste de 14 principes d'administration (Administration industrielle, 1916)",
+        "Psychologue américain (1906-1964) qui prolonge Herzberg : une théorie de 2 conceptions de l'homme (La Dimension humaine de l'entreprise, 1960)"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Quels sont les 5 niveaux de la pyramide de Maslow ? Donnez un exemple de chacun.",
+      "choix": [
+        "Physiologiques (salaire), appartenance (équipe), sécurité (contrat), accomplissement (promotion), estime de soi (titre)",
+        "Sécurité (assurance), physiologiques (repos), estime de soi (bonne note), appartenance (groupe), reconnaissance (prime)",
+        "Physiologiques, sécurité, appartenance (amitié), estime de soi (reconnaissance), accomplissement",
+        "Physiologiques (nourriture), sécurité, autonomie (liberté de choix), compétence (savoir-faire), appartenance sociale"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète : Physiologiques (nourriture), sécurité, appartenance (amitié), estime de soi (reconnaissance), accomplissement (s'épanouir au travail)"
+    },
+    {
+      "question": "Comment fonctionne la hiérarchie des besoins de Maslow ?",
+      "choix": [
+        "On satisfait les besoins successivement : un besoin satisfait n'est plus motivant et le suivant apparaît ; un besoin élevé ne motive pas si les inférieurs ne sont pas satisfaits",
+        "On satisfait les besoins dans le désordre : un besoin satisfait devient permanent et les suivants s'effacent ; un besoin élevé remplace les inférieurs",
+        "On satisfait les besoins simultanément : un besoin satisfait reste motivant et tous les besoins comptent ; un besoin élevé motive même si les inférieurs ne sont pas satisfaits",
+        "On satisfait les besoins collectivement : un besoin satisfait par le groupe devient universel ; un besoin élevé dépend de la culture de l'entreprise"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "En quoi Maslow s'oppose-t-il à Taylor ?",
+      "choix": [
+        "Taylor prenait en compte les cinq niveaux de besoins, mais Maslow les réduit à l'appartenance et à la reconnaissance du groupe",
+        "Taylor ne prenait en compte que les besoins physiologiques et de sécurité ; Maslow ajoute identité, reconnaissance et réalisation de soi",
+        "Taylor ne prenait en compte que les deux derniers niveaux de besoins (estime et accomplissement), alors que Maslow se concentre sur la survie et la sécurité",
+        "Taylor ne prenait en compte que les besoins sociaux (appartenance), alors que Maslow ajoute le salaire et les conditions matérielles"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète : Taylor ne prenait en compte que les deux premiers niveaux de besoins (physiologiques et sécurité), alors que Maslow identifie identité, reconnaissance et réalisation de soi"
+    },
+    {
+      "question": "Quel est l'apport de la pyramide de Maslow pour la GRH ?",
+      "choix": [
+        "La motivation vient surtout du contrôle : la surveillance et les sanctions sont le premier levier, avant la reconnaissance ou la formation",
+        "La motivation vient surtout du groupe : l'appartenance est le seul levier, sans lien avec le contenu du travail ou la rémunération",
+        "La motivation ne vient pas que du financier : le contenu du travail, l'intérêt du poste et les rapports avec les collègues comptent aussi",
+        "La motivation vient surtout du financier : la rémunération reste le premier levier, avant le contenu du travail ou les rapports avec les collègues"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Quelles sont les trois limites de la pyramide de Maslow ? (Alexandre-Bailly et al., 2006)",
+      "choix": [
+        "La hiérarchie universelle est contestée (culture, personnalité)",
+        "La succession chronologique des besoins est discutable",
+        "Elle ne s'applique qu'aux ouvriers d'usine",
+        "Elle ignore les besoins physiologiques des salariés",
+        "Elle ne rend pas compte de la démotivation (le dernier besoin est infini)"
+      ],
+      "reponse": [
+        "La hiérarchie universelle est contestée (culture, personnalité)",
+        "La succession chronologique des besoins est discutable",
+        "Elle ne rend pas compte de la démotivation (le dernier besoin est infini)"
+      ]
+    },
+    {
+      "question": "Un salarié peut-il être motivé par la reconnaissance sans que tous ses besoins inférieurs soient assurés ? Que montre cet exemple ?",
+      "choix": [
+        "Oui : la hiérarchie des besoins de Maslow est donc universelle, et s'applique à toutes les cultures de la même façon",
+        "Non : la succession chronologique des besoins de Maslow est donc confirmée, et l'ordre reste strictement figé",
+        "Non : la théorie de Maslow est donc incomplète, car elle ne tient pas compte des besoins de sécurité",
+        "Oui : la succession des besoins de Maslow est donc discutable, et l'ordre n'est pas figé"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète : Oui : la succession chronologique des besoins de Maslow est donc discutable, et l'ordre n'est pas figé (retours en arrière possibles)"
+    },
+    {
+      "question": "Que dit le focus sur les générations Y et Z ? En quoi cela questionne-t-il Maslow ?",
+      "choix": [
+        "Travail plus central, compétition, rendement, primes, évaluation individuelle : cela pose la question du rôle de l'argent",
+        "Travail moins central, flexibilité, formation, mobilité, équilibre vie pro/perso : les besoins sont-ils universels ?",
+        "Travail moins central, autorité, hiérarchie, spécialisation, discipline : cela confirme la hiérarchie des besoins",
+        "Travail plus central, stabilité, ancienneté, salaire élevé, carrière linéaire : cela confirme l'universalité des besoins"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète : Travail moins central, flexibilité, formation, mobilité, équilibre vie pro/perso : cela pose la question de l'universalité des besoins"
+    },
+    {
+      "question": "Qui est Herzberg et que propose sa théorie bi-factorielle (1959) ?",
+      "choix": [
+        "Psychologue américain qui prolonge Mayo : les facteurs de satisfaction (hygiène) sont les mêmes que les facteurs d'insatisfaction (motivation)",
+        "Psychologue américain qui prolonge Maslow : les facteurs de satisfaction (motivation) sont différents des facteurs d'insatisfaction (hygiène)",
+        "Psychologue américain qui prolonge McGregor : les facteurs de contrôle (théorie X) sont différents des facteurs d'autonomie (théorie Y)",
+        "Sociologue américain qui prolonge Taylor : les facteurs de rendement (salaire) sont différents des facteurs de contrôle (sanction)"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Quels sont les facteurs de satisfaction et d'insatisfaction chez Herzberg ? Donnez des exemples.",
+      "choix": [
+        "Satisfaction (intrinsèques) : reconnaissance, intérêt, responsabilités, promotion ; insatisfaction (hygiène) : salaire, conditions, relations",
+        "Satisfaction (extrinsèques) : salaire, conditions de travail, relations avec les collègues ; insatisfaction (hygiène, intrinsèques) : reconnaissance, responsabilités, promotion",
+        "Satisfaction (collectifs) : appartenance, groupe, climat social ; insatisfaction (individuels) : autonomie, compétence, estime de soi",
+        "Satisfaction (intrinsèques) : salaire, sécurité, retraite, congés ; insatisfaction (hygiène, extrinsèques) : autonomie, créativité, développement"
+      ],
+      "reponse": 0,
+      "explication": "Réponse complète : Satisfaction (intrinsèques) : reconnaissance, intérêt du travail, responsabilités, promotion ; insatisfaction (hygiène, extrinsèques) : salaire, conditions, relations, politique de personnel"
+    },
+    {
+      "question": "Que se passe-t-il chez Herzberg quand les facteurs de motivation ou d'hygiène sont absents ?",
+      "choix": [
+        "Sans facteurs de motivation : départ immédiat du salarié ; sans facteurs d'hygiène : baisse temporaire de la productivité",
+        "Sans facteurs de motivation : pas d'insatisfaction mais pas de motivation ; sans facteurs d'hygiène : insatisfaction",
+        "Sans facteurs de motivation : meilleure productivité ; sans facteurs d'hygiène : meilleure cohésion de l'équipe",
+        "Sans facteurs de motivation : insatisfaction et démotivation ; sans facteurs d'hygiène : pas d'insatisfaction mais pas de motivation"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Quels sont les apports d'Herzberg ?",
+      "choix": [
+        "Il propose une approche à deux niveaux d'analyse",
+        "Il remet en cause le salaire comme seul facteur de motivation (facteur d'hygiène)",
+        "Une GRH limitée aux facteurs d'hygiène est vouée à l'échec",
+        "Il montre l'importance de l'enrichissement du travail et d'une gestion dynamique des carrières",
+        "Il prouve que la hiérarchie des besoins est universelle",
+        "Il montre que le salaire est le premier facteur de motivation"
+      ],
+      "reponse": [
+        "Il propose une approche à deux niveaux d'analyse",
+        "Il remet en cause le salaire comme seul facteur de motivation (facteur d'hygiène)",
+        "Une GRH limitée aux facteurs d'hygiène est vouée à l'échec",
+        "Il montre l'importance de l'enrichissement du travail et d'une gestion dynamique des carrières"
+      ]
+    },
+    {
+      "question": "Quel mouvement la théorie d'Herzberg a-t-elle inspiré ? Donnez un exemple français.",
+      "choix": [
+        "Le mouvement pour la représentation syndicale ; en France, la loi de 1935 pour légaliser l'action syndicale dans les entreprises",
+        "Le mouvement pour la qualité totale ; en France, l'AFNOR (depuis 1926) pour normaliser les produits, les procédés et les contrôles",
+        "Le mouvement pour la qualité de vie au travail ; en France, l'ANACT (depuis 1970) pour améliorer le contenu du travail, l'autonomie et les responsabilités",
+        "Le mouvement pour la réduction du temps de travail ; en France, la loi des 35 heures (2000) pour réduire la durée du travail et garantir les salaires"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Que montre l'étude Cegos 2018 ? En quoi confirme-t-elle Herzberg ?",
+      "choix": [
+        "Avant tout, salariés et managers valorisent la rémunération, avant le contenu du travail, la reconnaissance ou l'autonomie",
+        "Au-delà de la rémunération, salariés et managers valorisent les stock-options, les primes de rendement et l'intéressement",
+        "Au-delà de la rémunération : conditions de travail, relations avec les collègues et contenu du travail",
+        "Au-delà de la rémunération, salariés et managers valorisent surtout le contrôle de la hiérarchie, la discipline et les sanctions"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète : Au-delà de la rémunération, salariés et managers valorisent les conditions de travail, les relations avec les collègues et le contenu du travail"
+    },
+    {
+      "question": "Quelle est l'idée de McGregor ? (La Dimension humaine de l'entreprise, 1960)",
+      "choix": [
+        "Il relie motivation et structure : les dirigeants adaptent leur organigramme à leur environnement de marché (théorie X ou Y)",
+        "Il relie motivation et style de management : les dirigeants adaptent leur style à leur conception de la nature humaine (théorie X ou Y)",
+        "Il relie motivation et besoins : les dirigeants adaptent leur discours à la hiérarchie des besoins des salariés (théorie X ou Y)",
+        "Il relie motivation et rémunération : les dirigeants adaptent leur salaire à leur conception du rendement (théorie X ou Y)"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Quelle est la vision de l'homme de la théorie X et quel management en découle ?",
+      "choix": [
+        "Besoin inné de reconnaissance, évite l'anonymat, très sociable, cherche l'appartenance : écoute, communication, climat social",
+        "Aversion innée pour le groupe, évite les collègues, peu sociable, cherche l'indépendance : isolement, spécialisation, rémunération individuelle",
+        "Plaisir inné pour le travail, cherche les responsabilités, très ambitieux, cherche l'accomplissement : autonomie, délégation, confiance",
+        "Aversion innée pour le travail, évite les responsabilités, peu d'ambition, cherche la sécurité : contrôle, direction, menace de sanctions"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Quelle est la vision de l'homme de la théorie Y et quel management en découle ?",
+      "choix": [
+        "L'individu s'autocontrôle mais évite les responsabilités, cherche la stabilité, s'engage pour la sécurité : ancienneté et règles",
+        "L'individu est dirigé et contrôlé de l'extérieur, évite les responsabilités, s'engage pour la sécurité : contrôle et sanctions",
+        "S'autodirige et s'autocontrôle, cherche les responsabilités : management par l'autonomie et la confiance",
+        "L'individu s'autodirige mais refuse tout contrôle, cherche l'indépendance, s'engage pour l'argent : primes et rendement"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète : L'individu s'autodirige et s'autocontrôle, cherche les responsabilités, s'engage pour satisfaire des besoins sociaux : autonomie et confiance"
+    },
+    {
+      "question": "Qu'est-ce que le cercle vicieux de la théorie X ? Et le cercle vertueux de la théorie Y ?",
+      "choix": [
+        "X : méfiance, contrôle accru, démotivation, baisse de productivité ; Y : confiance, autonomie et responsabilités, motivation, hausse de productivité",
+        "X : confiance, autonomie accrue, motivation, hausse de productivité ; Y : méfiance, contrôle et responsabilités, démotivation, baisse de productivité",
+        "X : contrôle, sanctions, peur, hausse temporaire de productivité ; Y : écoute, primes, plaisir, baisse de productivité",
+        "X : méfiance, contrôle accru, départs, hausse des salaires ; Y : confiance, autonomie accrue, arrivées, baisse des salaires"
+      ],
+      "reponse": 0,
+      "explication": "La théorie X renforce les modèles classiques, la théorie Y renforce les relations humaines."
+    },
+    {
+      "question": "Quel est le message de McGregor sur le potentiel des individus ?",
+      "choix": [
+        "Les individus ont un potentiel limité que l'encadrement connaît bien : la théorie X le reconnaît, la théorie Y le surestime",
+        "Les individus ont un potentiel égal quel que soit le poste : la théorie X le compare, la théorie Y le mesure",
+        "Les individus ont un potentiel bien plus grand que l'encadrement ne l'imagine : X le nie, Y permet d'innover",
+        "Les individus ont un potentiel qui dépend de leur âge : la théorie X l'étudie, la théorie Y l'ignore"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète : Les individus ont un potentiel bien plus grand que ce que l'encadrement imagine : la théorie X le nie, la théorie Y permet d'innover"
+    },
+    {
+      "question": "Que dit la théorie de l'autodétermination ? (Ryan et Deci, 2001)",
+      "choix": [
+        "Cinq besoins hiérarchisés dont la satisfaction conduit à l'accomplissement au travail : survie, sécurité, appartenance, estime, réalisation",
+        "Trois besoins psychologiques acquis dont la satisfaction conduit à la performance au travail : sécurité, rémunération, promotion",
+        "Deux types de facteurs dont la présence conduit à la satisfaction au travail : motivation intrinsèque et hygiène extrinsèque",
+        "Trois besoins psychologiques innés dont la satisfaction conduit au bien-être au travail : autonomie, compétence, appartenance sociale"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Que signifient autonomie, compétence et appartenance sociale dans la théorie de l'autodétermination ?",
+      "choix": [
+        "Autonomie : choisir son salaire ; compétence : obtenir une promotion rapide ; appartenance : travailler dans la même équipe",
+        "Autonomie : faire ses choix ; compétence : exercer une fonction ou une tâche ; appartenance : se sentir lié à des personnes importantes",
+        "Autonomie : décider seul des objectifs ; compétence : être meilleur que ses collègues ; appartenance : partager les mêmes valeurs",
+        "Autonomie : être libre de tout contrôle ; compétence : posséder un diplôme reconnu ; appartenance : adhérer à un syndicat de l'entreprise"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète : Autonomie : faire ses propres choix ; compétence : exercer une fonction ou réaliser une tâche ; appartenance : se sentir lié à des personnes importantes"
+    },
+    {
+      "question": "Quels sont les points communs entre l'école classique et l'école des relations humaines ?",
+      "choix": [
+        "Le rejet de tout modèle idéal d'organisation, et l'adaptation à l'environnement comme objet",
+        "Un type idéal d'organisation et de gestion, et la productivité et la performance comme objet",
+        "La priorité donnée au salaire comme facteur de motivation, et le contrôle de la production comme objet",
+        "L'importance des groupes informels dans l'usine, et le bien-être des salariés comme seul objet"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète : L'existence d'un type idéal d'organisation et de gestion, et l'augmentation de la productivité et de la performance comme objet"
+    },
+    {
+      "question": "En quoi l'OST (Taylor) et l'école des relations humaines diffèrent-elles ?",
+      "choix": [
+        "Autocratique vs participatif ; tâches vs salariés ; argent vs contenu du travail ; spécialisation vs enrichissement ; formel vs informel ; contrôler vs soutenir",
+        "Management participatif vs autocratique ; salariés vs tâches ; contenu du travail vs argent ; enrichissement vs spécialisation ; informel vs formel ; soutenir vs contrôler",
+        "Management autocratique vs participatif ; tâches vs salariés ; argent vs contenu du travail ; spécialisation faible vs forte ; souple vs strict ; commander vs contrôler",
+        "Management autocratique vs participatif ; production vs marché ; salaire vs primes ; spécialisation vs polyvalence ; formel vs informel ; contrôler vs déléguer"
+      ],
+      "reponse": 0,
+      "explication": "Réponse complète : Management autocratique vs participatif ; tâches vs salariés ; argent vs contenu du travail et relations ; spécialisation vs enrichissement ; formel vs informel ; contrôler vs soutenir"
+    },
+    {
+      "question": "Quel est le rôle du gestionnaire dans l'OST et dans l'école des relations humaines ?",
+      "choix": [
+        "OST : soutenir et motiver ; relations humaines : contrôler et commander",
+        "OST : former et recruter ; relations humaines : évaluer et sanctionner",
+        "OST : planifier et organiser ; relations humaines : coordonner et déléguer",
+        "OST : contrôler et commander ; relations humaines : soutenir et motiver"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Quel est le principe des théories de la contingence ?",
+      "choix": [
+        "La structure d'une organisation dépend de son fondateur et de sa culture : une solution managériale universelle existe",
+        "La structure d'une organisation dépend de ses caractéristiques et de son environnement : pas de solution managériale universelle",
+        "La structure d'une organisation dépend de ses règles et de sa hiérarchie : la meilleure solution managériale est unique",
+        "La structure d'une organisation dépend de ses salariés et de leurs besoins : la solution managériale est toujours participative"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "En quoi la contingence rejette-t-elle le « One Best Way » ? Comment voit-elle l'organisation ?",
+      "choix": [
+        "Il y a une solution optimale par époque : l'efficacité dépend de la technologie ; l'organisation est un mécanisme dans une usine",
+        "Il y a une solution optimale par secteur : l'efficacité dépend de la taille ; l'organisation est un système fermé dans un marché stable",
+        "Pas de solution optimale unique : l'efficacité dépend de l'environnement ; système ouvert dans un système plus large",
+        "Il n'y a pas de solution possible : l'efficacité dépend du hasard ; l'organisation est un groupe informel dans une société"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète : Il n'y a pas de solution optimale unique : l'efficacité dépend de l'environnement ; l'organisation est un système ouvert dans un système plus large"
+    },
+    {
+      "question": "Qu'est-ce qu'un facteur de contingence ? Donnez des exemples.",
+      "choix": [
+        "Un élément stratégique qui oriente la structure sur le long terme (vision du fondateur, mission, valeurs de l'entreprise)",
+        "Un élément purement interne qui détermine la structure de façon certaine (organigramme, règlement intérieur, salaires fixes)",
+        "Un élément interne ou externe pouvant influencer la décision ou la structure, imprévisible (perte d'un salarié clé, séisme)",
+        "Un élément purement externe qui impose la décision de façon prévisible (saison, calendrier, taux d'intérêt connu)"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète : Un élément interne ou externe qui peut influencer la décision ou la structure, imprévisible avec certitude (perte d'un salarié clé, hausse de taxe, panne logicielle, séisme)"
+    },
+    {
+      "question": "Quels sont les facteurs de contingence opérationnels et environnementaux ? Donnez un exemple de chaque.",
+      "choix": [
+        "Opérationnels : décisions de la direction (réorganisation, fusion) ; environnementaux : décisions des concurrents (baisse des prix)",
+        "Opérationnels : touchent les opérations du quotidien (panne logicielle) ; environnementaux : catastrophes naturelles (séisme)",
+        "Opérationnels : catastrophes naturelles (incendie, séisme) ; environnementaux : impact sur les opérations quotidiennes (logiciel en panne)",
+        "Opérationnels : facteurs de taille (effectifs, chiffre d'affaires) ; environnementaux : facteurs d'âge (ancienneté de l'entreprise)"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète : Opérationnels : impact sur les opérations quotidiennes (logiciel en panne, nouvelle réglementation) ; environnementaux : catastrophes naturelles (incendie, séisme, tsunami)"
+    },
+    {
+      "question": "Quel est le rôle du manager face aux facteurs de contingence ? Quel lien avec la prévention des risques ?",
+      "choix": [
+        "Les déléguer aux assureurs et aux experts extérieurs ; prévention individuelle : protéger chaque salarié par un équipement personnel",
+        "Les ignorer pour garder une structure stable et uniforme ; prévention tertiaire : réparer les dommages après l'accident du travail",
+        "Les identifier et les intégrer à ses choix ; prévention primaire : combattre le risque à sa source par l'anticipation",
+        "Les subir et les corriger après coup pour limiter les dégâts ; prévention secondaire : réduire les effets du risque par la formation des salariés"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète : Les identifier et les intégrer comme critères de choix ; prévention primaire : combattre le risque à sa source par l'anticipation, centrée sur le travail et son organisation"
+    },
+    {
+      "question": "Pourquoi une entreprise doit-elle disposer d'un plan de prévention des risques ? Donnez un exemple.",
+      "choix": [
+        "Les facteurs humains (départs, conflits, absentéisme) peuvent perturber le travail : il faut les corriger chaque mois",
+        "Les facteurs de marché (hausse de la demande, nouvelle mode) peuvent modifier le chiffre d'affaires : il faut les surveiller chaque année",
+        "Les facteurs financiers (inflation, taux d'intérêt) peuvent peser sur les coûts : il faut les couvrir à chaque exercice",
+        "Les facteurs environnementaux (tornade, incendie, Covid-19) peuvent affecter l'avenir : il faut les anticiper"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète : Les facteurs environnementaux (tornade, incendie, tsunami, Covid-19) peuvent affecter l'avenir de l'entreprise : il faut les anticiper en permanence"
+    },
+    {
+      "question": "Quels sont les 4 facteurs de contingence étudiés depuis les années 60 et leurs auteurs ?",
+      "choix": [
+        "Taille et âge (Mintzberg), environnement (Lawrence et Lorsch), technologie (Woodward), stratégie (Chandler)",
+        "Taille et âge (Lawrence et Lorsch), environnement (Mintzberg), technologie (Chandler), stratégie (Woodward)",
+        "Taille et âge (Woodward), environnement (Chandler), technologie (Lawrence et Lorsch), stratégie (Mintzberg)",
+        "Taille et âge (Chandler), environnement (Woodward), technologie (Mintzberg), stratégie (Lawrence et Lorsch)"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Que dit Woodward sur la technologie ?",
+      "choix": [
+        "La taille de l'entreprise est déterminante pour les choix de production et de technologie efficaces",
+        "L'incertitude du marché est déterminante pour les choix de stratégie et de diversification efficaces",
+        "Le système de production est déterminant pour les choix structurels et organisationnels efficaces",
+        "Le système de rémunération est déterminant pour les choix de motivation et de contrôle efficaces"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Qui sont Lawrence et Lorsch et quel est l'objet de leur étude (1969) ?",
+      "choix": [
+        "Historiens de Harvard Business School : pourquoi certaines entreprises d'un même pays résistent mieux aux crises (« stratégie et structure »)",
+        "Psychologues du MIT : pourquoi certaines équipes d'une même entreprise sont plus motivées que d'autres (« la dimension humaine »)",
+        "Ingénieurs de la Midvale Steel : pourquoi certains ateliers d'une même usine sont plus productifs que d'autres (« management scientifique »)",
+        "Sociologues de Harvard : pourquoi certaines entreprises d'une même industrie sont plus efficaces que d'autres (« intégration ou différenciation »)"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète : Sociologues de Harvard Business School : pourquoi certaines entreprises d'une même industrie sont plus efficaces que leurs concurrentes (« intégration ou différenciation »)"
+    },
+    {
+      "question": "Selon Lawrence et Lorsch, comment l'incertitude de l'environnement influence-t-elle la structure ? Donnez deux exemples.",
+      "choix": [
+        "Instable et incertain (vêtements de sport) : moins formalisée, plus décentralisée ; stable et certain (smartphones) : plus centralisée et standardisée",
+        "Instable et incertain (smartphones) : moins formalisée, plus décentralisée, plus adaptable ; stable et certain (vêtements de sport) : plus centralisée et standardisée",
+        "Instable et incertain (smartphones) : plus standardisée, plus bureaucratique ; stable et certain (vêtements de sport) : moins formalisée et plus souple",
+        "Instable et incertain (smartphones) : plus formalisée, plus centralisée, moins adaptable ; stable et certain (vêtements de sport) : plus décentralisée et flexible"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Quelle différence entre différenciation et intégration chez Lawrence et Lorsch ?",
+      "choix": [
+        "Différenciation : degré de diversification des produits ; intégration : degré de contrôle des fournisseurs",
+        "Différenciation : degré de spécialisation des ouvriers ; intégration : degré de formation des managers",
+        "Différenciation : degré de division de l'entreprise en sous-unités ; intégration : degré de coordination de ces sous-unités",
+        "Différenciation : degré de coordination des sous-unités ; intégration : degré de division de l'entreprise en sous-unités"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Que recouvre la différenciation ? Comment doit-elle être choisie ?",
+      "choix": [
+        "Polyvalence, rotation des postes, absence de hiérarchie, objectifs individuels de chaque salarié ; elle doit s'adapter à la culture de l'entreprise",
+        "Spécialisation, division du travail, hiérarchie, objectifs de chaque division (coûts vs ventes) ; adaptée à l'environnement industriel",
+        "Diversification, croissance externe, nombre de marchés, objectifs financiers de chaque division ; elle doit s'adapter à la stratégie des actionnaires",
+        "Standardisation, uniformité du travail, degré de contrôle, objectifs communs à toutes les divisions (réduire les coûts) ; elle doit s'imposer à l'environnement industriel"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète : Spécialisation, division du travail, degré de hiérarchie, objectifs propres à chaque division (réduire les coûts vs augmenter les ventes) ; elle doit s'adapter à l'environnement industriel"
+    },
+    {
+      "question": "Quel lien existe entre différenciation et intégration ? Quelle entreprise est la plus performante ?",
+      "choix": [
+        "Plus l'entreprise est différenciée, plus l'intégration est nécessaire ; la plus performante a la meilleure intégration",
+        "Différenciation et intégration sont indépendantes ; la plus performante a la structure la plus simple",
+        "Plus l'entreprise est différenciée, moins l'intégration est nécessaire ; la plus performante a la meilleure différenciation",
+        "Plus l'entreprise est intégrée, plus la différenciation est nécessaire ; la plus performante a le plus de sous-unités"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Qui est Chandler et quelle est la thèse de « Stratégie et structure » (1962) ?",
+      "choix": [
+        "Sociologue du travail américain : face à des conditions de travail identiques, les ouvriers réagissent différemment ; le groupe détermine la productivité",
+        "Ingénieur américain : face à des tâches identiques, les entreprises organisent de la même façon ; la technologie détermine la structure",
+        "Historien de l'économie américaine : face à des pressions environnementales identiques, les entreprises réagissent différemment ; des choix organisationnels sont possibles",
+        "Historien de l'économie américaine : face à des pressions environnementales identiques, les entreprises réagissent de la même façon ; l'environnement détermine la structure"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "En quoi Chandler rejette-t-il le déterminisme marchand ? Quels choix observe-t-il dans un environnement complexe et incertain ?",
+      "choix": [
+        "Les choix organisationnels sont possibles ; stratégies de différenciation des produits et des marchés, avec des structures de plus en plus décentralisées et flexibles",
+        "Les choix organisationnels sont impossibles ; stratégies de réduction des coûts et de concentration, avec des structures de plus en plus centralisées et rigides",
+        "Les choix organisationnels dépendent de l'État ; stratégies de diversification forcée, avec des structures de plus en plus bureaucratiques et formelles",
+        "Les choix organisationnels dépendent des syndicats ; stratégies de maintien de l'emploi, avec des structures de plus en plus stables et hiérarchisées"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Comment l'âge et la taille influencent-ils la structure selon Mintzberg ?",
+      "choix": [
+        "Jeune et petite : plus bureaucratique et centralisée ; plus la taille augmente, plus la structure devient souple et décentralisée",
+        "Jeune et petite : plus réactive et flexible ; plus elle grandit, plus la structure est complexe et formalisée",
+        "Ancienne et grande : plus réactive et flexible ; plus la taille diminue, plus la structure est complexe et formalisée",
+        "Jeune et petite : plus rigide et formalisée ; plus la taille augmente, plus la structure est simple (tâches polyvalentes, unités regroupées) et informelle"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète : Jeune et petite : plus réactive et flexible ; plus la taille augmente, plus la structure est complexe (tâches spécialisées, unités différenciées, administration) et formalisée"
+    },
+    {
+      "question": "Quels sont les 6 éléments fondamentaux d'une organisation selon Mintzberg ?",
+      "choix": [
+        "Sommet stratégique, cadres intermédiaires, ouvriers, bureaux d'études, services généraux, syndicats",
+        "Direction générale, middle line, noyau opérationnel, fonction RH, fonctions supports, actionnaires",
+        "Apex stratégique, ligne hiérarchique, noyau administratif, technostructure, fonctions commerciales, culture",
+        "Apex stratégique, middle line, noyau opérationnel, technostructure, fonctions supports, idéologie"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Définissez apex stratégique, middle line, noyau opérationnel, technostructure, fonctions supports et idéologie.",
+      "choix": [
+        "Cadres intermédiaires, top management, production (sortie), contrôle de gestion, soutien commercial, règles, contrats et salaires",
+        "Top management, ouvriers qualifiés, bureaux d'études, planification, soutien technique, normes, valeurs et culture",
+        "Conseil d'administration, cadres supérieurs, production (entrée), planification, soutien financier, lois, règlements et usages",
+        "Top management, cadres intermédiaires, production (sortie), planification, soutien hors cadre opérationnel, normes, valeurs et culture"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Quelles sont les 5 configurations de Mintzberg ?",
+      "choix": [
+        "Structure plate, bureaucratie mécaniste, bureaucratie managériale, forme matricielle, technocratie",
+        "Structure simple, bureaucratie mécaniste, bureaucratie professionnelle, forme divisionnelle, adhocratie",
+        "Structure simple, structure divisionnelle, structure matricielle, structure en réseau, structure virtuelle",
+        "Structure simple, bureaucratie légale, bureaucratie charismatique, forme fonctionnelle, adhocratie"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Décrivez la structure simple de Mintzberg. Donnez un exemple.",
+      "choix": [
+        "Organisation dominée par des experts en équipes de projet ; élément clé : le noyau opérationnel ; coordination par supervision directe (ex. un cabinet de conseil)",
+        "Organisation dominée par des professionnels hautement qualifiés ; élément clé : la ligne hiérarchique ; coordination par ajustement mutuel (ex. une université)",
+        "Grande organisation dominée par une technostructure puissante ; élément clé : le centre opérationnel ; coordination par standardisation des tâches (ex. un hôpital)",
+        "Petite organisation dominée par un directeur souvent fondateur-propriétaire ; élément clé : le sommet stratégique ; coordination par supervision directe (ex. une PME)"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Décrivez la bureaucratie mécaniste. Donnez un exemple.",
+      "choix": [
+        "Tâches complexes et très variées ; coordination par ajustement mutuel (ex. un cabinet de conseil en environnement dynamique)",
+        "Tâches diversifiées par domaines d'activité ; coordination par la ligne hiérarchique (ex. un grand groupe à activités diversifiées)",
+        "Tâches qualifiées et autonomes ; coordination par standardisation des compétences (ex. un hôpital ou une université)",
+        "Tâches répétitives et relativement simples ; coordination par standardisation des tâches (ex. production de masse de biens manufacturés)"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Décrivez la bureaucratie professionnelle. Donnez un exemple.",
+      "choix": [
+        "Activité exigeant des managers hautement qualifiés ; élément clé : l'apex stratégique ; coordination par supervision directe (ex. une PME familiale)",
+        "Activité exigeant des équipes pluridisciplinaires de projet ; élément clé : les fonctions supports ; coordination par ajustement mutuel (ex. un cabinet de conseil)",
+        "Activité exigeant des professionnels hautement qualifiés ; élément clé : le centre opérationnel ; coordination par standardisation des compétences (ex. santé, universités)",
+        "Activité exigeant des tâches simples et répétitives ; élément clé : la technostructure ; coordination par standardisation des tâches (ex. production de masse)"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Décrivez la forme divisionnelle. Donnez un exemple.",
+      "choix": [
+        "Activités réparties par projets confiés à des équipes responsables de leur flexibilité ; élément clé : le noyau opérationnel (ex. un cabinet de conseil)",
+        "Activités regroupées en un seul bloc dirigé par le fondateur, responsable de tous les résultats ; élément clé : le sommet stratégique (ex. une petite entreprise)",
+        "Activités standardisées confiées à des ouvriers responsables de leur rendement ; élément clé : la technostructure (ex. une usine de production en masse)",
+        "Activités réparties par grands domaines, confiés à des divisions responsables de leurs résultats ; élément clé : la ligne hiérarchique"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète : Activités réparties par grands domaines confiés à des divisions responsables de leurs résultats ; élément clé : la ligne hiérarchique (ex. grandes entreprises diversifiées)"
+    },
+    {
+      "question": "Décrivez l'adhocratie et ses deux variantes. Donnez un exemple.",
+      "choix": [
+        "Organisation flexible pour des tâches répétitives en environnement stable, coordonnée par standardisation des tâches ; mécaniste (pour elle-même) ou professionnelle (pour des clients)",
+        "Organisation rigide pour des tâches simples en environnement stable, coordonnée par supervision directe ; administrative (projets pour des clients) ou d'exploitation (pour elle-même, ex. une usine)",
+        "Organisation décentralisée pour des activités diversifiées en environnement concurrentiel, coordonnée par la ligne hiérarchique ; divisionnelle (par marché) ou fonctionnelle (par métier)",
+        "Organisation flexible pour des tâches complexes en environnement dynamique, coordonnée par ajustement mutuel ; administrative (pour elle-même) ou d'exploitation (pour des clients, ex. conseil)"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète : Organisation flexible pour des tâches complexes en environnement dynamique, coordonnée par ajustement mutuel ; administrative (projets pour elle-même) ou d'exploitation (pour des clients, ex. un cabinet de conseil)"
+    },
+    {
+      "question": "Quelle configuration de Mintzberg pour : une PME fondée et dirigée par son propriétaire ? un hôpital ? un cabinet de conseil ? une usine de production de masse ?",
+      "choix": [
+        "Bureaucratie mécaniste ; adhocratie administrative ; structure simple ; bureaucratie professionnelle",
+        "Structure simple ; bureaucratie professionnelle ; adhocratie d'exploitation ; bureaucratie mécaniste",
+        "Forme divisionnelle ; bureaucratie professionnelle ; adhocratie administrative ; structure simple",
+        "Structure simple ; adhocratie d'exploitation ; bureaucratie professionnelle ; forme divisionnelle"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Quels sont les modes de coordination des configurations de Mintzberg citées dans le cours ?",
+      "choix": [
+        "Supervision directe (structure simple), standardisation des tâches (mécaniste), standardisation des compétences (professionnelle), ajustement mutuel (adhocratie)",
+        "Standardisation des tâches (structure simple), ajustement mutuel (mécaniste), supervision directe (professionnelle), standardisation des compétences (adhocratie)",
+        "Supervision directe (adhocratie), standardisation des tâches (professionnelle), standardisation des compétences (mécaniste), ajustement mutuel (structure simple)",
+        "Ajustement mutuel (structure simple), supervision directe (mécaniste), standardisation des tâches (professionnelle), standardisation des compétences (adhocratie)"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Comment l'approche de la contingence permet-elle aux managers de s'améliorer ?",
+      "choix": [
+        "Elle leur apprend à identifier les facteurs de contingence et à adapter structures et comportements à la situation et à l'environnement",
+        "Elle leur apprend à augmenter le salaire de chaque salarié, pour garantir la fidélité de l'organisation",
+        "Elle leur apprend à suivre scrupuleusement les 14 principes de Fayol, pour garantir la discipline de l'organisation",
+        "Elle leur apprend à appliquer les mêmes méthodes éprouvées dans toutes les situations, pour garantir la cohérence de l'organisation"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Comment définit-on le leadership ? Donnez un exemple de leader.",
+      "choix": [
+        "Capacité de produire plus en réduisant les coûts de l'entreprise ; les leaders ont une méthode claire pour chronométrer le travail",
+        "Capacité de guider les autres vers des résultats ou un objectif commun ; vision claire de ce qu'on veut réaliser et pourquoi",
+        "Capacité de plaire aux autres grâce à une personnalité unique ; les leaders ont un charisme inné qui ne s'apprend pas",
+        "Capacité de contrôler les autres selon les règles de l'organisation ; les leaders ont une position hiérarchique claire dans l'organigramme"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète : Capacité de guider les autres vers les résultats souhaités ou un objectif commun ; les leaders ont une vision claire de ce qu'ils veulent réaliser et pourquoi. Il y a presque autant de définitions que de chercheurs (Northouse, 2010)."
+    },
+    {
+      "question": "Quelle différence entre leadership et management ?",
+      "choix": [
+        "Leadership : gérer les ressources financières et matérielles (budgéter, acheter) ; management : gérer les ressources humaines (recruter, former)",
+        "Leadership : utiliser l'autorité liée au statut et à l'organigramme (planifier, organiser) ; management : influencer un groupe vers les objectifs (inspirer, motiver)",
+        "Leadership : influencer un groupe (inspirer, motiver) ; management : autorité liée au statut (planifier, organiser, coordonner)",
+        "Leadership : décider seul de la stratégie (trancher, imposer) ; management : appliquer la stratégie décidée (exécuter, rendre compte)"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète : Leadership : influencer un groupe vers les objectifs (inspirer, motiver) ; management : utiliser l'autorité liée au statut et à l'organigramme (planifier, organiser, coordonner)"
+    },
+    {
+      "question": "Quelle est la thèse de Likert sur le management participatif ?",
+      "choix": [
+        "Il encourage le mieux l'efficacité : il se concentre sur l'individu isolé et récompense sa performance personnelle",
+        "Il encourage le mieux l'efficacité : il se concentre sur le groupe de travail et implique les subordonnés dans la décision",
+        "Il freine l'efficacité : il disperse l'attention du groupe de travail et retarde la décision des dirigeants",
+        "Il est neutre sur l'efficacité : il ne change rien au groupe de travail et laisse la décision aux dirigeants"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Quels sont les 4 systèmes de leadership de Likert ?",
+      "choix": [
+        "Autoritaire (décision seul), démocratique (opinions prises en compte), laissez-faire (décision par les subordonnés), participatif (consensus)",
+        "Directif (peur, sanctions), persuasif (carotte et bâton), délégatif (consultation), participatif (décision de groupe)",
+        "Directif (obéissance immédiate), visionnaire (vision), délégatif (confiance), participatif (consensus par la participation)",
+        "Directif (récompenses, consensus), persuasif (peur, menaces), délégatif (autonomie totale), participatif (consultation sans influence)"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète : Directif (peur, menaces, sanctions), persuasif (carotte et bâton), délégatif (consultation, peu d'influence), participatif (travail et décision de groupe)"
+    },
+    {
+      "question": "Quelles sont les caractéristiques du système participatif de Likert ?",
+      "choix": [
+        "Contrôle étroit des tâches par un contremaître",
+        "Décisions prises seul par le leader, après consultation formelle",
+        "Soutien au sein du groupe et entre les membres et le leader",
+        "Résolution de problèmes en groupe et consensus",
+        "Contribution de chaque personne respectée"
+      ],
+      "reponse": [
+        "Soutien au sein du groupe et entre les membres et le leader",
+        "Résolution de problèmes en groupe et consensus",
+        "Contribution de chaque personne respectée"
+      ]
+    },
+    {
+      "question": "Quels deux types de leaders Likert distingue-t-il ?",
+      "choix": [
+        "Centré sur la vision (stratégie, avenir, charismatique : résultats incertains) ou cherchant à appliquer les règles (plus de discipline)",
+        "Centré sur les résultats financiers (chiffres, budget, rentable : meilleurs résultats) ou cherchant à comprendre les attitudes des clients (plus de ventes)",
+        "Centré sur les tâches (suivi, contrôle, autocratique : pires résultats) ou cherchant à comprendre les attitudes des employés (plus de motivation et d'implication)",
+        "Centré sur les tâches (suivi, contrôle, autocratique : meilleurs résultats) ou cherchant à plaire aux employés (moins de performance)"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Comment Lewin a-t-il mené son expérience sur la consommation de viande et que montre-t-elle ?",
+      "choix": [
+        "Deux groupes de femmes, l'un en discussion, l'autre en conférences : 32 % du premier changent leurs habitudes, donc la persuasion renforce les opinions",
+        "Deux groupes de femmes, l'un en conférences, l'autre en discussion : 32 % du second changent leurs habitudes, donc la participation renforce les opinions",
+        "Deux groupes de cadres, l'un en formation, l'autre en autoformation : 32 % du second changent leur style, donc l'autonomie renforce l'efficacité",
+        "Deux groupes d'ouvriers, l'un éclairé, l'autre non : 32 % du premier augmentent leur productivité, donc l'éclairage renforce la motivation"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète : Deux groupes de femmes, l'un en conférences de médecins, l'autre en discussion entre elles : 32 % du second changent vraiment leurs habitudes, donc la participation renforce les opinions"
+    },
+    {
+      "question": "Quels sont les 3 styles de leadership de Lewin ?",
+      "choix": [
+        "Visionnaire (vision), coach (développement), chef de file (exemple), affiliatif (harmonie)",
+        "Directif (peur et sanctions), persuasif (carotte et bâton), participatif (consensus du groupe)",
+        "Autoritaire (décide en groupe), démocratique (décide seul), laissez-faire (le dirigeant décide mais s'efface)",
+        "Autoritaire (décide seul), démocratique (décide en écoutant), laissez-faire (les subordonnés décident)"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète : Autoritaire (décide seul), démocratique (décide mais prend en compte les opinions), laissez-faire (les subordonnés décident et organisent)"
+    },
+    {
+      "question": "Quelle différence entre le style démocratique et le laissez-faire chez Lewin ?",
+      "choix": [
+        "Démocratique : le dirigeant consulte puis impose ; laissez-faire : le dirigeant absent est remplacé par un contremaître",
+        "Démocratique : le dirigeant décide mais écoute ; laissez-faire : les subordonnés décident et organisent",
+        "Démocratique : le groupe décide à l'unanimité ; laissez-faire : le dirigeant délègue la décision à un ingénieur",
+        "Démocratique : les subordonnés décident à la majorité ; laissez-faire : le dirigeant décide toujours mais n'écoute pas"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète : Démocratique : le dirigeant décide toujours mais écoute ; laissez-faire : les subordonnés ont le pouvoir de décision et organisent le travail"
+    },
+    {
+      "question": "Quel est le message central de la typologie de Goleman ?",
+      "choix": [
+        "Chaque style correspond à une situation : un bon leader en change selon le contexte ; un style est un outil",
+        "Un bon leader applique la même méthode que ses concurrents ; un style est un modèle universel, pas un outil",
+        "Un bon leader choisit le style directif en toute situation pour garantir les résultats ; un style est une règle, pas un outil",
+        "Chaque leader possède un style unique qui s'impose en toute situation ; un style est un trait de personnalité, pas un outil"
+      ],
+      "reponse": 0,
+      "explication": "Réponse complète : Chaque style correspond à une situation : un bon leader change de style selon le contexte ; un style est un outil, pas un trait de personnalité"
+    },
+    {
+      "question": "Quels sont les 6 styles de leadership de Goleman ?",
+      "choix": [
+        "Directif, visionnaire, collaboratif (affiliatif), participatif, chef de file, coach",
+        "Directif, charismatique, bureaucratique, participatif, chef de projet, mentor",
+        "Autoritaire, démocratique, laissez-faire, participatif, persuasif, délégatif",
+        "Visionnaire, stratège, coordinateur, participatif, chef d'orchestre, formateur"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Quels styles de Goleman ont un impact positif, négatif ou plutôt positif ?",
+      "choix": [
+        "Négatif : directif et chef de file ; plutôt positif : visionnaire ; positif : collaboratif, participatif et coach",
+        "Négatif : participatif et collaboratif ; plutôt positif : coach ; positif : directif, visionnaire et chef de file",
+        "Négatif : directif et coach ; plutôt positif : chef de file ; positif : visionnaire, collaboratif et participatif",
+        "Négatif : visionnaire et coach ; plutôt positif : directif ; positif : collaboratif, participatif et chef de file"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Décrivez le style directif de Goleman : phrase type, utilisation optimale.",
+      "choix": [
+        "« Faites ce que je fais, tout de suite » : fixe des standards élevés, utile pour obtenir des résultats rapides avec une équipe compétente",
+        "« Venez avec moi » : mobilise autour d'une vision, utile pour une transformation ou quand une direction claire est requise",
+        "« Qu'en pensez-vous ? » : crée le consensus, utile pour faire émerger des idées grâce à l'intelligence collective",
+        "« Faites ce que je vous dis » : obéissance immédiate, utile en crise ou pour un changement rapide"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète : « Faites ce que je vous dis » : obéissance immédiate, utile en crise, pour amorcer un changement rapide ou avec un collaborateur qui pose un problème"
+    },
+    {
+      "question": "Décrivez le style visionnaire de Goleman : phrase type, utilisation optimale.",
+      "choix": [
+        "« Oui, essayez ça » : développe les personnes, utile pour accompagner un collaborateur performant et motivé",
+        "« Les collaborateurs d'abord » : crée l'harmonie, utile pour résoudre des désaccords ou motiver en période difficile",
+        "« Faites ce que je vous dis » : exige l'obéissance, utile en crise ou pour amorcer un changement rapide",
+        "« Venez avec moi » : mobilise autour d'une vision, utile pour une transformation ou quand une direction claire est requise"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Décrivez le style collaboratif (affiliatif) de Goleman : phrase type, utilisation optimale.",
+      "choix": [
+        "« Qu'en pensez-vous ? » : crée le consensus, utile pour faire émerger des idées grâce à l'intelligence collective",
+        "« Les collaborateurs d'abord » : harmonie et liens émotionnels, utile pour résoudre des désaccords ou en période difficile",
+        "« Venez avec moi » : mobilise autour d'une vision, utile pour apporter une vision lors d'une transformation",
+        "« Faites ce que je fais, tout de suite » : fixe des standards élevés, utile pour obtenir des résultats rapides"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète : « Les collaborateurs d'abord » : crée l'harmonie et des liens émotionnels, utile pour résoudre des désaccords ou motiver en période difficile"
+    },
+    {
+      "question": "Décrivez le style participatif de Goleman : phrase type, utilisation optimale.",
+      "choix": [
+        "« Qu'en pensez-vous ? » : consensus par la participation, utile pour faire émerger l'intelligence collective",
+        "« Oui, essayez ça » : développe les personnes à long terme, utile pour accompagner un collaborateur performant",
+        "« Les collaborateurs d'abord » : crée l'harmonie, utile pour résoudre des désaccords ou motiver en période difficile",
+        "« Faites ce que je vous dis » : exige l'obéissance, utile en crise ou pour un collaborateur qui pose problème"
+      ],
+      "reponse": 0,
+      "explication": "Réponse complète : « Qu'en pensez-vous ? » : crée le consensus par la participation, utile pour faire émerger des idées grâce à l'intelligence collective"
+    },
+    {
+      "question": "Décrivez le style chef de file de Goleman : phrase type, utilisation optimale, impact.",
+      "choix": [
+        "« Faites ce que je vous dis » : standards d'obéissance élevés, utile pour un collaborateur qui pose problème ; impact positif",
+        "« Venez avec moi » : standards de vision élevés, utile pour une transformation avec une équipe peu motivée ; impact plutôt positif",
+        "« Oui, essayez ça » : standards de développement élevés, utile pour des résultats lents avec une équipe peu compétente ; impact positif",
+        "« Faites ce que je fais » : standards élevés, utile pour des résultats rapides avec une équipe compétente ; impact négatif"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète : « Faites ce que je fais, tout de suite » : standards de performance élevés, utile pour des résultats rapides avec une équipe très motivée et compétente ; impact négatif"
+    },
+    {
+      "question": "Décrivez le style coach de Goleman : phrase type, utilisation optimale, impact.",
+      "choix": [
+        "« Faites ce que je vous dis » : développe l'obéissance à long terme, utile pour un collaborateur qui pose problème ; impact négatif",
+        "« Faites ce que je fais, tout de suite » : développe les résultats à court terme, utile pour une équipe très compétente ; impact négatif",
+        "« Qu'en pensez-vous ? » : développe le consensus à long terme, utile pour une équipe en désaccord ; impact positif",
+        "« Oui, essayez ça » : développe les personnes à long terme, utile pour accompagner un collaborateur performant ; impact positif"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète : « Oui, essayez ça » : développe les personnes à long terme, utile pour accompagner un collaborateur performant et motivé à être plus efficace ; impact positif"
+    },
+    {
+      "question": "Quelles compétences émotionnelles Goleman associe-t-il au visionnaire, au collaboratif, au participatif et au coach ?",
+      "choix": [
+        "Visionnaire : performance, initiative, self-control ; collaboratif : collaboration, travail d'équipe ; participatif : empathie, communication ; coach : performance, conscience",
+        "Visionnaire : self-control, initiative ; collaboratif : performance, conscience ; participatif : confiance en soi, empathie ; coach : collaboration, lien",
+        "Visionnaire : confiance en soi, empathie, catalyseur ; collaboratif : empathie, lien, communication ; participatif : collaboration, équipe ; coach : développement des autres, empathie",
+        "Visionnaire : empathie, communication ; collaboratif : confiance en soi, catalyseur de changement ; participatif : développement des autres ; coach : travail d'équipe"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète : Visionnaire : confiance en soi, empathie, catalyseur de changement ; collaboratif : empathie, lien, communication ; participatif : collaboration, travail d'équipe ; coach : développement des autres, empathie"
+    },
+    {
+      "question": "Quels styles de Goleman donnent le meilleur climat et la meilleure performance commerciale ?",
+      "choix": [
+        "Les dirigeants qui maîtrisent six styles, mais sans jamais en changer selon le contexte",
+        "Les dirigeants qui maîtrisent un seul style, en particulier le directif, le chef de file ou le visionnaire",
+        "Les dirigeants qui maîtrisent quatre styles ou plus, en autoritaire (= visionnaire), démocratique (= participatif), affiliatif (= collaboratif) et coaching (= coach)",
+        "Les dirigeants qui maîtrisent deux styles, en particulier directif et chef de file, pour obtenir des résultats rapides"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Pourquoi Goleman dit-il qu'un bon leader change de style ? Donnez un exemple.",
+      "choix": [
+        "Chaque style est adapté à une génération : directif pour la génération Z, coach pour la génération Y, participatif pour les baby-boomers",
+        "Chaque style est adapté à une situation : directif en crise, coach pour développer, collaboratif pour apaiser",
+        "Chaque style est adapté à une personnalité : directif pour les introvertis, coach pour les extravertis, participatif pour les indécis",
+        "Chaque style est adapté à un secteur : directif dans les services, coach dans l'industrie, participatif dans l'administration"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète : Chaque style est adapté à une situation : directif en crise, coach pour développer un collaborateur performant, collaboratif pour apaiser un désaccord"
+    },
+    {
+      "question": "Mini-cas : une chaîne de restauration rapide impose des gestes standardisés, des temps chronométrés et un superviseur qui contrôle chaque poste. Le turn-over est très élevé. Quelle théorie explique l'organisation de ce travail ?",
+      "choix": [
+        "Le taylorisme : time studies, One Best Way, division horizontale du travail et contrôle de chaque geste",
+        "Le fordisme : chaîne de montage, grandes séries, five dollars a day et production en flux continu",
+        "La bureaucratie de Weber : hiérarchie claire, compétences légales, promotion à l'ancienneté et contrôle strict",
+        "Le toyotisme : absence de stock, flux tendu, juste-à-temps et forte réactivité au marché"
+      ],
+      "reponse": 0,
+      "explication": "Les gestes standardisés et chronométrés renvoient aux time studies et au One Best Way de Taylor ; le superviseur renvoie au contrôle (5e principe de l'OST)."
+    },
+    {
+      "question": "Mini-cas (fast-food) : le salaire est correct mais le travail est répétitif, sans autonomie ni reconnaissance, et les employés partent vite. Comment l'analyse-t-on avec Herzberg ?",
+      "choix": [
+        "Le salaire est un facteur d'hygiène : sa hausse suffirait à motiver durablement ; les facteurs de motivation sont secondaires",
+        "Le salaire est un facteur de motivation : son niveau explique le turn-over ; il manque des facteurs d'hygiène (conditions, relations)",
+        "Le salaire est un facteur de motivation : il suffit à motiver ; l'absence de reconnaissance est sans effet sur le départ des employés",
+        "Le salaire est un facteur d'hygiène : il évite l'insatisfaction sans motiver ; il manque reconnaissance, responsabilités, intérêt"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète : Le salaire est un facteur d'hygiène : il évite l'insatisfaction mais ne motive pas ; il manque des facteurs de motivation (reconnaissance, responsabilités, intérêt)"
+    },
+    {
+      "question": "Mini-cas (fast-food) : le manager contrôle tout et considère que ses employés évitent le travail s'il ne les surveille pas. Quelle théorie de McGregor s'applique et quel cercle observe-t-on ?",
+      "choix": [
+        "La théorie Y : cercle vicieux de méfiance, contrôle accru, démotivation, baisse de productivité",
+        "La théorie X : cercle vicieux de méfiance, contrôle accru, démotivation, baisse de productivité",
+        "La théorie Y : cercle vertueux de confiance, autonomie, motivation, hausse de productivité",
+        "La théorie X : cercle vertueux de confiance, autonomie, motivation, hausse de productivité"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Mini-cas (fast-food) : quelles pistes proposeriez-vous pour réduire le turn-over ?",
+      "choix": [
+        "Renforcer le contrôle des superviseurs sur chaque poste (théorie X)",
+        "Mieux répondre aux besoins d'autonomie, de compétence et d'appartenance (Ryan et Deci)",
+        "Passer à un management participatif de type théorie Y (McGregor, Likert)",
+        "Accélérer les cadences et resserrer le chronométrage (Taylor)",
+        "Enrichir les tâches et donner de l'autonomie (Herzberg)",
+        "Reconnaître le travail et renforcer l'appartenance à l'équipe (Mayo, Maslow)"
+      ],
+      "reponse": [
+        "Mieux répondre aux besoins d'autonomie, de compétence et d'appartenance (Ryan et Deci)",
+        "Passer à un management participatif de type théorie Y (McGregor, Likert)",
+        "Enrichir les tâches et donner de l'autonomie (Herzberg)",
+        "Reconnaître le travail et renforcer l'appartenance à l'équipe (Mayo, Maslow)"
+      ]
+    },
+    {
+      "question": "Mini-cas (fast-food) : quels besoins de la pyramide de Maslow ne sont probablement pas satisfaits chez ces employés ?",
+      "choix": [
+        "Les besoins d'appartenance (être accepté, écouté) uniquement : les équipes se connaissent mal et se parlent peu",
+        "Aucun besoin : le salaire satisfait tous les niveaux de la pyramide pour des employés motivés par l'argent",
+        "Besoins d'estime (reconnaissance) et d'accomplissement (développer ses capacités) : travail répétitif, sans autonomie",
+        "Les besoins physiologiques (nourriture, repos) et de sécurité : le salaire est trop bas pour vivre et l'emploi est précaire"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète : Les besoins d'estime (être reconnu, valorisé) et d'accomplissement (développer ses capacités) : le travail est répétitif et sans autonomie"
+    },
+    {
+      "question": "Mini-cas (fast-food) : quelles limites du taylorisme et du fordisme retrouve-t-on dans cette organisation ?",
+      "choix": [
+        "Prix trop élevés pour le consommateur",
+        "Démotivation et turn-over élevé",
+        "Aucune autonomie ni initiative",
+        "Stocks excessifs et gaspillages de matières",
+        "Personne ne voit le résultat final",
+        "Travail répétitif et déshumanisant (cf. Les Temps modernes)"
+      ],
+      "reponse": [
+        "Démotivation et turn-over élevé",
+        "Aucune autonomie ni initiative",
+        "Personne ne voit le résultat final",
+        "Travail répétitif et déshumanisant (cf. Les Temps modernes)"
+      ]
+    },
+    {
+      "question": "Mini-cas : une start-up de 8 personnes fonctionne par ajustements informels. Après une levée de fonds, elle passe à 200 salariés, ouvre plusieurs divisions et peine à se coordonner. Quel facteur de contingence explique ses difficultés ?",
+      "choix": [
+        "La technologie (Woodward) : le système de production détermine la structure, qui est restée artisanale",
+        "La taille et l'âge (Mintzberg) : plus la taille augmente, plus la structure se complexifie et se formalise",
+        "Le style de leadership (Goleman) : le fondateur n'a pas su adopter le style coach",
+        "L'environnement stable (Lawrence et Lorsch) : l'entreprise devrait garder une structure centralisée"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Mini-cas (start-up) : quelle évolution de configuration de Mintzberg observe-t-on ?",
+      "choix": [
+        "Du passage de la bureaucratie mécaniste à une structure simple, plus souple et informelle",
+        "Du passage de la bureaucratie professionnelle à une structure simple, plus souple et centralisée",
+        "Du passage de la forme divisionnelle à une adhocratie administrative, plus souple et informelle",
+        "Du passage de la structure simple à une forme plus formalisée (divisionnelle ou mécaniste)"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète : Du passage de la structure simple à une forme plus formalisée (divisionnelle, voire bureaucratie mécaniste)"
+    },
+    {
+      "question": "Mini-cas (start-up) : comment Lawrence et Lorsch expliquent-ils les difficultés de coordination des nouvelles divisions ?",
+      "choix": [
+        "Plus d'intégration (fusion des divisions) appelle moins de différenciation : il faut supprimer les divisions",
+        "Plus de différenciation (divisions) appelle moins d'intégration : chaque division doit rester autonome",
+        "La différenciation et l'intégration sont sans lien : les difficultés viennent seulement de la taille",
+        "Plus de différenciation (divisions) appelle plus d'intégration : la coordination des sous-unités doit être renforcée"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Mini-cas (start-up) : la start-up évolue sur un marché très innovant et instable. Quelle structure Lawrence et Lorsch recommandent-ils ?",
+      "choix": [
+        "Une structure plus formalisée, plus centralisée et standardisée (comme sur le marché des vêtements de sport)",
+        "Une structure très hiérarchisée, avec contrôle strict de chaque tâche (comme dans une bureaucratie mécaniste)",
+        "Une structure stable, sans changement d'organisation avant plusieurs années (comme dans une administration)",
+        "Une structure moins formalisée, plus décentralisée et plus adaptable (comme sur le marché des smartphones)"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Mini-cas (start-up) : la direction décide de diversifier ses produits et ses marchés. Quel apport de Chandler mobiliser ?",
+      "choix": [
+        "La stratégie détermine la structure : en environnement complexe et incertain, différencier produits et marchés appelle des structures flexibles",
+        "La structure détermine la stratégie : dans un environnement stable, la spécialisation appelle des structures centralisées et rigides",
+        "La taille détermine la structure : dans une petite entreprise, la proximité appelle des structures simples et informelles",
+        "La technologie détermine la structure : dans un environnement industriel, la production de masse appelle des structures bureaucratiques"
+      ],
+      "reponse": 0,
+      "explication": "Réponse complète : La stratégie détermine la structure : dans un environnement complexe et incertain, la différenciation des produits appelle des structures décentralisées et flexibles"
+    },
+    {
+      "question": "Mini-cas : un nouveau manager reprend une équipe démotivée, contrôle tout et n'accorde aucune autonomie. Quelle est la vision de l'homme qui guide son management selon McGregor ?",
+      "choix": [
+        "La théorie X : l'individu évite le travail et la responsabilité, il faut donc le contrôler et le diriger",
+        "La hiérarchie des besoins : l'individu satisfait ses besoins successivement, il faut donc le rémunérer",
+        "La théorie bi-factorielle : l'individu réagit à deux types de facteurs, il faut donc améliorer l'hygiène",
+        "La théorie Y : l'individu s'autodirige et cherche les responsabilités, il faut donc lui faire confiance"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Mini-cas (manager) : comment Hawthorne (Mayo) éclaire-t-il la démotivation de l'équipe ?",
+      "choix": [
+        "Les salariés ont besoin d'écoute, de reconnaissance et d'appartenance ; l'argent n'est pas le seul moteur",
+        "Les salariés ont besoin d'un éclairage plus adapté et de pauses plus fréquentes ; les conditions physiques priment",
+        "Les salariés ont besoin d'une structure plus formelle et d'une hiérarchie plus visible ; l'informel est à combattre",
+        "Les salariés ont besoin d'un contrôle renforcé et de consignes précises ; l'argent est leur seule motivation"
+      ],
+      "reponse": 0,
+      "explication": "Réponse complète : Les salariés ont besoin d'écoute, de reconnaissance et d'appartenance à un groupe ; l'argent n'est pas leur seule motivation"
+    },
+    {
+      "question": "Mini-cas (manager) : quelles théories lui conseilleriez-vous de mobiliser pour remotiver l'équipe ?",
+      "choix": [
+        "Ryan et Deci : autonomie, compétence, appartenance",
+        "Taylor : renforcer le chronométrage et le salaire à la pièce",
+        "Lewin : passer du style autoritaire à démocratique",
+        "Fordisme : accentuer la division horizontale du travail",
+        "Likert : passer d'un système directif à participatif",
+        "McGregor : passer de la théorie X à la théorie Y"
+      ],
+      "reponse": [
+        "Ryan et Deci : autonomie, compétence, appartenance",
+        "Lewin : passer du style autoritaire à démocratique",
+        "Likert : passer d'un système directif à participatif",
+        "McGregor : passer de la théorie X à la théorie Y"
+      ]
+    },
+    {
+      "question": "Mini-cas (manager) : lors d'une crise, le manager doit réagir très vite. Quel style de Goleman est le plus adapté sur le moment ?",
+      "choix": [
+        "Le style directif : obéissance immédiate, utile en crise, avec retour ensuite à un style plus collaboratif",
+        "Le style coach (« oui, essayez ça ») : développe les personnes à long terme, utile pour un collaborateur performant",
+        "Le style participatif (« qu'en pensez-vous ? ») : crée le consensus, utile pour faire émerger des idées",
+        "Le style visionnaire (« venez avec moi ») : mobilise autour d'une vision, utile pour une transformation"
+      ],
+      "reponse": 0,
+      "explication": "Réponse complète : Le style directif (« faites ce que je vous dis ») : obéissance immédiate, utile en crise, avec retour ensuite à un style plus collaboratif"
+    },
+    {
+      "question": "Mini-cas (manager) : une fois la crise passée, quels styles de Goleman lui conseiller pour rétablir le climat ?",
+      "choix": [
+        "Chef de file uniquement : il a un impact négatif mais fixe des standards élevés pour toute l'équipe",
+        "Collaboratif (harmonie), participatif (consensus) ou coach : impact positif sur le climat",
+        "Directif uniquement : il a un impact négatif mais garantit l'obéissance et donc un bon climat",
+        "Directif et chef de file : ils ont un impact négatif mais produisent des résultats immédiats sur le climat"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète : Collaboratif (harmonie, liens), participatif (consensus) ou coach (développement) : ils ont un impact positif sur le climat"
+    },
+    {
+      "question": "Mini-cas : une usine automobile passe de 10 h à 2 h 30 par véhicule grâce à un convoyeur, des pièces interchangeables et des salaires doublés. Quel modèle illustre-t-elle ?",
+      "choix": [
+        "Le fordisme : travail à la chaîne, standardisation, « five dollars a day » (production et consommation de masse)",
+        "Le taylorisme pur : étude des gestes, salaire à la pièce, management fonctionnel, sans mécanisation",
+        "Le toyotisme : flux tendu, juste-à-temps, petites séries, réactivité au marché et à la demande de variété",
+        "L'administration de Fayol : 14 principes, unité de commandement, centralisation et organigramme hiérarchique"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Mini-cas : une usine passe de grandes séries standardisées à des petites quantités en flux tendu, sans stock, pour répondre à une demande de variété et de qualité. Quel modèle adopte-t-elle ?",
+      "choix": [
+        "Le toyotisme : stratégie post-fordiste (absence de stock, flux tendu, juste-à-temps)",
+        "Le fordisme : stratégie de production de masse (grands stocks, grandes séries, convoyeur)",
+        "Le taylorisme : stratégie de chronométrage (time studies, salaire à la pièce, One Best Way)",
+        "L'adhocratie : stratégie de projets (équipes éphémères, ajustement mutuel, tâches complexes)"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Mini-cas : dans un atelier, chaque ouvrier reçoit des consignes de quatre contremaîtres spécialisés (préparation, mise en œuvre, qualité, entretien). Quel principe est remis en cause ?",
+      "choix": [
+        "La division du travail (Taylor) : le management fonctionnel supprime la séparation entre concepteurs et exécutants",
+        "La discipline (Fayol) : le management fonctionnel de Taylor laisse les ouvriers choisir leurs consignes",
+        "L'unité de commandement (Fayol) : le management fonctionnel de Taylor donne à l'ouvrier plusieurs supérieurs",
+        "L'unité de direction (Fayol) : le management fonctionnel de Taylor donne à chaque groupe plusieurs buts"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Mini-cas : un directeur se plaint que ses cadres, formés uniquement en maths et technique, ne savent pas manager. Quel auteur et quelle idée mobiliser ?",
+      "choix": [
+        "Mayo : le management repose sur l'écoute des groupes informels ; les dirigeants doivent communiquer de façon bidirectionnelle",
+        "Fayol : le management peut et doit être enseigné ; les dirigeants sont éloignés du terrain et sans doctrine administrative",
+        "Weber : le management repose sur la domination légitime ; les dirigeants doivent être choisis selon leur charisme",
+        "Taylor : le management repose sur l'étude scientifique du travail ; les dirigeants doivent chronométrer les tâches des ouvriers"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Mini-cas : une administration recrute sur concours selon les qualifications, rémunère par un salaire fixe, promeut à l'ancienneté, et contrôle strictement le travail dans une hiérarchie définie. Quel modèle illustre-t-elle ?",
+      "choix": [
+        "L'adhocratie de Mintzberg, fondée sur l'ajustement mutuel et les équipes de projet",
+        "La bureaucratie de Max Weber, système rationnel et pilier d'une administration efficace",
+        "L'organisation scientifique du travail de Taylor, fondée sur le chronométrage et le salaire à la pièce",
+        "L'école des relations humaines de Mayo, fondée sur les groupes informels et la reconnaissance"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Mini-cas : un chef de service oblige ses équipes à obéir sous la menace d'une sanction, alors que son collègue est suivi volontairement parce qu'il est jugé légitime. Quelle distinction de Weber ?",
+      "choix": [
+        "Le premier exerce une domination légale, le second une domination charismatique, mais toutes deux illégitimes",
+        "Le premier exerce un leadership (inspirer), le second un management (planifier, organiser, coordonner)",
+        "Le premier exerce un pouvoir (forcer l'obéissance), le second une autorité (obéissance volontaire)",
+        "Le premier exerce une autorité (se faire obéir volontairement), le second un pouvoir (forcer l'obéissance)"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète : Le premier exerce un pouvoir (forcer l'obéissance), le second une autorité (se faire obéir volontairement, domination légitime)"
+    },
+    {
+      "question": "Mini-cas : un hôpital repose sur des médecins hautement qualifiés qui travaillent de façon autonome, avec des compétences reconnues. Quelle configuration de Mintzberg ?",
+      "choix": [
+        "L'adhocratie d'exploitation : équipes de projet pour des clients, coordination par ajustement mutuel",
+        "La bureaucratie professionnelle : centre opérationnel clé, coordination par standardisation des compétences",
+        "La bureaucratie mécaniste : tâches simples et répétitives, coordination par standardisation des tâches",
+        "La structure simple : sommet stratégique clé, coordination par supervision directe du propriétaire"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Mini-cas : un cabinet de conseil monte des équipes de projet temporaires pour ses clients, sur des missions complexes dans un environnement changeant. Quelle configuration de Mintzberg ?",
+      "choix": [
+        "La forme divisionnelle : divisions responsables de leurs résultats, coordonnées par la ligne hiérarchique",
+        "L'adhocratie administrative : organisation flexible travaillant pour elle-même, coordonnée par ajustement mutuel",
+        "La bureaucratie mécaniste : tâches répétitives et simples, coordonnées par standardisation des tâches",
+        "L'adhocratie d'exploitation : organisation flexible travaillant pour des clients, coordonnée par ajustement mutuel"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Mini-cas : un grand groupe diversifié confie chaque métier à une division responsable de ses résultats. Quelle configuration de Mintzberg et quel risque selon Lawrence et Lorsch ?",
+      "choix": [
+        "La forme divisionnelle (ligne hiérarchique clé) ; faible différenciation, donc besoin d'une intégration réduite entre divisions",
+        "La forme divisionnelle (ligne hiérarchique clé) ; forte différenciation, donc besoin d'une intégration renforcée entre divisions",
+        "L'adhocratie (noyau opérationnel clé) ; faible différenciation, donc besoin d'une autonomie accrue entre divisions",
+        "La structure simple (sommet stratégique clé) ; forte différenciation, donc besoin d'une intégration renforcée entre divisions"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Mini-cas : une entreprise de vêtements de sport (peu d'innovation) et une entreprise de smartphones (beaucoup d'innovation) comparent leur organisation. Que prévoit Lawrence et Lorsch ?",
+      "choix": [
+        "Vêtements de sport : structure adhocratique ; smartphones : structure bureaucratique, en raison de leur taille respective",
+        "Vêtements de sport : structure moins formalisée et plus décentralisée ; smartphones : structure plus centralisée et standardisée",
+        "Vêtements de sport : plus centralisée, standardisée ; smartphones : moins formalisée, plus décentralisée",
+        "Les deux entreprises : même structure, car il existe un One Best Way indépendant de l'environnement industriel"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète : Vêtements de sport : structure plus centralisée et standardisée ; smartphones : structure moins formalisée, plus décentralisée et adaptable"
+    },
+    {
+      "question": "Mini-cas : en 2020, le Covid-19 oblige une entreprise à passer au télétravail du jour au lendemain. De quel type de facteur de contingence s'agit-il et quel est le rôle du manager ?",
+      "choix": [
+        "Un facteur stratégique choisi par la direction ; le manager doit imposer les mêmes règles qu'avant la crise",
+        "Un facteur de taille lié à l'effectif ; le manager doit recruter pour retrouver sa structure d'origine",
+        "Un facteur environnemental imprévisible ; le manager doit l'identifier et adapter structures et comportements",
+        "Un facteur interne prévisible ; le manager doit l'ignorer et maintenir le One Best Way adopté avant la crise"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète : Un facteur environnemental imprévisible ; le manager doit l'identifier, l'intégrer à ses choix et adapter structures et comportements"
+    },
+    {
+      "question": "Mini-cas : deux entreprises d'un même secteur font face à la même crise de marché mais réagissent différemment (l'une diversifie et décentralise, l'autre se recentre). Quel auteur l'explique ?",
+      "choix": [
+        "Lawrence et Lorsch : l'environnement impose la même structure à toutes les entreprises d'un même secteur",
+        "Woodward : la technologie de production impose la même structure à toutes les entreprises d'un même secteur",
+        "Chandler : face à une même pression, les entreprises réagissent différemment, des choix sont possibles",
+        "Taylor : la méthode scientifique impose la même organisation à toutes les entreprises d'un même secteur"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète : Chandler : les entreprises réagissent différemment à des pressions identiques, des choix organisationnels sont possibles (rejet du déterminisme marchand)"
+    },
+    {
+      "question": "Mini-cas : une entreprise augmente fortement les salaires mais constate que la motivation reste faible. Quel auteur éclaire ce constat ?",
+      "choix": [
+        "Herzberg : le salaire est un facteur d'hygiène, qui évite l'insatisfaction sans créer de motivation durable",
+        "Weber : le salaire fixe est un critère de la bureaucratie, donc une hausse devrait relancer la discipline",
+        "Taylor : le salaire est le seul facteur de motivation, donc une hausse devrait relancer la productivité",
+        "Ford : le salaire doublé fidélise les ouvriers, donc une hausse devrait relancer la productivité"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Mini-cas : un salarié reste le soir pour finir un projet qui le passionne ; un autre le fait pour toucher une prime. Quels types de motivation ?",
+      "choix": [
+        "Les deux : motivation intrinsèque, car les deux restent volontairement au travail après les horaires",
+        "Les deux : motivation extrinsèque, car les deux restent au travail à cause d'une contrainte de l'organisation",
+        "Le premier : motivation intrinsèque (intérêt pour l'activité) ; le second : motivation extrinsèque (récompense extérieure)",
+        "Le premier : motivation extrinsèque (récompense extérieure) ; le second : motivation intrinsèque (intérêt pour l'activité)"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Mini-cas : la direction visite une équipe, s'intéresse à son travail, et la productivité augmente alors qu'aucune condition matérielle n'a changé. Quelle expérience célèbre retrouve-t-on ?",
+      "choix": [
+        "L'expérience de Lewin sur la viande : la discussion de groupe renforce les opinions et modifie les habitudes",
+        "L'effet Hawthorne (Mayo) : l'intérêt porté aux travailleurs crée un effet de motivation quand ils sont observés",
+        "L'étude de Lawrence et Lorsch : l'environnement instable crée un effet de décentralisation et améliore l'adaptation",
+        "Les time studies (Taylor) : le chronométrage des gestes crée un effet de rendement et améliore la productivité"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète : L'effet Hawthorne (Mayo) : l'intérêt porté aux travailleurs crée un effet de motivation et améliore leur comportement quand ils sont observés"
+    },
+    {
+      "question": "Mini-cas : un jeune salarié de la génération Z quitte son poste bien payé pour une entreprise offrant flexibilité, formation et équilibre vie pro/perso. Que montre cet exemple ?",
+      "choix": [
+        "Les besoins sont satisfaits par le contrôle : la discipline reste le premier levier de motivation, ce qui confirme Taylor",
+        "Les besoins sont figés : l'ordre de la pyramide de Maslow s'applique à toutes les générations de la même façon",
+        "Les besoins sont universels : le salaire reste le premier levier de motivation, ce qui confirme la hiérarchie de Maslow",
+        "Les besoins ne sont peut-être pas universels : travail moins central pour cette génération, ce qui questionne Maslow"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète : Les besoins ne sont peut-être pas universels : cette génération accorde au travail une place moins centrale, ce qui questionne la hiérarchie de Maslow"
+    },
+    {
+      "question": "Mini-cas : un manager organise des réunions où l'équipe discute des problèmes et décide ensemble, avec un fort soutien mutuel. Quel système de Likert et quel style de Goleman ?",
+      "choix": [
+        "Le système délégatif (Likert) et le style visionnaire (« venez avec moi ») de Goleman",
+        "Le système persuasif (Likert) et le style chef de file (« faites ce que je fais ») de Goleman",
+        "Le système directif (Likert) et le style directif (« faites ce que je vous dis ») de Goleman",
+        "Le système participatif (Likert) et le style participatif (« qu'en pensez-vous ? ») de Goleman"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Mini-cas : un dirigeant prend toutes les décisions sans consulter ses équipes ; un autre décide mais écoute les avis ; un troisième laisse l'équipe s'organiser. Quels styles de Lewin ?",
+      "choix": [
+        "Autoritaire, laissez-faire, démocratique",
+        "Laissez-faire, démocratique, autoritaire",
+        "Autoritaire, démocratique, laissez-faire",
+        "Démocratique, autoritaire, laissez-faire"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Mini-cas : étudiants en projet de groupe, vous choisissez vos tâches, maîtrisez votre sujet et appréciez vos coéquipiers. Quels besoins de l'autodétermination sont satisfaits ?",
+      "choix": [
+        "Hygiène (choix des tâches), motivation (maîtrise du sujet), satisfaction (lien avec les coéquipiers)",
+        "Contrôle (choix des tâches), rendement (maîtrise du sujet), discipline (lien avec les coéquipiers)",
+        "Sécurité (choix des tâches), estime (maîtrise du sujet), accomplissement (lien avec les coéquipiers)",
+        "Autonomie (choix des tâches), compétence (maîtrise), appartenance sociale (lien avec les coéquipiers)"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète : Autonomie (choix des tâches), compétence (maîtrise du sujet), appartenance sociale (lien avec les coéquipiers)"
+    },
+    {
+      "question": "Mini-cas : pour votre présentation orale, vous choisissez Taylor et une entreprise de livraison dont les coursiers sont chronométrés et payés à la course. Quels éléments du taylorisme citer ?",
+      "choix": [
+        "Contrôle de chaque geste (suivi par application)",
+        "Five dollars a day (salaire doublé)",
+        "Juste-à-temps sans stock (toyotisme)",
+        "Time studies et One Best Way (chronométrage)",
+        "Division verticale (algorithme qui conçoit, coursiers qui exécutent)",
+        "Rémunération au rendement (paiement à la course)"
+      ],
+      "reponse": [
+        "Contrôle de chaque geste (suivi par application)",
+        "Time studies et One Best Way (chronométrage)",
+        "Division verticale (algorithme qui conçoit, coursiers qui exécutent)",
+        "Rémunération au rendement (paiement à la course)"
+      ]
+    },
+    {
+      "question": "Mini-cas : pour la même présentation, quelles critiques du taylorisme appliquer au cas des coursiers ?",
+      "choix": [
+        "Vision trop floue de l'humain : besoins multiples, motivation changeante, travailleurs traités comme des experts",
+        "Vision appauvrie de l'humain : argent seul moteur, autonomie supprimée, travailleurs traités comme des machines",
+        "Vision trop participative de l'humain : groupe seul moteur, autonomie excessive, travailleurs traités comme des clients",
+        "Vision trop coûteuse de l'humain : salaires élevés, formation longue, travailleurs traités comme des cadres"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète : Vision appauvrie de l'humain : argent seul moteur, autonomie supprimée, travailleurs traités comme des machines, standardisation discutable"
+    },
+    {
+      "question": "Mini-cas : une entreprise veut illustrer « de Taylor à l'école japonaise, la rationalisation reste recherchée ». Quels exemples cite-t-elle ?",
+      "choix": [
+        "Taylor (OST, atelier), Mayo (Hawthorne), Maslow (pyramide), Herzberg (hygiène), McGregor (théorie X)",
+        "Lawrence et Lorsch (intégration), Chandler (stratégie), Woodward (technologie), Mintzberg (taille), Ohno (juste-à-temps)",
+        "Weber (bureaucratie), Likert (systèmes), Lewin (styles), Goleman (six styles), Mintzberg (configurations)",
+        "Taylor (OST, atelier), Ford (chaîne), Fayol (rationalisation du management), Ohno (toyotisme)"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète : Taylor (OST, atelier), Ford (chaîne, production de masse), Fayol (rationalisation du management), Ohno (toyotisme, juste-à-temps)"
+    },
+    {
+      "question": "Cas pratique : quelle démarche suivre pour traiter une étude de cas à l'examen ?",
+      "choix": [
+        "Repérer les théories pertinentes, les relier à des éléments précis du cas, en citer les limites et proposer des pistes",
+        "Choisir une seule théorie et l'appliquer à tout le cas, sans citer d'auteurs ni d'exemples du texte",
+        "Réciter tout le cours dans l'ordre des chapitres, sans lien avec le cas, puis conclure par un résumé général",
+        "Décrire le cas avec ses propres mots, sans citer de théories, puis donner un avis personnel sur la situation"
+      ],
+      "reponse": 0,
+      "explication": "Réponse complète : Identifier les théories pertinentes dans le texte, les relier à des éléments précis du cas, en donner les limites et proposer des pistes adaptées. Démarche générale proposée pour les cas : ce n'est pas un énoncé du cours."
+    }
+  ]
+}

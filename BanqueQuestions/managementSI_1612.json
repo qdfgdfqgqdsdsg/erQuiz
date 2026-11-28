@@ -1,0 +1,1457 @@
+{
+ "titre": "Système d'information et management",
+ "questions": [
+  {
+   "question": "Comment Reix et Rowe (2002) définissent-ils un système d'information ?",
+   "choix": [
+    "Un ensemble d'acteurs sociaux qui mémorisent et transforment des représentations",
+    "Un ensemble de matériels et de logiciels qui traitent automatiquement les données de gestion de l'entreprise",
+    "Un système qui produit des tableaux de bord à destination des dirigeants à partir des données comptables",
+    "Un réseau informatique qui relie les services de l'organisation et en sécurise les échanges internes"
+   ],
+   "reponse": 0,
+   "explication": "La définition insiste sur les acteurs sociaux, pas seulement sur la technologie."
+  },
+  {
+   "question": "Quelles sont les trois dimensions du SI selon le livre ?",
+   "choix": [
+    "Organisationnelle",
+    "Juridique",
+    "Informationnelle",
+    "Technologique",
+    "Financière"
+   ],
+   "reponse": [
+    "Informationnelle",
+    "Technologique",
+    "Organisationnelle"
+   ],
+   "explication": "Informationnelle (représentations), technologique (architecture), organisationnelle (processus et structures). Il faut les prendre en compte simultanément."
+  },
+  {
+   "question": "Dans la définition utilitaire, le SI est avant tout…",
+   "choix": [
+    "Un langage de représentation qui sert à créer, échanger et interpréter des significations",
+    "Une base de données centralisée qui stocke tous les événements de l'entreprise",
+    "Un outil, lié à la prise de décision, utilisé par des individus et géré dans des organisations",
+    "Un objet technique, qu'il faut modéliser, concevoir et administrer comme un parc de matériels"
+   ],
+   "reponse": 2,
+   "explication": "Objet (fonctionnelle), outil (utilitaire), langage (sociocognitive)."
+  },
+  {
+   "question": "Un tableur utilisé seul par un contrôleur de gestion relève de quel niveau de SI ?",
+   "choix": [
+    "Organisationnel",
+    "Extra-organisationnel",
+    "Individuel",
+    "Interorganisationnel"
+   ],
+   "reponse": 2,
+   "explication": "Individuel, organisationnel, interorganisationnel (EDI), extra-organisationnel (e-commerce, médias sociaux). Les niveaux ne sont pas étanches."
+  },
+  {
+   "question": "Un échange de données informatisé (EDI) entre un client et son fournisseur est un SI de niveau…",
+   "choix": [
+    "Extra-organisationnel",
+    "Individuel",
+    "Organisationnel",
+    "Interorganisationnel"
+   ],
+   "reponse": 3,
+   "explication": "Des organisations différentes s'entendent pour échanger et traiter des informations."
+  },
+  {
+   "question": "Que signifie la phrase « la carte n'est pas le territoire » à propos des représentations ?",
+   "choix": [
+    "Toute représentation du réel doit être complétée par une seconde représentation pour être fiable",
+    "La représentation n'est pas le monde réel : le bilan n'est pas l'entreprise",
+    "Une représentation exacte peut remplacer l'observation directe du monde réel",
+    "Les cartes géographiques sont les seules représentations qui échappent aux risques de biais"
+   ],
+   "reponse": 1,
+   "explication": "Il faut distinguer le monde à représenter et la représentation qui en est fournie."
+  },
+  {
+   "question": "Quelles sont les trois fonctions d'une représentation ?",
+   "choix": [
+    "Communication entre individus",
+    "Prédiction automatique",
+    "Concrétisation de concepts non perçus directement",
+    "Conservation de l'information",
+    "Sanction des erreurs"
+   ],
+   "reponse": [
+    "Conservation de l'information",
+    "Communication entre individus",
+    "Concrétisation de concepts non perçus directement"
+   ],
+   "explication": "Une représentation est « pour quelque chose » : elle n'est pas une copie dormante du réel."
+  },
+  {
+   "question": "Quelles sont les trois modalités de passage du signal à la donnée ?",
+   "choix": [
+    "Le classement (mesure ordinale)",
+    "Les valeurs (mesure cardinale)",
+    "La prédiction",
+    "L'archivage",
+    "La dénomination"
+   ],
+   "reponse": [
+    "La dénomination",
+    "Le classement (mesure ordinale)",
+    "Les valeurs (mesure cardinale)"
+   ],
+   "explication": "Les données ne sont jamais brutes : elles sont choisies, avec des risques de distorsion à chaque étape."
+  },
+  {
+   "question": "Une entreprise reçoit des données avec plusieurs semaines de retard et prend de mauvaises décisions sur son prix de vente. Quel critère de pertinence est en cause ?",
+   "choix": [
+    "L'accessibilité des données stockées",
+    "La richesse de la forme de la représentation",
+    "L'exhaustivité des événements représentés",
+    "La ponctualité (l'actualité) de la représentation"
+   ],
+   "reponse": 3,
+   "explication": "Une information qui arrive trop tard donne une image faussée de l'évolution des ventes."
+  },
+  {
+   "question": "Une directrice commerciale omet d'indiquer que deux clients importants n'ont pas renouvelé leurs commandes. Quelle qualité de la représentation est mise à mal ?",
+   "choix": [
+    "La précision (degré de finesse)",
+    "L'exhaustivité",
+    "La fiabilité de la source",
+    "La richesse de la forme"
+   ],
+   "reponse": 1,
+   "explication": "Un événement significatif n'a pas été retenu dans la représentation."
+  },
+  {
+   "question": "Parmi ces critères, lesquels déterminent la pertinence d'une représentation ?",
+   "choix": [
+    "Accessibilité",
+    "Exhaustivité",
+    "Volume de stockage",
+    "Précision, degré de finesse",
+    "Exactitude, absence de bruit",
+    "Notoriété de l'émetteur"
+   ],
+   "reponse": [
+    "Exhaustivité",
+    "Exactitude, absence de bruit",
+    "Précision, degré de finesse",
+    "Accessibilité"
+   ],
+   "explication": "Liste complète du livre : exhaustivité, exactitude, précision, ponctualité, actualité, fiabilité, forme et richesse, accessibilité."
+  },
+  {
+   "question": "Que montre l'exemple d'une carte au 1/500 000 comparée à une carte au 1/25 000 ?",
+   "choix": [
+    "La fiabilité attribuée à la source",
+    "La ponctualité de l'information",
+    "L'exactitude, c'est-à-dire l'absence de bruit",
+    "La précision, ou degré de finesse, d'une représentation"
+   ],
+   "reponse": 3,
+   "explication": "La finesse traduit le « pouvoir séparateur » de la représentation."
+  },
+  {
+   "question": "Quels sont les quatre apports des technologies de l'information ?",
+   "choix": [
+    "La suppression des processus",
+    "L'expansion de l'information stockée",
+    "La flexibilité d'usage",
+    "La compression du temps et de l'espace",
+    "La connectivité et la mobilité"
+   ],
+   "reponse": [
+    "La compression du temps et de l'espace",
+    "L'expansion de l'information stockée",
+    "La flexibilité d'usage",
+    "La connectivité et la mobilité"
+   ],
+   "explication": "Ces apports sont issus du traitement électronique de l'information."
+  },
+  {
+   "question": "Qu'est-ce que la construction émergente du SI ?",
+   "choix": [
+    "Une maintenance corrective des applications après la mise en production",
+    "Une phase de conception qui précède l'implantation et fixe tous les objectifs du système",
+    "Une construction dont les objectifs ne sont pas énoncés à l'avance",
+    "Un déploiement imposé aux utilisateurs par la direction du système d'information"
+   ],
+   "reponse": 2,
+   "explication": "La construction délibérée correspond à la conception puis à l'implantation."
+  },
+  {
+   "question": "Quels comportements d'appropriation peut adopter un utilisateur face à un outil facultatif ?",
+   "choix": [
+    "Utilisation minimale",
+    "Innovation dans l'usage",
+    "Utilisation standard",
+    "Sabotage organisé",
+    "Abstention"
+   ],
+   "reponse": [
+    "Abstention",
+    "Utilisation minimale",
+    "Utilisation standard",
+    "Innovation dans l'usage"
+   ],
+   "explication": "Ce sont les comportements décrits dans la construction émergente."
+  },
+  {
+   "question": "Qu'est-ce qu'un processus au sens du livre ?",
+   "choix": [
+    "Un flux monétaire entre l'entreprise et ses partenaires lors d'une transaction commerciale",
+    "Une suite de tâches décrite dans un manuel de procédures que chaque salarié applique à la lettre",
+    "Un ensemble d'opérations déclenché par un événement et lié par la production d'un résultat identifiable",
+    "Un module logiciel qui regroupe des fonctions d'un même domaine de gestion"
+   ],
+   "reponse": 2,
+   "explication": "Exemple : arrivée d'un client avec son véhicule, accueil, ordre de réparation."
+  },
+  {
+   "question": "Parmi ces domaines, lesquels font partie des quatre grandes fonctions où le SI est décrit au chapitre 1 ?",
+   "choix": [
+    "Production et gestion du cycle de vie du produit",
+    "Systèmes comptables et financiers",
+    "Recherche juridique",
+    "Gestion commerciale et marketing",
+    "Gestion des ressources humaines"
+   ],
+   "reponse": [
+    "Gestion commerciale et marketing",
+    "Production et gestion du cycle de vie du produit",
+    "Systèmes comptables et financiers",
+    "Gestion des ressources humaines"
+   ],
+   "explication": "Exemples d'outils : CRM, GPAO, PLM, comptabilité générale, paie."
+  },
+  {
+   "question": "Que dit Herbert Simon du comportement du décideur dans une organisation ?",
+   "choix": [
+    "Il est neutre, car l'organisation lui impose la décision à prendre dans chaque situation",
+    "Il est irrationnel, car ses décisions dépendent uniquement de ses émotions et de son intuition",
+    "Il est satisfaisant et non optimisant, car il n'a jamais une information complète",
+    "Il est optimisant, car il calcule toujours le meilleur choix à partir de toutes les informations"
+   ],
+   "reponse": 2,
+   "explication": "Rationalité limitée et rationalité procédurale : c'est tout le processus de décision qui est rationnel."
+  },
+  {
+   "question": "Dans le modèle I-M-C de Simon, que signifie I ?",
+   "choix": [
+    "Intelligence : recherche, veille et définition du vrai problème",
+    "Itération : répétition du processus jusqu'à l'obtention d'un choix optimal",
+    "Information : collecte des données disponibles dans le système d'information",
+    "Implantation : mise en œuvre de la solution retenue dans l'organisation"
+   ],
+   "reponse": 0,
+   "explication": "I-M-C : Intelligence, Modélisation, Choix-évaluation."
+  },
+  {
+   "question": "Quelle phase du modèle I-M-C le livre juge-t-il capitale ?",
+   "choix": [
+    "La modélisation, car elle structure les solutions possibles",
+    "Le choix, car il engage définitivement l'organisation",
+    "L'intelligence du problème (problem finding)",
+    "L'évaluation, car elle mesure les écarts avec les objectifs"
+   ],
+   "reponse": 2,
+   "explication": "L'art du gestionnaire consiste d'abord à définir et redéfinir le problème avant de définir une solution."
+  },
+  {
+   "question": "Selon Simon, que signifie « choisir » ?",
+   "choix": [
+    "Valider la solution proposée par le système expert",
+    "Renoncer aux autres alternatives plutôt qu'optimiser",
+    "Sélectionner l'alternative qui maximise l'utilité espérée",
+    "Appliquer une procédure programmée par un algorithme"
+   ],
+   "reponse": 1,
+   "explication": "« Choisir, ce n'est pas optimiser, mais plutôt renoncer »."
+  },
+  {
+   "question": "Quelle différence entre décisions programmables et non programmables ?",
+   "choix": [
+    "Les programmables sont rares et coûteuses, les non programmables sont répétitives",
+    "Les programmables sont structurées et algorithmiques, les autres relèvent des heuristiques",
+    "Les programmables sont prises par les dirigeants, les non programmables par les opérationnels",
+    "Les programmables relèvent de l'intuition, les non programmables de calculs mathématiques"
+   ],
+   "reponse": 1,
+   "explication": "Distinction de H. Simon selon le degré de structuration."
+  },
+  {
+   "question": "Que décrit le modèle des « poubelles organisationnelles » (Cohen, March, Olsen 1972) ?",
+   "choix": [
+    "Des problèmes mal définis que l'organisation écarte volontairement de ses décisions",
+    "Des données obsolètes que l'entrepôt de données élimine avant analyse",
+    "Des solutions qui attendent que les problèmes émergent par hasard pour y répondre",
+    "Des décisions programmées que les systèmes experts exécutent sans intervention"
+   ],
+   "reponse": 2,
+   "explication": "Théories critiques de la décision : la rationalité du collectif social."
+  },
+  {
+   "question": "Que désigne le sensemaking chez Weick ?",
+   "choix": [
+    "Une méthode de visualisation en trois dimensions des données de gestion",
+    "Un processus par lequel l'acteur reconstruit du sens dans un environnement qu'il a lui-même « promulgué »",
+    "Un algorithme d'apprentissage qui classe automatiquement les données massives",
+    "Un modèle de calcul probabiliste qui prédit l'état du monde le plus vraisemblable"
+   ],
+   "reponse": 1,
+   "explication": "La cognition est l'aptitude à faire émerger les questions pertinentes."
+  },
+  {
+   "question": "Quelle est la thèse de Chris Anderson (2008) sur l'IA numérique et les données massives ?",
+   "choix": [
+    "La causalité reste indispensable et les corrélations sont des artefacts statistiques",
+    "Les données massives ne permettent aucune prédiction fiable sans théorie solide",
+    "Les algorithmes doivent être supervisés par un expert à chaque étape de la décision",
+    "La corrélation n'est pas causalité, mais cela n'a plus d'importance"
+   ],
+   "reponse": 3,
+   "explication": "Débat entre théorisation et corrélation. Les enjeux sont organisationnels, sociaux et éthiques."
+  },
+  {
+   "question": "Un SIAD (système interactif d'aide à la décision) est conçu pour…",
+   "choix": [
+    "Automatiser entièrement une décision répétitive et fortement structurée",
+    "Remonter à la direction les indicateurs de performance de l'entreprise",
+    "Aider un responsable à résoudre un problème peu structuré en lui laissant l'initiative et le contrôle",
+    "Stocker les données de toutes les applications transactionnelles dans un entrepôt"
+   ],
+   "reponse": 2,
+   "explication": "Exemple : planifier une tournée de livraison. Il s'agit d'une aide au problem solving."
+  },
+  {
+   "question": "À quoi sert principalement un tableau de bord de dirigeant ?",
+   "choix": [
+    "À résoudre des problèmes mal structurés en proposant des scénarios de décision",
+    "À piloter avec des indicateurs cruciaux et des alertes : une aide au problem finding",
+    "À stocker des données historisées organisées par sujet pour l'ensemble de l'entreprise",
+    "À simuler le raisonnement d'un expert sur un domaine spécifique de connaissances"
+   ],
+   "reponse": 1,
+   "explication": "Les SIAD aident au problem solving, les tableaux de bord au problem finding."
+  },
+  {
+   "question": "Quels sont les trois modes de régulation d'un système commandé ?",
+   "choix": [
+    "Par feed-back",
+    "Par standardisation",
+    "Par anticipation",
+    "Par sanction",
+    "Par alerte"
+   ],
+   "reponse": [
+    "Par feed-back",
+    "Par alerte",
+    "Par anticipation"
+   ],
+   "explication": "Feed-back (après coup), alerte (variables non essentielles), anticipation (modèle prédictif)."
+  },
+  {
+   "question": "Quels rôles Mintzberg (1983) attribue-t-il aux dirigeants ?",
+   "choix": [
+    "Juridique",
+    "Informationnel",
+    "Décisionnel",
+    "Relationnel"
+   ],
+   "reponse": [
+    "Relationnel",
+    "Décisionnel",
+    "Informationnel"
+   ],
+   "explication": "Les dirigeants ne sont pas que des décideurs."
+  },
+  {
+   "question": "Qu'est-ce qu'un entrepôt de données ?",
+   "choix": [
+    "Un serveur de sauvegarde qui archive les fichiers de chaque poste de travail",
+    "Un tableau de bord qui regroupe les indicateurs de performance de la direction",
+    "Une base issue de plusieurs sources, réservée à l'aide à la décision",
+    "Une base transactionnelle qui enregistre en temps réel les opérations de l'ERP"
+   ],
+   "reponse": 2,
+   "explication": "Il se décompose en datamarts (magasins de données)."
+  },
+  {
+   "question": "Que fait un système d'information géographique (SIG) ?",
+   "choix": [
+    "Il cartographie les relations entre les individus d'un réseau social",
+    "Il extrait les thèmes dominants d'un corpus de textes",
+    "Il collecte, stocke, analyse et restitue des données spatialement référencées",
+    "Il génère un environnement virtuel immersif en trois dimensions"
+   ],
+   "reponse": 2,
+   "explication": "Visualisation 2D : cartographie des textes (ADT) et information géodécisionnelle."
+  },
+  {
+   "question": "Que simulent respectivement les systèmes experts et les réseaux de neurones formels ?",
+   "choix": [
+    "Le comportement des foules (systèmes experts) et la mémoire (réseaux de neurones)",
+    "Le raisonnement d'un expert (IA symbolique) et la perception (IA numérique, data-driven)",
+    "La décision collective (systèmes experts) et la communication (réseaux de neurones)",
+    "La perception (IA symbolique) et le raisonnement d'un expert (IA numérique)"
+   ],
+   "reponse": 1,
+   "explication": "Les systèmes experts reposent sur une base de connaissances et des règles. Les réseaux de neurones ajustent des poids synaptiques par apprentissage statistique."
+  },
+  {
+   "question": "Qu'est-ce qu'un système multi-agents ?",
+   "choix": [
+    "Un système expert qui interroge successivement plusieurs experts humains",
+    "Un réseau de neurones à plusieurs couches entraîné sur des données massives",
+    "Un ERP qui regroupe plusieurs modules de gestion intégrés",
+    "Un système d'IA distribuée où des agents autonomes coopèrent"
+   ],
+   "reponse": 3,
+   "explication": "Exemple : la modélisation de populations de fourmis, où chaque insecte est traité individuellement."
+  },
+  {
+   "question": "Quels sont les trois fondements de la théorie mathématique de la communication de Shannon (1949) ?",
+   "choix": [
+    "Le feed-back régule le système, l'échange est circulaire, le bruit est un facteur positif",
+    "On étudie le canal, la quantité d'information est mesurable, le codage s'adapte au canal",
+    "Le sens est construit par le contexte, la relation est prioritaire, le message est secondaire",
+    "Le média est le message, le contexte prime, l'émetteur est secondaire"
+   ],
+   "reponse": 1,
+   "explication": "Vision « communiquer, c'est transmettre » : le modèle du canal."
+  },
+  {
+   "question": "Que dit la théorie de la richesse des médias (Daft et al. 1987) ?",
+   "choix": [
+    "Il faut adapter la richesse du média à l'équivoque du message à transmettre",
+    "Il faut multiplier les canaux pour réduire la quantité d'information transmise",
+    "Il faut choisir le média le plus riche pour tous les messages afin d'éviter les erreurs",
+    "Il faut choisir le média le moins coûteux, quelle que soit la nature du message"
+   ],
+   "reponse": 0,
+   "explication": "Critères de richesse : feed-back instantané, indices multiples, variabilité du langage, personnalisation."
+  },
+  {
+   "question": "Quels sont les critères de richesse d'un média ?",
+   "choix": [
+    "Indices multiples",
+    "Variabilité du langage",
+    "Personnalisation",
+    "Coût d'acquisition",
+    "Feed-back instantané"
+   ],
+   "reponse": [
+    "Feed-back instantané",
+    "Indices multiples",
+    "Variabilité du langage",
+    "Personnalisation"
+   ],
+   "explication": "La perception directe est plus riche qu'une vidéo, elle-même plus riche qu'une photographie."
+  },
+  {
+   "question": "Que montre l'analyse des « liens faibles » de Granovetter (1983) ?",
+   "choix": [
+    "Les liens faibles diminuent le capital social et freinent la circulation de l'information",
+    "Les liens faibles se limitent aux relations hiérarchiques de l'organisation",
+    "Seuls les liens faibles relient des groupes différents et donnent accès à des informations nouvelles",
+    "Seuls les liens forts permettent de transmettre des informations fiables dans un réseau"
+   ],
+   "reponse": 2,
+   "explication": "Liens faibles : peu d'interactions, peu d'intensité émotionnelle, peu de confiance."
+  },
+  {
+   "question": "Quel courant insiste sur le feed-back positif ou négatif et la communication comme système d'échange ?",
+   "choix": [
+    "L'école de Palo Alto (Watzlawick, Bateson)",
+    "La théorie mathématique de Shannon",
+    "L'analyse du discours de Foucault",
+    "La théorie des actes de langage d'Austin et Searle"
+   ],
+   "reponse": 0,
+   "explication": "Vision « communiquer, c'est échanger » avec la cybernétique de Wiener (1950)."
+  },
+  {
+   "question": "Que souligne la théorie des actes de langage (Austin, Searle) ?",
+   "choix": [
+    "L'aspect performatif du langage : dire, c'est faire",
+    "La force des liens faibles dans les réseaux sociaux",
+    "Le rôle du feed-back dans la régulation de la communication",
+    "L'importance du canal et de sa capacité limitée de transmission"
+   ],
+   "reponse": 0,
+   "explication": "Austin, Quand dire, c'est faire (1962). Vision « construire du sens »."
+  },
+  {
+   "question": "Qu'appelle-t-on un « genre de communication » (Yates et Orlikowski 1992) ?",
+   "choix": [
+    "Un langage formel qui décrit les processus de gestion de l'entreprise",
+    "Une forme de communication reconnue dans l'organisation, comme le CV ou le mémo",
+    "Une catégorie de média classée selon sa richesse de feed-back",
+    "Un canal technique spécialisé dans la transmission des messages d'un service"
+   ],
+   "reponse": 1,
+   "explication": "Les genres définissent différents contextes dans l'organisation."
+  },
+  {
+   "question": "Quels sont les trois modes de coordination de Mintzberg (1982) ?",
+   "choix": [
+    "Délégation totale",
+    "Concurrence interne",
+    "Supervision directe",
+    "Standardisation",
+    "Ajustement mutuel"
+   ],
+   "reponse": [
+    "Supervision directe",
+    "Ajustement mutuel",
+    "Standardisation"
+   ],
+   "explication": "Chacun est caractéristique d'un type de structure organisationnelle."
+  },
+  {
+   "question": "Dans quel mode de coordination les unités échangent-elles fréquemment et horizontalement, et règlent leurs désaccords par négociation ?",
+   "choix": [
+    "La standardisation des résultats",
+    "La standardisation des procédés",
+    "L'ajustement mutuel",
+    "La supervision directe"
+   ],
+   "reponse": 2,
+   "explication": "La supervision directe repose sur la commande hiérarchisée, la standardisation sur des normes."
+  },
+  {
+   "question": "Pourquoi la standardisation réduit-elle le besoin de communication ?",
+   "choix": [
+    "Parce que les équipes échangent plus souvent entre elles",
+    "Parce que des normes guident les comportements de chacun",
+    "Parce que les managers contrôlent directement chaque tâche",
+    "Parce que les outils numériques remplacent les échanges oraux"
+   ],
+   "reponse": 1,
+   "explication": "Un standard encadre les comportements, donc il y a moins à se dire."
+  },
+  {
+   "question": "Quelles sont les nouvelles architectures technologiques du Web citées au chapitre 3 ?",
+   "choix": [
+    "Le cloud computing",
+    "L'Internet des objets",
+    "Les Web services",
+    "Le réseau interne câblé"
+   ],
+   "reponse": [
+    "Les Web services",
+    "Le cloud computing",
+    "L'Internet des objets"
+   ],
+   "explication": "Les Web services exploitent une ressource d'un autre site via une API. Le cloud déporte les traitements sur des serveurs distants."
+  },
+  {
+   "question": "Qu'est-ce que la gestion algorithmique ?",
+   "choix": [
+    "Un outil de recrutement qui remplace les entretiens individuels",
+    "Une méthode de planification des projets SI fondée sur des sprints",
+    "Un modèle de gouvernance des TI fondé sur des comités",
+    "Des contextes où des emplois humains sont attribués et évalués par des algorithmes"
+   ],
+   "reponse": 3,
+   "explication": "C'est l'un des trois types de systèmes qui modifient le travail à distance, avec la collaboration à distance et l'e-learning."
+  },
+  {
+   "question": "Quelle est la différence entre connaissance tacite et explicite (Polanyi, Nonaka) ?",
+   "choix": [
+    "La tacite est difficile à formaliser, l'explicite peut être codifiée",
+    "La tacite relève de la donnée brute, l'explicite relève de l'information traitée",
+    "La tacite est collective et durable, l'explicite est individuelle et éphémère",
+    "La tacite est stockée dans les bases de données, l'explicite reste dans la tête des experts"
+   ],
+   "reponse": 0,
+   "explication": "« Nous savons plus que nous ne pouvons dire » (Polanyi)."
+  },
+  {
+   "question": "Quels sont les quatre modes de conversion des connaissances de Nonaka et Takeuchi ?",
+   "choix": [
+    "Codage",
+    "Socialisation",
+    "Formalisation",
+    "Capitalisation",
+    "Intériorisation",
+    "Combinaison"
+   ],
+   "reponse": [
+    "Socialisation",
+    "Formalisation",
+    "Combinaison",
+    "Intériorisation"
+   ],
+   "explication": "Spirale : tacite→tacite (socialisation), tacite→explicite (formalisation), explicite→explicite (combinaison), explicite→tacite (intériorisation)."
+  },
+  {
+   "question": "Dans le modèle de Nonaka, la formalisation consiste à…",
+   "choix": [
+    "Passer d'une connaissance explicite à une connaissance tacite",
+    "Partager des connaissances tacites par l'observation et l'imitation",
+    "Assembler plusieurs connaissances explicites dans un document unique",
+    "Passer d'une connaissance tacite à une connaissance explicite"
+   ],
+   "reponse": 3,
+   "explication": "L'intériorisation est le mouvement inverse."
+  },
+  {
+   "question": "Que désigne la mémoire organisationnelle selon le livre ?",
+   "choix": [
+    "Un entrepôt de données qui conserve l'historique des transactions de l'entreprise",
+    "Le stock de connaissances de l'organisation réparti dans trois répertoires : individus, structure et culture",
+    "L'ensemble des documents archivés par le service juridique pour les audits",
+    "La base de connaissances d'un système expert de l'entreprise"
+   ],
+   "reponse": 1,
+   "explication": "Les connaissances sont aussi dans les procédures, routines et l'histoire commune."
+  },
+  {
+   "question": "Quelle différence entre apprentissage en simple boucle et en double boucle (Argyris et Schön) ?",
+   "choix": [
+    "La simple boucle est individuelle, la double boucle est exclusivement collective",
+    "La simple boucle est tacite, la double boucle est explicite",
+    "La simple boucle corrige l'action, la double boucle remet en cause les normes",
+    "La simple boucle porte sur les objectifs, la double boucle sur les moyens"
+   ],
+   "reponse": 2,
+   "explication": "Exemple du thermostat : corriger l'écart (simple) ou questionner la température de consigne (double)."
+  },
+  {
+   "question": "Que vise un système intégrateur de gestion des connaissances ?",
+   "choix": [
+    "À former les salariés au sein d'une université d'entreprise",
+    "À mettre en relation des personnes grâce aux communautés de pratique",
+    "À automatiser les décisions programmables par des règles",
+    "À stocker et rendre accessibles les connaissances codifiées"
+   ],
+   "reponse": 3,
+   "explication": "Les systèmes distribués relient des experts, les intégrateurs stockent des contenus."
+  },
+  {
+   "question": "Qu'est-ce qu'une communauté de pratique (Wenger) ?",
+   "choix": [
+    "Un comité de pilotage qui valide les choix de systèmes d'information",
+    "Un groupe de personnes qui partagent un domaine d'intérêt et échangent volontairement pour apprendre ensemble",
+    "Une unité hiérarchique créée par l'organisation pour gérer un projet défini",
+    "Une équipe projet dont les rôles sont imposés par la direction"
+   ],
+   "reponse": 1,
+   "explication": "Elles relèvent de la gestion des connaissances distribuée."
+  },
+  {
+   "question": "Que normalise l'ISO 30401 ?",
+   "choix": [
+    "La sécurité des systèmes d'information",
+    "Les services informatiques de l'entreprise",
+    "La qualité logicielle des produits",
+    "Les systèmes de management de la connaissance"
+   ],
+   "reponse": 3,
+   "explication": "Elle ne doit pas être confondue avec l'ISO 27001 (sécurité) ni l'ISO 20000 (services)."
+  },
+  {
+   "question": "Quelles sont les cinq forces du modèle de Porter ?",
+   "choix": [
+    "Menace des produits de substitution",
+    "Pouvoir de négociation des fournisseurs",
+    "Rivalité entre concurrents",
+    "Menace de nouveaux entrants",
+    "Pouvoir de l'État",
+    "Pouvoir de négociation des clients"
+   ],
+   "reponse": [
+    "Rivalité entre concurrents",
+    "Menace de nouveaux entrants",
+    "Pouvoir de négociation des clients",
+    "Pouvoir de négociation des fournisseurs",
+    "Menace des produits de substitution"
+   ],
+   "explication": "Le livre ajoute le rôle des compléments (5+1 forces)."
+  },
+  {
+   "question": "Quelles sont les trois stratégies génériques de Porter ?",
+   "choix": [
+    "Focalisation",
+    "Domination par les coûts",
+    "Intégration verticale",
+    "Diversification",
+    "Différenciation"
+   ],
+   "reponse": [
+    "Domination par les coûts",
+    "Différenciation",
+    "Focalisation"
+   ],
+   "explication": "Elles se choisissent selon l'avantage concurrentiel recherché."
+  },
+  {
+   "question": "Que distingue la chaîne de valeur de Porter ?",
+   "choix": [
+    "Les fournisseurs, les clients et les concurrents d'un même secteur",
+    "Les achats, la production et la vente uniquement, sans activités de soutien",
+    "Les niveaux opérationnel, tactique et stratégique de l'entreprise",
+    "Des activités principales et des activités de soutien, dont le SI peut améliorer chacune"
+   ],
+   "reponse": 3,
+   "explication": "Porter et Millar (1985) : l'information, source d'avantage concurrentiel."
+  },
+  {
+   "question": "Quelle est l'idée de la stratégie Océan Bleu ?",
+   "choix": [
+    "Créer un espace stratégique nouveau, sans concurrents, plutôt que de se battre sur un marché saturé",
+    "Baisser les prix pour éliminer les concurrents sur un marché existant",
+    "Imiter les meilleures pratiques d'un leader reconnu",
+    "Concentrer l'activité sur un segment étroit déjà occupé"
+   ],
+   "reponse": 0,
+   "explication": "Opposé à l'Océan Rouge, des marchés encombrés où la concurrence est sanglante."
+  },
+  {
+   "question": "Que dit l'approche par les ressources (RBV) ?",
+   "choix": [
+    "L'avantage vient uniquement de la position de l'entreprise dans son secteur",
+    "L'avantage vient des économies d'échelle et de la taille de l'entreprise",
+    "L'avantage vient de la standardisation des processus avec les concurrents",
+    "L'avantage concurrentiel vient de ressources rares, difficilement imitables et valorisées, dont les SI peuvent faire partie"
+   ],
+   "reponse": 3,
+   "explication": "La RBV se concentre sur l'interne, alors que Porter s'intéresse à l'externe."
+  },
+  {
+   "question": "Quels sont les quatre domaines du modèle d'alignement stratégique d'Henderson et Venkatraman ?",
+   "choix": [
+    "Stratégie financière",
+    "Organisation et processus",
+    "Stratégie des SI",
+    "Stratégie d'entreprise",
+    "Infrastructure et processus des SI"
+   ],
+   "reponse": [
+    "Stratégie d'entreprise",
+    "Organisation et processus",
+    "Stratégie des SI",
+    "Infrastructure et processus des SI"
+   ],
+   "explication": "Deux dimensions : intégration stratégique et fonctionnelle."
+  },
+  {
+   "question": "Que critique Ciborra à propos de l'alignement stratégique ?",
+   "choix": [
+    "Il impose des coûts de mise en œuvre trop élevés pour les PME",
+    "Il confond les fonctions du SI avec celles du système de gestion",
+    "Il suppose des stratégies stables alors que l'innovation est souvent émergente",
+    "Il ignore le rôle des fournisseurs dans la chaîne de valeur"
+   ],
+   "reponse": 2,
+   "explication": "Sabherwal et al. proposent un alignement dynamique."
+  },
+  {
+   "question": "À quoi sert le schéma directeur du SI ?",
+   "choix": [
+    "À rédiger le cahier des charges d'un projet de développement précis",
+    "À fixer le budget annuel de maintenance des applications existantes",
+    "À définir les procédures de sauvegarde des données en cas de sinistre",
+    "À décrire sur plusieurs années l'évolution du SI et des projets nécessaires pour soutenir la stratégie"
+   ],
+   "reponse": 3,
+   "explication": "Il s'appuie souvent sur les facteurs clés de succès."
+  },
+  {
+   "question": "Qu'est-ce que l'urbanisation d'un SI ?",
+   "choix": [
+    "L'installation d'un ERP unique pour toutes les fonctions de l'entreprise",
+    "La documentation des flux de données dans un cahier des charges",
+    "Le déménagement des serveurs vers un centre de données externe",
+    "Une démarche qui organise le SI en zones, quartiers et îlots, comme une ville, pour le rendre évolutif"
+   ],
+   "reponse": 3,
+   "explication": "Elle cherche à aligner les processus métier sur les composants du SI."
+  },
+  {
+   "question": "Quelle théorie explique l'externalisation par la comparaison entre coûts de production et coûts de coordination ?",
+   "choix": [
+    "La théorie des jeux de Von Neumann",
+    "La théorie des coûts de transaction de Williamson",
+    "La théorie du fit tâche-technologie de Goodhue et Thompson",
+    "La théorie des ressources de Barney"
+   ],
+   "reponse": 1,
+   "explication": "Les arguments de l'externalisation : coûts, ressources, flexibilité."
+  },
+  {
+   "question": "Que signifient SaaS, PaaS et IaaS ?",
+   "choix": [
+    "Sécurité, administration et intégration des systèmes",
+    "Serveur, application et interface de services d'architecture",
+    "Logiciel, plate-forme et infrastructure fournis comme services par le cloud",
+    "Stockage, accès et indexation des services"
+   ],
+   "reponse": 2,
+   "explication": "Du plus complet (SaaS) au plus fondamental (IaaS)."
+  },
+  {
+   "question": "Dans une gouvernance centralisée des SI…",
+   "choix": [
+    "Les utilisateurs développent eux-mêmes les applications sans la DSI",
+    "Les décisions stratégiques sont déléguées aux fournisseurs",
+    "Chaque unité décide seule de ses systèmes sans coordination",
+    "Les décisions et les ressources informatiques sont concentrées dans une direction centrale"
+   ],
+   "reponse": 3,
+   "explication": "La décentralisée laisse l'autonomie aux unités, la mixte combine les deux."
+  },
+  {
+   "question": "Qu'est-ce que le fit tâche-technologie (Goodhue et Thompson) ?",
+   "choix": [
+    "Le niveau de sécurité d'une application face aux menaces",
+    "L'adéquation entre les caractéristiques d'une technologie et les besoins d'une tâche",
+    "Le degré d'acceptation d'une technologie par les utilisateurs",
+    "Le coût total de possession d'un projet informatique"
+   ],
+   "reponse": 1,
+   "explication": "Les modèles de succès d'un SI (DeLone et McLean) incluent qualité du système, de l'information et du service."
+  },
+  {
+   "question": "Quels facteurs principaux le modèle TAM (Davis) retient-il pour l'acceptation d'une technologie ?",
+   "choix": [
+    "Le coût perçu et la sécurité perçue",
+    "La complexité perçue et la compatibilité perçue",
+    "Le prix et la qualité de la technologie",
+    "L'utilité perçue et la facilité d'utilisation perçue"
+   ],
+   "reponse": 3,
+   "explication": "Rogers ajoute la diffusion de l'innovation par les adopteurs précoces."
+  },
+  {
+   "question": "Qu'oppose le déterminisme technologique à l'interactionnisme ?",
+   "choix": [
+    "Le premier est qualitatif, le second est quantitatif",
+    "Le premier traite des effets économiques, le second des effets juridiques",
+    "Le premier dit que l'organisation détermine la technologie, le second que la technologie est neutre",
+    "Le premier dit que la technologie détermine les effets, le second que les usages les façonnent"
+   ],
+   "reponse": 3,
+   "explication": "Les approches structurationnistes se placent dans le second courant."
+  },
+  {
+   "question": "Quelles sont les trois étapes du changement de Lewin ?",
+   "choix": [
+    "Dégel",
+    "Mouvement",
+    "Gel définitif",
+    "Planification",
+    "Enracinement"
+   ],
+   "reponse": [
+    "Dégel",
+    "Mouvement",
+    "Enracinement"
+   ],
+   "explication": "Le dégel consiste à remettre en question les habitudes."
+  },
+  {
+   "question": "Quels sont les trois niveaux de la fonction SI dans l'organisation ?",
+   "choix": [
+    "Individuel, collectif et organisationnel",
+    "Opérationnel, tactique et stratégique",
+    "Technique, juridique et financier",
+    "Conception, production et maintenance"
+   ],
+   "reponse": 1,
+   "explication": "La fonction SI se décompose aussi en métiers."
+  },
+  {
+   "question": "Quelle approche éthique évalue une action selon ses conséquences ?",
+   "choix": [
+    "L'éthique des vertus",
+    "L'éthique de la conviction",
+    "L'éthique déontologique",
+    "L'éthique conséquentialiste"
+   ],
+   "reponse": 3,
+   "explication": "La déontologique évalue le respect des règles, l'éthique des vertus évalue le caractère de l'acteur."
+  },
+  {
+   "question": "Quel texte français encadre la protection des données personnelles dès 1978 ?",
+   "choix": [
+    "La loi pour la confiance dans l'économie numérique",
+    "Le règlement NIS",
+    "La loi Informatique et Libertés",
+    "La norme ISO 27001"
+   ],
+   "reponse": 2,
+   "explication": "Elle crée la CNIL, qui contrôle son application."
+  },
+  {
+   "question": "Qu'est-ce qu'un PGI (ERP) ?",
+   "choix": [
+    "Un outil de messagerie partagé entre services",
+    "Un système d'aide à la décision utilisé par la direction générale",
+    "Un logiciel développé sur mesure pour une seule fonction de l'entreprise",
+    "Un progiciel de gestion intégré, paramétrable et modulaire, partageant une base de données commune"
+   ],
+   "reponse": 3,
+   "explication": "Exemple : SAP. Il impose parfois à l'entreprise de revoir ses processus."
+  },
+  {
+   "question": "Quelle propriété de la blockchain garantit la traçabilité des transactions ?",
+   "choix": [
+    "Un logiciel antivirus qui contrôle les accès",
+    "Un serveur central qui valide chaque transaction avant son enregistrement",
+    "Un registre partagé, distribué et infalsifiable dont les blocs sont chaînés",
+    "Un entrepôt de données interne qui archive les échanges"
+   ],
+   "reponse": 2,
+   "explication": "Les smart contracts s'exécutent automatiquement dans la blockchain."
+  },
+  {
+   "question": "Dans le cycle de vie en cascade, quelle étape suit la conception générale ?",
+   "choix": [
+    "L'analyse préalable",
+    "La maintenance évolutive",
+    "Le développement et les tests",
+    "L'implantation"
+   ],
+   "reponse": 2,
+   "explication": "Analyse préalable, conception générale, développement/tests, implantation."
+  },
+  {
+   "question": "Quelle est la principale différence entre le cycle en cascade et les méthodes agiles ?",
+   "choix": [
+    "Les agiles livrent par itérations courtes avec le client, la cascade enchaîne des phases séquentielles",
+    "Les agiles sont réservées aux grands projets, la cascade aux petits",
+    "Les agiles imposent un cahier des charges figé, la cascade non",
+    "Les agiles suppriment toute documentation, la cascade en produit davantage"
+   ],
+   "reponse": 0,
+   "explication": "Scrum, SAFe, RAD : cycle itératif et incrémental."
+  },
+  {
+   "question": "Que représente le cycle en V ?",
+   "choix": [
+    "L'enchaînement strict des phases sans retour possible",
+    "La répétition des itérations de développement avec le client",
+    "La correspondance entre phases de conception et phases de tests",
+    "La répartition des rôles entre maîtrise d'ouvrage et d'œuvre"
+   ],
+   "reponse": 2,
+   "explication": "Chaque étape de spécification a son niveau de validation."
+  },
+  {
+   "question": "Quelle est la différence entre Merise et UML ?",
+   "choix": [
+    "Merise est une méthode française, UML est un langage de modélisation objet",
+    "Merise est un langage objet, UML est une méthode française",
+    "Merise gère les projets, UML gère la sécurité",
+    "Merise est agile, UML est en cascade"
+   ],
+   "reponse": 0,
+   "explication": "Merise sépare données et traitements."
+  },
+  {
+   "question": "Quelles sont les trois dimensions de la conduite de projet ?",
+   "choix": [
+    "Finalisation",
+    "Sécurisation",
+    "Animation",
+    "Organisation"
+   ],
+   "reponse": [
+    "Finalisation",
+    "Organisation",
+    "Animation"
+   ],
+   "explication": "Le projet est une démarche pour atteindre un objectif dans des délais et coûts donnés."
+  },
+  {
+   "question": "Comment définit-on le risque ?",
+   "choix": [
+    "Coût de la mise en place des mesures de protection",
+    "Écart entre le budget prévu et le coût réel",
+    "Probabilité d'occurrence d'un événement multipliée par l'ampleur de ses pertes",
+    "Somme des vulnérabilités et des menaces d'un système"
+   ],
+   "reponse": 2,
+   "explication": "Risque = probabilité × pertes."
+  },
+  {
+   "question": "Quel référentiel structure la gouvernance des SI en quatre domaines ?",
+   "choix": [
+    "COBIT",
+    "CMMI",
+    "PRINCE2",
+    "ITIL"
+   ],
+   "reponse": 0,
+   "explication": "ITIL concerne les services, PRINCE2 les projets, CMMI la maturité des processus de développement."
+  },
+  {
+   "question": "La norme ISO 9126 évalue…",
+   "choix": [
+    "La gestion de projet",
+    "Les services informatiques",
+    "La qualité des logiciels selon six critères",
+    "La sécurité de l'information"
+   ],
+   "reponse": 2,
+   "explication": "Fonctionnalité, fiabilité, utilisabilité, rendement, maintenabilité, portabilité."
+  },
+  {
+   "question": "Quelle caractéristique de WannaCry (2017) le livre souligne-t-il ?",
+   "choix": [
+    "Un virus de messagerie diffusé par un hacktiviste isolé",
+    "Un rançongiciel ayant touché plus de 230 000 réseaux dans le monde",
+    "Un ver qui a paralysé uniquement les systèmes bancaires français",
+    "Une injection SQL visant les sites de commerce en ligne"
+   ],
+   "reponse": 1,
+   "explication": "Il illustre le caractère mondial des cyberattaques."
+  },
+  {
+   "question": "Quelle différence entre un virus et un ver ?",
+   "choix": [
+    "Le virus vole des données, le ver chiffre les fichiers contre rançon",
+    "Le virus attaque les serveurs, le ver attaque les utilisateurs",
+    "Le virus se propage seul par les réseaux, le ver a besoin d'un hôte",
+    "Le virus a besoin d'un hôte pour se propager, le ver se propage seul"
+   ],
+   "reponse": 3,
+   "explication": "Ce sont deux familles de malwares (logiciels malveillants)."
+  },
+  {
+   "question": "Qu'est-ce que l'ingénierie sociale ?",
+   "choix": [
+    "Un audit réalisé par une équipe d'experts mandatée par l'entreprise",
+    "Une méthode de conception des SI centrée sur les utilisateurs",
+    "Une attaque qui sature un serveur par un trop grand nombre de requêtes",
+    "Une manipulation psychologique de l'utilisateur pour obtenir une information ou un accès"
+   ],
+   "reponse": 3,
+   "explication": "L'humain est souvent le maillon faible."
+  },
+  {
+   "question": "Que fait un ransomware ?",
+   "choix": [
+    "Il sature le serveur pour le rendre indisponible",
+    "Il copie discrètement les mots de passe saisis par l'utilisateur",
+    "Il chiffre les données de la victime et demande une rançon pour les restituer",
+    "Il redirige le trafic vers un faux site identique à l'original"
+   ],
+   "reponse": 2,
+   "explication": "WannaCry en est l'exemple."
+  },
+  {
+   "question": "Qu'est-ce qu'une injection SQL ?",
+   "choix": [
+    "Une attaque qui insère du code SQL dans un champ de saisie pour manipuler la base de données",
+    "Une attaque qui chiffre les données d'une base pour demander une rançon",
+    "Une attaque qui intercepte les échanges entre deux postes d'un réseau",
+    "Une technique légale de sauvegarde des bases de données"
+   ],
+   "reponse": 0,
+   "explication": "Elle exploite une vulnérabilité de la validation des entrées."
+  },
+  {
+   "question": "Qu'appelle-t-on « insider threat » ?",
+   "choix": [
+    "Une menace venant de personnes internes à l'organisation, intentionnelle ou non",
+    "Une attaque par un groupe de hacktivistes extérieurs",
+    "Un scénario de crise simulé par l'équipe de sécurité",
+    "Une vulnérabilité due à un logiciel obsolète"
+   ],
+   "reponse": 0,
+   "explication": "Les menaces ne sont pas seulement externes."
+  },
+  {
+   "question": "Quelle obligation le RGPD impose-t-il en cas de violation de données personnelles ?",
+   "choix": [
+    "Prévenir tous les clients sous 24 heures par courrier",
+    "Attendre la fin de l'enquête interne avant d'en informer l'autorité",
+    "Notifier la CNIL dans les 72 heures (art. 33)",
+    "Supprimer immédiatement toutes les données concernées"
+   ],
+   "reponse": 2,
+   "explication": "RGPD en vigueur depuis mai 2018."
+  },
+  {
+   "question": "Que signifie la privacy by design du RGPD (art. 25) ?",
+   "choix": [
+    "Faire valider tous les traitements par la CNIL avant lancement",
+    "Intégrer la protection des données dès la conception du traitement et par défaut",
+    "Chiffrer tous les échanges avec les sous-traitants",
+    "Anonymiser systématiquement les données à la fin du projet"
+   ],
+   "reponse": 1,
+   "explication": "Protection dès la conception et par défaut."
+  },
+  {
+   "question": "Quand la désignation d'un DPO est-elle exigée par le RGPD (art. 37) ?",
+   "choix": [
+    "Notamment pour les autorités publiques et les suivis réguliers à grande échelle",
+    "Pour toutes les entreprises de plus de dix salariés",
+    "Uniquement pour les groupes cotés en bourse",
+    "Seulement pour les entreprises qui traitent des données de santé"
+   ],
+   "reponse": 0,
+   "explication": "DPO : délégué à la protection des données."
+  },
+  {
+   "question": "Quelle différence entre menace, vulnérabilité et événement redouté ?",
+   "choix": [
+    "La vulnérabilité exploite une menace et produit un événement redouté",
+    "La menace exploite une vulnérabilité et peut produire un événement redouté",
+    "La menace est une faiblesse interne et la vulnérabilité un acteur externe",
+    "L'événement redouté exploite une menace et révèle une vulnérabilité"
+   ],
+   "reponse": 1,
+   "explication": "Méthodes : EBIOS (ANSSI)."
+  },
+  {
+   "question": "Quelle différence entre mesures préventives et curatives ?",
+   "choix": [
+    "Les préventives réduisent la probabilité d'un incident, les curatives en limitent les conséquences après coup",
+    "Les préventives sont logiques, les curatives sont physiques",
+    "Les préventives sont réglementaires, les curatives sont techniques",
+    "Les préventives détectent l'attaque en cours, les curatives la sanctionnent"
+   ],
+   "reponse": 0,
+   "explication": "Exemple : contrôle d'accès (préventif), sauvegarde et plan de reprise (curatif)."
+  },
+  {
+   "question": "Que vise la séparation des fonctions ?",
+   "choix": [
+    "Isoler le réseau interne du réseau public",
+    "Distinguer les données personnelles des données publiques",
+    "Éviter qu'une seule personne contrôle toutes les étapes d'un processus sensible",
+    "Répartir la charge de travail entre les équipes de la DSI"
+   ],
+   "reponse": 2,
+   "explication": "Elle réduit la fraude et les erreurs."
+  },
+  {
+   "question": "Quelle norme porte sur le système de management de la sécurité de l'information ?",
+   "choix": [
+    "L'ISO 20000, complétée par l'ISO 9126",
+    "L'ISO 30401, complétée par l'ISO 9001",
+    "L'ISO 27001, complétée par l'ISO 27002 pour les bonnes pratiques",
+    "L'ISO 9126, complétée par l'ISO 20000"
+   ],
+   "reponse": 2,
+   "explication": "Le guide d'hygiène de l'ANSSI compte 42 mesures."
+  },
+  {
+   "question": "La directive NIS (puis NIS2) vise…",
+   "choix": [
+    "La normalisation des services informatiques des entreprises",
+    "La régulation des marchés publics numériques",
+    "La protection des données personnelles des citoyens européens",
+    "Un niveau élevé de cybersécurité dans l'Union européenne"
+   ],
+   "reponse": 3,
+   "explication": "Différente du RGPD."
+  },
+  {
+   "question": "Cas : un directeur commercial reçoit chaque lundi un écran avec cinq indicateurs clés et une alerte quand les ventes d'un produit chutent. De quel outil s'agit-il et pour quelle aide ?",
+   "choix": [
+    "Un SIAD, qui aide à résoudre un problème précis (problem solving)",
+    "Un entrepôt de données, qui stocke l'historique des transactions",
+    "Un tableau de bord, qui aide à détecter les problèmes (problem finding)",
+    "Un système expert, qui reproduit le raisonnement d'un spécialiste"
+   ],
+   "reponse": 2,
+   "explication": "Distinction : SIAD = problem solving, tableau de bord = problem finding."
+  },
+  {
+   "question": "Cas : une PME constate une baisse de ses ventes et fait une analyse de ses ventes par région pour comprendre l'origine du problème avant d'envisager des solutions. Quelle phase du I-M-C est en jeu ?",
+   "choix": [
+    "L'intelligence",
+    "Le choix",
+    "L'implantation",
+    "La modélisation"
+   ],
+   "reponse": 0,
+   "explication": "Définir le problème précède la recherche de solutions."
+  },
+  {
+   "question": "Cas : un manager décide de lancer un produit en s'arrêtant à la première solution qui atteint ses objectifs minimums, sans explorer toutes les possibilités. Quel concept illustre-t-il ?",
+   "choix": [
+    "Le modèle bayésien avec mise à jour des croyances",
+    "La rationalité limitée avec un comportement satisfaisant",
+    "La théorie des jeux avec un équilibre de Nash",
+    "La rationalité substantielle avec un comportement optimisant"
+   ],
+   "reponse": 1,
+   "explication": "Simon : satisfaisant et non optimisant."
+  },
+  {
+   "question": "Cas : pour traiter une question complexe, une équipe projet envoie un message à tous ses membres. Quel média convient pour un message très équivoque ?",
+   "choix": [
+    "Un média pauvre comme un courrier électronique",
+    "Un média riche, comme une réunion en face-à-face",
+    "Une note de service publiée sur l'intranet",
+    "Un rapport écrit standardisé"
+   ],
+   "reponse": 1,
+   "explication": "Daft : adapter la richesse du média à l'équivoque."
+  },
+  {
+   "question": "Cas : une entreprise cherche des idées nouvelles et constate que ses équipes échangent toujours avec les mêmes personnes. Que lui conseille Granovetter ?",
+   "choix": [
+    "Supprimer les réunions transversales pour limiter la dispersion",
+    "Centraliser les décisions auprès du directeur",
+    "Développer des liens faibles avec d'autres groupes",
+    "Renforcer les liens forts avec les mêmes personnes"
+   ],
+   "reponse": 2,
+   "explication": "Les liens forts circulent dans des cercles clos."
+  },
+  {
+   "question": "Cas : dans un atelier, des ouvriers expérimentés transmettent leur savoir-faire à de nouveaux arrivants en travaillant côte à côte. Quel mode de conversion de Nonaka est utilisé ?",
+   "choix": [
+    "La formalisation",
+    "La socialisation",
+    "L'intériorisation",
+    "La combinaison"
+   ],
+   "reponse": 1,
+   "explication": "Tacite vers tacite, par observation et pratique partagée."
+  },
+  {
+   "question": "Cas : un cabinet rédige un guide de bonnes pratiques à partir des retours d'expérience de ses consultants. Quel mode de conversion est à l'œuvre ?",
+   "choix": [
+    "La socialisation",
+    "La formalisation",
+    "La combinaison",
+    "L'intériorisation"
+   ],
+   "reponse": 1,
+   "explication": "Tacite vers explicite."
+  },
+  {
+   "question": "Cas : une équipe corrige chaque mois les écarts entre ses ventes et ses objectifs sans jamais questionner la pertinence de ces objectifs. De quel apprentissage s'agit-il ?",
+   "choix": [
+    "Socialisation",
+    "Apprentissage tacite",
+    "Double boucle",
+    "Simple boucle"
+   ],
+   "reponse": 3,
+   "explication": "La double boucle remettrait en cause les objectifs eux-mêmes."
+  },
+  {
+   "question": "Cas : un fabricant de meubles se démarque en proposant des produits personnalisables, malgré un prix plus élevé que ses concurrents. Quelle stratégie générique de Porter applique-t-il ?",
+   "choix": [
+    "La différenciation",
+    "La focalisation",
+    "La diversification",
+    "La domination par les coûts"
+   ],
+   "reponse": 0,
+   "explication": "La focalisation cible un segment étroit."
+  },
+  {
+   "question": "Cas : une société propose uniquement des chaussures de randonnée pour personnes âgées, avec des produits adaptés à ce segment. Quelle stratégie ?",
+   "choix": [
+    "La diversification vers d'autres produits",
+    "La focalisation",
+    "La différenciation sur tous les segments",
+    "La domination par les coûts sur un marché de masse"
+   ],
+   "reponse": 1,
+   "explication": "Segment étroit."
+  },
+  {
+   "question": "Cas : une entreprise confie la gestion de son infrastructure serveur à un prestataire pour réduire ses coûts et gagner en flexibilité. Quel type de service cloud est le plus proche ?",
+   "choix": [
+    "L'IaaS",
+    "Le SaaS",
+    "Le PaaS",
+    "Le DaaS"
+   ],
+   "reponse": 0,
+   "explication": "Elle garde la main sur ses applications."
+  },
+  {
+   "question": "Cas : une PME utilise un logiciel de gestion de la relation client accessible depuis un navigateur, loué à l'abonnement. Quel modèle ?",
+   "choix": [
+    "Le PaaS",
+    "Le SaaS",
+    "L'IaaS",
+    "Le développement sur mesure"
+   ],
+   "reponse": 1,
+   "explication": "Logiciel fourni comme service."
+  },
+  {
+   "question": "Cas : une collectivité remplace son logiciel de gestion mais les agents refusent de l'utiliser car ils le jugent inutile pour leurs tâches. Quel facteur du TAM est déficient ?",
+   "choix": [
+    "La facilité d'utilisation perçue",
+    "Le coût perçu",
+    "La sécurité perçue",
+    "L'utilité perçue"
+   ],
+   "reponse": 3,
+   "explication": "Utilité perçue et facilité d'utilisation perçue."
+  },
+  {
+   "question": "Cas : un projet de changement de SI échoue car la direction n'a pas préparé les équipes à abandonner leurs habitudes. Quelle étape de Lewin a été négligée ?",
+   "choix": [
+    "L'enracinement",
+    "La planification",
+    "Le dégel",
+    "Le mouvement"
+   ],
+   "reponse": 2,
+   "explication": "Remettre en question les habitudes avant tout changement."
+  },
+  {
+   "question": "Cas : une entreprise installe un ERP et constate que ses employés contournent le système par des tableurs. Quel comportement d'appropriation est-ce ?",
+   "choix": [
+    "Une appropriation totale du système",
+    "Une utilisation standard conforme aux attentes de la direction",
+    "Une innovation qui améliore le système par les utilisateurs",
+    "Une appropriation détournée ou minimale, car le système n'est pas utilisé comme prévu"
+   ],
+   "reponse": 3,
+   "explication": "Les comportements : abstention, utilisation minimale, standard, innovation."
+  },
+  {
+   "question": "Cas : une équipe doit livrer vite un logiciel dont les besoins évoluent. Quelle approche choisir ?",
+   "choix": [
+    "Le cycle en cascade, avec un cahier des charges figé dès le départ",
+    "Une méthode agile, avec des itérations courtes et un dialogue constant avec le client",
+    "L'externalisation sans suivi du projet",
+    "Le cycle en V, avec validation en fin de projet"
+   ],
+   "reponse": 1,
+   "explication": "Les besoins instables favorisent l'itératif."
+  },
+  {
+   "question": "Cas : un projet est défini une fois pour toutes, avec des besoins stables et un contrat précis. Quelle démarche est cohérente ?",
+   "choix": [
+    "Une méthode agile sans phase de spécification",
+    "Le cycle en cascade ou en V",
+    "Le développement exploratoire sans jalons",
+    "Le prototypage rapide sans cahier des charges"
+   ],
+   "reponse": 1,
+   "explication": "La stabilité des besoins le permet."
+  },
+  {
+   "question": "Cas : l'entreprise estime un risque de panne à une probabilité de 5 % pour une perte de 200 000 €. Quelle valeur du risque ?",
+   "choix": [
+    "1 000 000 €",
+    "4 000 €",
+    "100 000 €",
+    "10 000 €"
+   ],
+   "reponse": 3,
+   "explication": "Risque = probabilité × pertes = 0,05 × 200 000."
+  },
+  {
+   "question": "Cas : un salarié clique sur un lien dans un faux mail de la DSI et saisit ses identifiants. Quelle attaque et quelle parade ?",
+   "choix": [
+    "De l'ingénierie sociale (hameçonnage), contrée par la sensibilisation",
+    "Un rançongiciel, contré par les sauvegardes",
+    "Une injection SQL, contrée par la validation des entrées",
+    "Un déni de service, contré par un pare-feu"
+   ],
+   "reponse": 0,
+   "explication": "Le facteur humain."
+  },
+  {
+   "question": "Cas : un hôpital victime d'un chiffrement de ses données par des pirates exigeant une rançon n'a plus accès à ses dossiers. Quelle mesure aurait limité les dégâts ?",
+   "choix": [
+    "Un mot de passe plus long pour les patients",
+    "Un contrôle d'accès physique renforcé aux locaux",
+    "La suppression des données obsolètes",
+    "Des sauvegardes régulières et isolées, avec un plan de reprise d'activité"
+   ],
+   "reponse": 3,
+   "explication": "Mesure curative."
+  },
+  {
+   "question": "Cas : un site de e-commerce subit une fuite de données personnelles clients. Quelle est la première obligation légale ?",
+   "choix": [
+    "Attendre trois mois pour évaluer l'impact",
+    "Informer uniquement les actionnaires",
+    "Notifier la CNIL dans les 72 heures après en avoir pris connaissance",
+    "Supprimer les données concernées sans en informer personne"
+   ],
+   "reponse": 2,
+   "explication": "RGPD art. 33."
+  },
+  {
+   "question": "Cas : une startup conçoit une application qui collecte des données de santé. Que doit-elle appliquer dès la conception ?",
+   "choix": [
+    "Collecter un maximum de données pour de futurs usages",
+    "La privacy by design : minimiser les données collectées et protéger par défaut",
+    "Confier la conformité aux seuls utilisateurs",
+    "Reporter la mise en conformité après le lancement"
+   ],
+   "reponse": 1,
+   "explication": "RGPD art. 25."
+  },
+  {
+   "question": "Cas : deux entreprises échangent automatiquement leurs commandes et factures via un système commun. De quel niveau de SI s'agit-il ?",
+   "choix": [
+    "Le niveau organisationnel",
+    "Le niveau individuel",
+    "Le niveau interorganisationnel (EDI)",
+    "Le niveau extra-organisationnel"
+   ],
+   "reponse": 2,
+   "explication": "Échange de données informatisé."
+  },
+  {
+   "question": "Cas : une entreprise veut mesurer le succès de son nouveau SI. Quelles dimensions DeLone et McLean retiennent-ils parmi les suivantes ?",
+   "choix": [
+    "Coût, délai, périmètre et risque",
+    "Qualité du système, de l'information, du service, utilisation, satisfaction, bénéfices nets",
+    "Force, faiblesse, opportunité et menace",
+    "Menace, vulnérabilité, impact et probabilité"
+   ],
+   "reponse": 1,
+   "explication": "Modèle 1992, révisé en 2003."
+  },
+  {
+   "question": "Cas : un responsable constate que des données de ses clients sont enregistrées en double dans deux bases différentes. Quel critère de pertinence de l'information est en cause ?",
+   "choix": [
+    "La cohérence, car les données ne sont pas identiques d'une base à l'autre",
+    "La précision, car les valeurs sont arrondies",
+    "L'accessibilité, car les données sont inaccessibles",
+    "La ponctualité, car les données arrivent trop tard"
+   ],
+   "reponse": 0,
+   "explication": "Parmi les huit critères de pertinence."
+  },
+  {
+   "question": "Cas : un chef de projet réalise un audit des pratiques de son service informatique en utilisant un référentiel de bonnes pratiques de gouvernance. Quel référentiel ?",
+   "choix": [
+    "COBIT",
+    "Merise",
+    "UML",
+    "ISO 9126"
+   ],
+   "reponse": 0,
+   "explication": "Quatre domaines."
+  },
+  {
+   "question": "Cas : un cabinet de conseil veut cartographier les risques de son SI avec la méthode de l'ANSSI. Laquelle ?",
+   "choix": [
+    "EBIOS",
+    "ITIL",
+    "Merise",
+    "SAFe"
+   ],
+   "reponse": 0,
+   "explication": "Méthode d'analyse des risques."
+  }
+ ]
+}

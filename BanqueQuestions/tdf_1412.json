@@ -1,0 +1,1956 @@
+{
+ "titre": "Théorie de la firme",
+ "questions": [
+  {
+   "question": "La théorie de la firme s'apparente à quelle branche de l'économie ?",
+   "choix": [
+    "L'économie internationale",
+    "La macroéconomie",
+    "L'économie du développement",
+    "La microéconomie"
+   ],
+   "reponse": 3,
+   "explication": "On étudie le comportement de l'entreprise sur un marché, au niveau individuel."
+  },
+  {
+   "question": "Laquelle de ces questions relève de la macroéconomie ?",
+   "choix": [
+    "Comment un fournisseur fixe-t-il ses conditions de livraison ?",
+    "Pourquoi Airbus modifie-t-elle ses prix après Boeing ?",
+    "Pourquoi le chômage augmente-t-il dans tout un pays ?",
+    "Comment une entreprise réagit-elle à l'arrivée d'un concurrent ?"
+   ],
+   "reponse": 2,
+   "explication": "La macro s'intéresse au niveau national : PIB, chômage, inflation, croissance, causes des crises."
+  },
+  {
+   "question": "Quels sont les trois acteurs du marché rappelés dans l'introduction ?",
+   "choix": [
+    "Les syndicats",
+    "Les entreprises (firmes)",
+    "L'État",
+    "Les actionnaires étrangers",
+    "Les consommateurs"
+   ],
+   "reponse": [
+    "Les entreprises (firmes)",
+    "L'État",
+    "Les consommateurs"
+   ],
+   "explication": "Consommateurs, entreprises et État (institutions, banques centrales, autorités de la concurrence)."
+  },
+  {
+   "question": "Pourquoi les entreprises adoptent-elles des comportements plus concurrentiels, selon l'introduction ?",
+   "choix": [
+    "Parce que l'État leur impose de baisser leurs marges",
+    "Parce que les consommateurs demandent moins de produits",
+    "Parce que les marchés sont devenus des monopoles",
+    "Parce que la concurrence, notamment internationale, est de plus en plus dure"
+   ],
+   "reponse": 3,
+   "explication": "Des concurrents internationaux plus efficaces en coûts de production, donc en prix, durcissent la concurrence."
+  },
+  {
+   "question": "Quelle est l'origine du mot « économie » ?",
+   "choix": [
+    "Du latin res (chose) et publica (public)",
+    "Du grec polis (cité) et logos (science)",
+    "Du grec oikía (maison) et nómos (gérer)",
+    "Du latin oeconomus (marchand) et lex (loi)"
+   ],
+   "reponse": 2,
+   "explication": "Étymologiquement, l'économie est l'art d'administrer une maison, puis par extension un pays."
+  },
+  {
+   "question": "Pourquoi les ressources sont-elles dites rares en économie ?",
+   "choix": [
+    "Les désirs sont infinis alors que les facteurs de production sont limités",
+    "Les consommateurs achètent de moins en moins qu'avant",
+    "Les prix sont fixés trop bas par l'État depuis des décennies",
+    "Les entreprises retiennent volontairement une partie de leur production"
+   ],
+   "reponse": 0,
+   "explication": "Définition de la rareté donnée dans l'introduction du cours."
+  },
+  {
+   "question": "Quelles sont les trois grandes théories qui composent la théorie de la firme dans le cours ?",
+   "choix": [
+    "La théorie des coûts de transaction",
+    "La théorie du commerce international",
+    "La théorie comportementale de l'entreprise",
+    "La théorie des jeux",
+    "La théorie de l'agence"
+   ],
+   "reponse": [
+    "La théorie des coûts de transaction",
+    "La théorie comportementale de l'entreprise",
+    "La théorie de l'agence"
+   ],
+   "explication": "Ce sont les trois théories citées pour analyser les différents types d'entreprises."
+  },
+  {
+   "question": "Comment l'économie des coûts de transaction définit-elle la firme ?",
+   "choix": [
+    "Comme un ensemble d'actionnaires sans pouvoir",
+    "Comme un simple lieu de production de biens",
+    "Comme un marché où tout se négocie à chaque instant",
+    "Comme une structure de gouvernance coordonnée par une autorité hiérarchique"
+   ],
+   "reponse": 3,
+   "explication": "Williamson (2002) : la firme est une structure de gouvernance coordonnée par une autorité hiérarchique dérivant d'un ordre privé."
+  },
+  {
+   "question": "Quelle est l'unité d'analyse retenue par la théorie des coûts de transaction ?",
+   "choix": [
+    "Le marché dans son ensemble",
+    "La transaction, c'est-à-dire le type de contrat",
+    "L'individu",
+    "Le produit vendu"
+   ],
+   "reponse": 1,
+   "explication": "La transaction est l'unité pertinente d'analyse des organisations."
+  },
+  {
+   "question": "Que dit le cours sur la notion de firme ?",
+   "choix": [
+    "Elle désigne uniquement les grandes sociétés cotées",
+    "Elle ne fait pas l'objet d'un consensus",
+    "Elle est réservée aux entreprises industrielles",
+    "Elle est définie de la même façon par toutes les théories"
+   ],
+   "reponse": 1,
+   "explication": "Le cours précise que la notion n'est pas consensuelle."
+  },
+  {
+   "question": "Dans la concurrence pure et parfaite, quelle est la situation pour le consommateur ?",
+   "choix": [
+    "Il a très peu de choix car les produits sont tous uniques",
+    "Il dépend d'un seul vendeur qui impose ses conditions",
+    "Il paie plus cher car les entreprises sont très nombreuses sur le marché",
+    "La plus favorable : il profite du prix le plus bas"
+   ],
+   "reponse": 3,
+   "explication": "Les entreprises fixent les prix les plus bas possibles pour attirer les consommateurs."
+  },
+  {
+   "question": "Comment se calcule la marge d'une entreprise ?",
+   "choix": [
+    "Prix de vente moins coût de production",
+    "Chiffre d'affaires moins impôts",
+    "Prix de vente divisé par la quantité vendue",
+    "Coût de production plus prix de vente"
+   ],
+   "reponse": 0,
+   "explication": "Si le prix baisse et que le coût ne change pas, la marge diminue."
+  },
+  {
+   "question": "En concurrence pure et parfaite, que subissent les entreprises ?",
+   "choix": [
+    "Un prix négocié avec chaque client",
+    "Un prix qu'elles fixent librement",
+    "Un prix fixé par l'État",
+    "Un prix de marché exogène qui s'impose à chacune"
+   ],
+   "reponse": 3,
+   "explication": "Les entreprises sont trop petites pour influencer le marché à elles seules."
+  },
+  {
+   "question": "Quelles sont des conditions de la concurrence pure et parfaite ?",
+   "choix": [
+    "La transparence",
+    "L'homogénéité des produits",
+    "Le contrôle des prix par l'État",
+    "La fluidité",
+    "L'atomicité",
+    "L'existence d'un leader"
+   ],
+   "reponse": [
+    "La transparence",
+    "L'homogénéité des produits",
+    "La fluidité",
+    "L'atomicité"
+   ],
+   "explication": "Cinq conditions : atomicité, homogénéité, libre entrée et sortie, transparence, fluidité."
+  },
+  {
+   "question": "Que signifie la condition d'atomicité ?",
+   "choix": [
+    "Un seul offreur face à une multitude d'acheteurs peu informés",
+    "Beaucoup de petits offreurs, aucun n'influence le prix",
+    "Des entreprises toutes de grande taille qui fixent le prix",
+    "Des produits tous différents et protégés par des marques"
+   ],
+   "reponse": 1,
+   "explication": "Aucun acteur ne peut influencer le prix ou la quantité produite."
+  },
+  {
+   "question": "Qu'est-ce que l'homogénéité du produit ?",
+   "choix": [
+    "Les produits sont fabriqués dans la même usine",
+    "Les produits ont tous le même prix imposé",
+    "Les produits sont réservés à un même public",
+    "Le consommateur considère les produits comme interchangeables"
+   ],
+   "reponse": 3,
+   "explication": "Il suffit que le consommateur les juge identiques, même s'ils ne le sont pas. Exemple discuté en cours : Coca et Pepsi."
+  },
+  {
+   "question": "Comment les firmes cherchent-elles à sortir de l'homogénéité ?",
+   "choix": [
+    "En baissant leurs prix de façon permanente sur tous les produits",
+    "En arrêtant d'investir dans la marque pour réduire les coûts",
+    "En se différenciant par la publicité et le marketing",
+    "En fusionnant avec leurs principaux fournisseurs et distributeurs"
+   ],
+   "reponse": 2,
+   "explication": "Elles donnent l'impression que leurs produits sont différents. Sans différenciation, elles restent en CPP."
+  },
+  {
+   "question": "La Chine ou la Thaïlande qui imposent normes ou associé local illustrent quelle condition non respectée ?",
+   "choix": [
+    "L'homogénéité",
+    "L'atomicité",
+    "La transparence",
+    "La libre entrée et sortie sur le marché"
+   ],
+   "reponse": 3,
+   "explication": "Des barrières administratives ou juridiques empêchent l'entrée des concurrents étrangers."
+  },
+  {
+   "question": "Que signifie la transparence du marché ?",
+   "choix": [
+    "Tous ont une information parfaite sur prix, quantités et qualité",
+    "Les entreprises publient chaque année leurs bénéfices et leurs marges",
+    "L'État contrôle directement l'ensemble des prix du marché",
+    "Tous les contrats entre entreprises sont écrits et publics"
+   ],
+   "reponse": 0,
+   "explication": "L'information doit être accessible, claire et compréhensible par tous."
+  },
+  {
+   "question": "Le visa et la carte verte pour travailler aux États-Unis illustrent une limite à quelle condition ?",
+   "choix": [
+    "La fluidité (libre circulation du capital et du travail)",
+    "L'homogénéité",
+    "La transparence",
+    "L'atomicité"
+   ],
+   "reponse": 0,
+   "explication": "Ces contraintes administratives limitent la concurrence des travailleurs étrangers."
+  },
+  {
+   "question": "Pourquoi le marché du lait est-il cité comme proche de la CPP ?",
+   "choix": [
+    "Beaucoup de petits producteurs vendent le même produit",
+    "Les producteurs différencient très fortement leur produit par la marque",
+    "Un monopole d'État règle les quantités produites chaque année",
+    "Quelques grands groupes fixent le prix du lait ensemble tous les mois"
+   ],
+   "reponse": 0,
+   "explication": "Des producteurs jettent leur lait car le prix d'achat est inférieur à leur coût de production."
+  },
+  {
+   "question": "Pourquoi Free n'est-il pas en situation de CPP malgré ses forfaits à 19,90 € ?",
+   "choix": [
+    "Ses forfaits sont trop chers",
+    "Ses produits sont totalement homogènes",
+    "Il est en monopole légal",
+    "Il n'y a que quatre opérateurs sur le marché"
+   ],
+   "reponse": 3,
+   "explication": "Orange, SFR, Bouygues et Free : trop peu d'offreurs pour parler d'atomicité."
+  },
+  {
+   "question": "Si l'offre est supérieure à la demande en CPP, que se passe-t-il ?",
+   "choix": [
+    "Les prix restent stables",
+    "La demande disparaît",
+    "Les prix baissent",
+    "Les prix montent"
+   ],
+   "reponse": 2,
+   "explication": "Les firmes se concurrencent pour écouler leurs produits, ce qui attire de nouveaux consommateurs."
+  },
+  {
+   "question": "Que représente le point d'équilibre (q0, p0) du graphique ?",
+   "choix": [
+    "Le prix fixé par l'État",
+    "Le prix qui égalise quantités offertes et demandées",
+    "Le profit maximal de l'entreprise",
+    "La quantité maximale que le marché peut produire"
+   ],
+   "reponse": 1,
+   "explication": "C'est l'équilibre de marché en CPP."
+  },
+  {
+   "question": "À partir de quand parle-t-on de concurrence imparfaite ?",
+   "choix": [
+    "Quand toutes les conditions sont violées",
+    "Quand les prix sont trop bas",
+    "Dès qu'une seule condition de la CPP n'est pas respectée",
+    "Quand il y a un monopole seulement"
+   ],
+   "reponse": 2,
+   "explication": "Une seule condition non respectée suffit."
+  },
+  {
+   "question": "Qu'est-ce qu'un monopole ?",
+   "choix": [
+    "Un marché avec plusieurs offreurs qui s'entendent",
+    "Un marché avec un seul demandeur",
+    "Un marché avec deux offreurs seulement",
+    "Un marché avec de nombreux demandeurs et un seul offreur"
+   ],
+   "reponse": 3,
+   "explication": "Il viole l'atomicité et la libre entrée."
+  },
+  {
+   "question": "Quel est le monopole naturel ?",
+   "choix": [
+    "Un monopole voulu et réglementé par les pouvoirs publics pour le service public",
+    "Un monopole obtenu par une entente secrète entre concurrents du secteur",
+    "Un offreur unique plus efficace car les investissements sont très lourds",
+    "Un monopole dû à un brevet déposé par une entreprise innovante"
+   ],
+   "reponse": 2,
+   "explication": "Exemple du cours : la SNCF et les voies ferrées."
+  },
+  {
+   "question": "Quel est le monopole technique ?",
+   "choix": [
+    "Un accord de prix passé en secret entre plusieurs concurrents",
+    "Une concession accordée par l'État à une seule entreprise du secteur",
+    "Un brevet, un procédé ou une matière première sans substitut",
+    "Des infrastructures tellement lourdes qu'une seule entreprise suffit"
+   ],
+   "reponse": 2,
+   "explication": "Tout ce qui touche à l'innovation. Exemples : laboratoires pharmaceutiques, premier iPhone."
+  },
+  {
+   "question": "Quel est le monopole légal ?",
+   "choix": [
+    "Un monopole voulu et réglementé par les pouvoirs publics",
+    "Un monopole né d'une innovation protégée par un brevet exclusif",
+    "Un monopole né de très gros investissements dans des infrastructures",
+    "Un monopole né d'une fusion entre deux grands concurrents du marché"
+   ],
+   "reponse": 0,
+   "explication": "Exemple du cours : la Française des jeux."
+  },
+  {
+   "question": "Qu'est-ce qui a mis fin au monopole légal d'EDF ?",
+   "choix": [
+    "Le rachat de l'entreprise par un groupe étranger en 2007",
+    "L'ouverture du marché à la concurrence le 1er juillet 2007",
+    "Un brevet arrivé à échéance et tombé dans le domaine public",
+    "Une fusion avec un concurrent du secteur de l'énergie en France"
+   ],
+   "reponse": 1,
+   "explication": "Sous la pression européenne, les monopoles légaux diminuent en France (ex. Poweo)."
+  },
+  {
+   "question": "Le premier iPhone tactile face à des téléphones à touches illustre quel type de monopole ?",
+   "choix": [
+    "Le monopole technique",
+    "Le duopole",
+    "Le monopole légal",
+    "Le monopole naturel"
+   ],
+   "reponse": 0,
+   "explication": "Une innovation donne un avantage concurrentiel temporaire."
+  },
+  {
+   "question": "Qu'est-ce qu'un duopole ?",
+   "choix": [
+    "Un marché avec deux entreprises seulement qui s'influencent",
+    "Un marché avec deux acheteurs seulement face à de nombreux vendeurs",
+    "Deux entreprises qui fusionnent pour former un seul groupe",
+    "Un marché sur lequel on ne vend que deux produits différents"
+   ],
+   "reponse": 0,
+   "explication": "Exemple : Airbus et Boeing. Toute modification de prix ou qualité de l'un entraîne une réaction de l'autre."
+  },
+  {
+   "question": "Qu'est-ce qu'un oligopole ?",
+   "choix": [
+    "Un seul offreur face à plusieurs demandeurs qui n'ont aucune alternative",
+    "Deux offreurs exactement qui se réagissent mutuellement à chaque action",
+    "Plusieurs offreurs, chacun adaptant sa stratégie à celle des autres",
+    "Une multitude de petits offreurs qui subissent un prix imposé"
+   ],
+   "reponse": 2,
+   "explication": "C'est la condition d'atomicité qui n'est pas respectée. Rachats d'entreprises fréquents."
+  },
+  {
+   "question": "Qu'est-ce qu'un cartel ?",
+   "choix": [
+    "Un monopole créé et protégé par l'État pour une mission de service public",
+    "Une alliance contractuelle entre un franchiseur et ses franchisés",
+    "Un oligopole qui coopère tacitement pour se partager marché et profits",
+    "Un marché composé de très nombreuses petites entreprises indépendantes"
+   ],
+   "reponse": 2,
+   "explication": "S'accorder à l'avance sur les prix (lessive, forfaits téléphoniques avant Free). Avec un mécanisme de coordination et de punition."
+  },
+  {
+   "question": "Pourquoi les cartels sont-ils interdits ?",
+   "choix": [
+    "Ils réduisent fortement la qualité des produits proposés aux clients",
+    "Ils empêchent l'État de collecter correctement l'impôt sur les sociétés",
+    "Ils créent trop d'emplois et déséquilibrent le marché du travail",
+    "Ils pénalisent les consommateurs : entente sur les prix, répartition des clients"
+   ],
+   "reponse": 3,
+   "explication": "Les autorités de la concurrence les sanctionnent car le consommateur paie plus cher."
+  },
+  {
+   "question": "Dans la concurrence monopolistique, quelle condition n'est pas respectée ?",
+   "choix": [
+    "L'atomicité",
+    "L'homogénéité du produit",
+    "La transparence",
+    "La fluidité"
+   ],
+   "reponse": 1,
+   "explication": "Les produits sont perçus comme différents, le prix n'est plus la seule variable d'ajustement."
+  },
+  {
+   "question": "En quoi consiste la stratégie de prédation ?",
+   "choix": [
+    "Baisser les prix sous le coût du concurrent pour l'éliminer, puis les remonter",
+    "Faire de fausses déclarations publiques sur le produit d'un concurrent",
+    "Racheter tous les concurrents du marché un à un pour rester seul",
+    "Augmenter fortement ses capacités de production pour réduire ses coûts"
+   ],
+   "reponse": 0,
+   "explication": "Deux étapes : forte baisse des prix, puis hausse une fois seul sur le marché (monopole)."
+  },
+  {
+   "question": "Pourquoi la prédation est-elle suspectée d'objectif anticoncurrentiel ?",
+   "choix": [
+    "Elle fait monter immédiatement tous les prix du marché de façon visible",
+    "Elle cause volontairement des pertes à l'entreprise qui la pratique",
+    "Elle supprime toute publicité et toute communication sur le marché",
+    "Elle augmente fortement les bénéfices du concurrent visé par la stratégie"
+   ],
+   "reponse": 1,
+   "explication": "Une stratégie entraînant volontairement des pertes n'est pas justifiée économiquement."
+  },
+  {
+   "question": "Quelle est la stratégie de barrière à l'entrée décrite dans le cours ?",
+   "choix": [
+    "Elle réduit volontairement ses capacités pour manquer de stocks",
+    "Elle baisse ses prix sous son propre coût de revient de façon durable",
+    "Elle diffuse de fausses rumeurs sur les entrants potentiels du marché",
+    "L'entreprise en place produit davantage pour baisser son coût unitaire"
+   ],
+   "reponse": 3,
+   "explication": "Elle bénéficie d'économies d'échelle, aligne son prix et augmente le coût d'entrée des concurrents potentiels."
+  },
+  {
+   "question": "Qu'est-ce qu'une économie d'échelle ?",
+   "choix": [
+    "Quand l'entreprise exporte à l'étranger",
+    "Quand on produit peu, le prix monte",
+    "Quand on produit beaucoup, le coût unitaire baisse",
+    "Quand le prix de vente baisse automatiquement"
+   ],
+   "reponse": 2,
+   "explication": "Définition donnée dans le cours à propos des barrières à l'entrée."
+  },
+  {
+   "question": "En quoi consiste le dénigrement ?",
+   "choix": [
+    "Baisser ses prix sous le coût de revient de façon durable",
+    "Copier à l'identique le produit d'un concurrent pour le vendre moins cher",
+    "Donner de fausses informations sur un concurrent pour le désavantager",
+    "Racheter un concurrent en difficulté financière pour le fermer"
+   ],
+   "reponse": 2,
+   "explication": "Qualité technique, conditions de travail, comportement non éthique, impact environnemental : cela touche surtout l'image, l'environnement et l'éthique."
+  },
+  {
+   "question": "Le cours cite des cas de dénigrement concernant surtout quels domaines ?",
+   "choix": [
+    "Les contrats de travail",
+    "Les prix et les marges",
+    "Les brevets et les licences",
+    "L'image, l'environnement et l'éthique"
+   ],
+   "reponse": 3,
+   "explication": "Les fausses informations visent le plus souvent ces trois thèmes."
+  },
+  {
+   "question": "Qu'apporte fondamentalement l'École de la décision ?",
+   "choix": [
+    "Elle démontre que l'information est toujours parfaite",
+    "Elle remet en cause le postulat néoclassique de rationalité absolue",
+    "Elle supprime la notion de choix",
+    "Elle prouve que les marchés s'autorégulent"
+   ],
+   "reponse": 1,
+   "explication": "Elle s'appuie sur le choix rationnel des économistes et sur les apports de la psychologie."
+  },
+  {
+   "question": "Comment le cours définit-il une décision ?",
+   "choix": [
+    "Une action menée sans aucune réflexion ni aucune comparaison préalable",
+    "Une situation où l'on choisit parmi plusieurs alternatives celle que l'on préfère",
+    "Le résultat d'un tirage au sort entre plusieurs solutions équivalentes",
+    "Un choix imposé par un supérieur hiérarchique sans discussion possible"
+   ],
+   "reponse": 1,
+   "explication": "Avant un choix, le cerveau fait la liste des conséquences de chaque option."
+  },
+  {
+   "question": "Qu'est-ce que la rationalité ?",
+   "choix": [
+    "La capacité à suivre ses émotions",
+    "La capacité à adapter les moyens aux fins poursuivies",
+    "La capacité à copier les autres",
+    "La capacité à agir sur un coup de tête"
+   ],
+   "reponse": 1,
+   "explication": "Raisonner, juger et agir de manière ordonnée, consciente et justifiée par des raisons ou des preuves."
+  },
+  {
+   "question": "Quand une décision est-elle dite rationnelle ?",
+   "choix": [
+    "Quand elle rapporte toujours le plus d'argent à court terme possible",
+    "Quand elle est prise très rapidement pour éviter de perdre du temps",
+    "Quand elle est approuvée à l'unanimité par tout le groupe concerné",
+    "Quand l'individu retient l'alternative qu'il préfère selon ses valeurs"
+   ],
+   "reponse": 3,
+   "explication": "Celle qui conduit au meilleur résultat global pour lui."
+  },
+  {
+   "question": "Que suppose l'école néoclassique sur l'individu ?",
+   "choix": [
+    "Il décide au hasard sans comparer les différentes alternatives possibles",
+    "Il se contente d'une solution acceptable sans chercher davantage",
+    "Il est pleinement rationnel, informé de tout et maximise son utilité",
+    "Il est d'abord influencé par les normes sociales de son entourage"
+   ],
+   "reponse": 2,
+   "explication": "Information complète et pertinente, capacité de traitement illimitée, solution unique et meilleure."
+  },
+  {
+   "question": "Quand est né le courant néoclassique ?",
+   "choix": [
+    "Au 16e siècle",
+    "Autour des années 1870, lors de la révolution marginaliste",
+    "Dans les années 1930, après la crise",
+    "En 1957 avec Simon"
+   ],
+   "reponse": 1,
+   "explication": "Il repose sur l'idée que les marchés s'autorégulent sans intervention majeure de l'État."
+  },
+  {
+   "question": "Qu'est-ce que la rationalité limitée ?",
+   "choix": [
+    "Elle permet toujours à l'individu de trouver la meilleure solution possible",
+    "Elle conduit l'individu à refuser de prendre la moindre décision",
+    "Elle pousse l'individu à décider uniquement avec ses émotions du moment",
+    "Elle est altérée par le manque d'information, les biais et le manque de temps"
+   ],
+   "reponse": 3,
+   "explication": "On choisit une solution satisfaisante plutôt qu'optimale. L'information est dite imparfaite."
+  },
+  {
+   "question": "Quelle solution le décideur à rationalité limitée choisit-il ?",
+   "choix": [
+    "La solution la plus chère",
+    "La solution optimale",
+    "La première solution rencontrée sans aucun critère",
+    "Une solution satisfaisante"
+   ],
+   "reponse": 3,
+   "explication": "Il s'arrête à la première solution satisfaisante : chercher l'optimum coûterait trop."
+  },
+  {
+   "question": "Pourquoi une décision satisfaisante plutôt qu'optimale ?",
+   "choix": [
+    "Parce que l'optimum n'existe jamais dans une situation réelle de choix",
+    "Parce que les individus refusent toujours de décider par eux-mêmes",
+    "Parce que la loi interdit expressément de rechercher la meilleure solution",
+    "Chercher l'optimum coûterait trop de temps et d'effort"
+   ],
+   "reponse": 3,
+   "explication": "L'accès à l'information est long et coûteux, le futur est incertain."
+  },
+  {
+   "question": "Quelles raisons limitent la rationalité selon Simon ?",
+   "choix": [
+    "L'absence de monnaie",
+    "Les limites physiques et intellectuelles des individus",
+    "Les biais cognitifs et normes sociales",
+    "Le manque de concurrence",
+    "L'information imparfaite"
+   ],
+   "reponse": [
+    "Les limites physiques et intellectuelles des individus",
+    "Les biais cognitifs et normes sociales",
+    "L'information imparfaite"
+   ],
+   "explication": "Limites de l'esprit humain face à une information abondante, alternatives inconnues, influence de l'environnement social."
+  },
+  {
+   "question": "Qui est Herbert Simon ?",
+   "choix": [
+    "Un sociologue et économiste américain, Nobel d'économie en 1978",
+    "Un économiste britannique qui a reçu le prix Nobel en 1991 pour son œuvre",
+    "Un psychologue américain, auteur du livre Influence sur les mécanismes sociaux",
+    "Un économiste américain, auteur de l'article The Nature of the Firm"
+   ],
+   "reponse": 0,
+   "explication": "Il est le premier à parler de rationalité limitée et a révolutionné la microéconomie."
+  },
+  {
+   "question": "Quel exemple de rationalité limitée est cité pour la recherche d'emploi ?",
+   "choix": [
+    "On choisit l'offre la mieux payée de tout le marché mondial de l'emploi",
+    "Après 2 ou 3 entretiens, on accepte la meilleure offre sans garantie d'une 4e meilleure",
+    "On refuse systématiquement toute offre tant qu'on n'a pas l'idéal",
+    "On passe tous les entretiens possibles dans le pays avant de choisir"
+   ],
+   "reponse": 1,
+   "explication": "Exemple illustrant le choix satisfaisant."
+  },
+  {
+   "question": "Qu'est-ce qu'un biais cognitif ?",
+   "choix": [
+    "Une tendance psychologique qui nous fait dévier de la décision",
+    "Une règle de contrat que les deux parties acceptent par écrit",
+    "Une erreur de calcul commise volontairement par un décideur pressé",
+    "Une loi économique qui régit l'ensemble des échanges sur un marché"
+   ],
+   "reponse": 0,
+   "explication": "De nombreux éléments influencent nos décisions, même inconsciemment."
+  },
+  {
+   "question": "Comment le cours décrit-il le système 1 ?",
+   "choix": [
+    "L'intuition, notre mode pilotage automatique",
+    "La raison qui demande un effort",
+    "Un outil de calcul statistique",
+    "Un réseau d'entreprises"
+   ],
+   "reponse": 0,
+   "explication": "Ses impressions nourrissent le système 2."
+  },
+  {
+   "question": "Comment le cours décrit-il le système 2 ?",
+   "choix": [
+    "L'intuition automatique qui décide à notre place sans aucun effort",
+    "L'émotion pure qui ne peut jamais être contrôlée par la personne",
+    "L'influence des autres sur nos décisions quotidiennes de consommation",
+    "La raison, qui demande un effort et peut vérifier le système 1"
+   ],
+   "reponse": 3,
+   "explication": "Il peut vérifier leur validité s'il en a envie ou la capacité."
+  },
+  {
+   "question": "Dans le Petit test 1 (deux lignes A et B), que se passe-t-il ?",
+   "choix": [
+    "Les deux systèmes savent immédiatement que les lignes sont égales",
+    "Le système 1 corrige l'illusion avant même que le système 2 intervienne",
+    "Les deux systèmes voient la première ligne plus longue, même après mesure",
+    "Le système 2 sait que les lignes sont égales, le système 1 voit la première plus longue"
+   ],
+   "reponse": 3,
+   "explication": "Les deux systèmes ne fonctionnent pas indépendamment mais le système 1 persiste."
+  },
+  {
+   "question": "Que dit le cours sur l'aversion à la perte ?",
+   "choix": [
+    "L'individu ignore totalement les pertes quand il décide de façon rationnelle",
+    "Éviter une perte motive plus que rechercher un gain",
+    "Perte et gain motivent exactement de la même façon pour tous",
+    "Un gain motive toujours davantage qu'une perte de même montant"
+   ],
+   "reponse": 1,
+   "explication": "Exemple des 5 photos : on repère immédiatement les visages en colère ou tristes parmi des souriants, pas l'inverse."
+  },
+  {
+   "question": "Qu'est-ce que le biais d'ancrage ?",
+   "choix": [
+    "Refuser tout changement de prix sur les produits que l'on achète",
+    "Acheter toujours la même marque par habitude sans comparer",
+    "Copier le choix de ses amis ou de son entourage proche",
+    "Se laisser influencer par un prix de référence, par exemple en promotion"
+   ],
+   "reponse": 3,
+   "explication": "Le prix initial barré sert d'ancre pour juger l'offre."
+  },
+  {
+   "question": "Quel mécanisme d'influence correspond à « dans l'incertitude, je fais comme les autres » ?",
+   "choix": [
+    "L'aversion à la perte",
+    "La réciprocité",
+    "La preuve sociale",
+    "La sympathie"
+   ],
+   "reponse": 2,
+   "explication": "Cialdini (1984) : on cherche ce que les autres pensent être bien (imitation)."
+  },
+  {
+   "question": "Quel mécanisme d'influence correspond à « on accepte plus facilement la demande d'une personne qu'on aime bien » ?",
+   "choix": [
+    "La preuve sociale",
+    "L'ancrage",
+    "La sympathie",
+    "La réciprocité"
+   ],
+   "reponse": 2,
+   "explication": "Les requêtes de personnes connues et sympathiques sont plus facilement acceptées."
+  },
+  {
+   "question": "Quel mécanisme d'influence correspond au don et au contre-don ?",
+   "choix": [
+    "La réciprocité",
+    "La preuve sociale",
+    "La rareté",
+    "La sympathie"
+   ],
+   "reponse": 0,
+   "explication": "La norme est de rendre les avantages reçus d'autrui."
+  },
+  {
+   "question": "Quels éléments d'une promotion type Black Friday influencent le comportement ?",
+   "choix": [
+    "Une offre limitée dans le temps qui évoque l'urgence",
+    "L'absence de remises",
+    "Le sentiment de mérite lié à l'effort fourni",
+    "Le prix fixe imposé par l'État",
+    "La concurrence entre acheteurs"
+   ],
+   "reponse": [
+    "Une offre limitée dans le temps qui évoque l'urgence",
+    "Le sentiment de mérite lié à l'effort fourni",
+    "La concurrence entre acheteurs"
+   ],
+   "explication": "La frustration en cas d'échec peut mener à des comportements violents (perception d'iniquité)."
+  },
+  {
+   "question": "Quel modèle relie stimuli de l'environnement, émotions et réponse comportementale ?",
+   "choix": [
+    "Celui de Mehrabian et Russel",
+    "Celui de Williamson",
+    "Celui de Jensen et Meckling",
+    "Celui de Piderit"
+   ],
+   "reponse": 0,
+   "explication": "Les stimuli affectent les émotions internes, qui provoquent une réponse comportementale."
+  },
+  {
+   "question": "Dans la théorie de l'agence, qui est le principal ?",
+   "choix": [
+    "Le fournisseur chargé de livrer les produits à l'entreprise",
+    "L'État qui régule le comportement des entreprises sur le marché",
+    "Le détenteur des moyens de production qui délègue un pouvoir de décision",
+    "Celui qui exécute la tâche confiée et exploite les moyens du propriétaire"
+   ],
+   "reponse": 2,
+   "explication": "Exemple : les actionnaires."
+  },
+  {
+   "question": "Dans la théorie de l'agence, qui est l'agent ?",
+   "choix": [
+    "Celui qui exploite les moyens du principal à sa demande",
+    "Le concurrent direct qui cherche à prendre des parts de marché",
+    "Le propriétaire légitime de l'entreprise qui délègue ses pouvoirs",
+    "Le consommateur final qui achète le produit ou le service"
+   ],
+   "reponse": 0,
+   "explication": "Exemple : les dirigeants ou gestionnaires."
+  },
+  {
+   "question": "Qui définit la relation d'agence comme un contrat de délégation ?",
+   "choix": [
+    "Simon (1957)",
+    "Jensen et Meckling (1976)",
+    "Coase (1937)",
+    "Cialdini (1984)"
+   ],
+   "reponse": 1,
+   "explication": "Un principal engage un agent pour exécuter une tâche en son nom, avec délégation de pouvoir de décision."
+  },
+  {
+   "question": "Dans une relation franchiseur / franchisé, qui est le principal ?",
+   "choix": [
+    "Le client final",
+    "Le franchisé",
+    "L'État",
+    "Le franchiseur"
+   ],
+   "reponse": 3,
+   "explication": "Le franchiseur délègue l'exploitation de son concept. Exemple posé dans le cours."
+  },
+  {
+   "question": "Dans la relation citoyen / représentant élu, qui est le principal ?",
+   "choix": [
+    "Le représentant élu",
+    "Le parti politique",
+    "Le citoyen",
+    "L'administration"
+   ],
+   "reponse": 2,
+   "explication": "Le citoyen délègue le pouvoir à l'élu, qui agit en son nom."
+  },
+  {
+   "question": "Quel conflit typique oppose actionnaire et dirigeant ?",
+   "choix": [
+    "Le dirigeant refuse de gérer et laisse l'actionnaire décider seul",
+    "L'actionnaire gère l'entreprise au quotidien à la place du dirigeant",
+    "L'actionnaire veut du court terme, le dirigeant peut viser le long terme",
+    "Les deux veulent exactement la même chose et agissent donc de concert"
+   ],
+   "reponse": 2,
+   "explication": "Les intérêts divergent malgré le consentement mutuel."
+  },
+  {
+   "question": "Qu'est-ce que l'asymétrie d'information ?",
+   "choix": [
+    "L'information est publique",
+    "Les participants n'ont pas la même information",
+    "L'information est fausse par nature",
+    "Tous disposent de la même information"
+   ],
+   "reponse": 1,
+   "explication": "Une partie utilise à son profit une information qu'elle ne révèle pas avant la passation du contrat."
+  },
+  {
+   "question": "Qu'est-ce que l'aléa moral ?",
+   "choix": [
+    "L'agent démissionne dès la première semaine de collaboration prévue",
+    "L'agent ne respecte pas ses engagements pendant l'exécution du contrat",
+    "Le principal choisit mal son agent avant la signature du contrat",
+    "Le contrat est déclaré illégal par la justice après sa signature"
+   ],
+   "reponse": 1,
+   "explication": "Il concerne la phase d'exécution du contrat."
+  },
+  {
+   "question": "Qu'est-ce que l'anti-sélection ?",
+   "choix": [
+    "L'agent triche volontairement pendant l'exécution du contrat avec le principal",
+    "Le principal supprime tous ses agents pour réduire les coûts",
+    "Le principal sélectionne l'agent au hasard parmi les candidats",
+    "Le principal choisit lui-même un bien de moindre qualité"
+   ],
+   "reponse": 3,
+   "explication": "Par souci de rentabilité, le principal prend la décision."
+  },
+  {
+   "question": "Que sont les coûts d'agence ?",
+   "choix": [
+    "Les coûts de production de l'agent pour fabriquer le produit demandé",
+    "Les coûts de recherche de fournisseurs pour acheter les matières",
+    "Les impôts que l'agent doit payer sur ses revenus de dirigeant",
+    "Les coûts de surveillance et d'incitation de l'agent, supportés par le principal"
+   ],
+   "reponse": 3,
+   "explication": "Jensen et Meckling en distinguent trois, dont les coûts de surveillance et d'incitation (ex. intéressement)."
+  },
+  {
+   "question": "Dans l'exemple fabricant / utilisateur, comment l'utilisateur peut-il éviter les coûts d'agence ?",
+   "choix": [
+    "En changeant de fabricant tous les mois",
+    "En baissant son budget",
+    "En supprimant le cahier des charges",
+    "En concevant lui-même le produit au lieu de l'acheter"
+   ],
+   "reponse": 3,
+   "explication": "Il arbitre entre faire et acheter (Von Hippel)."
+  },
+  {
+   "question": "Quelle est la différence entre morale et éthique ?",
+   "choix": [
+    "La morale fixe des normes de bon et mauvais, l'éthique réfléchit sur ces jugements",
+    "Elles sont strictement synonymes et s'utilisent l'une pour l'autre",
+    "La morale est une loi écrite par l'État, l'éthique une simple coutume locale",
+    "L'éthique est d'origine religieuse, la morale est d'origine strictement juridique"
+   ],
+   "reponse": 0,
+   "explication": "L'éthique est la science de la morale et des mœurs."
+  },
+  {
+   "question": "Un acte légal peut-il être contraire à l'éthique ?",
+   "choix": [
+    "Oui mais seulement dans certains pays qui ont une législation spécifique",
+    "Oui, par exemple licencier sans motif un salarié de 59 ans avec 40 ans d'ancienneté",
+    "Non, car la loi interdit par principe tout acte jugé immoral",
+    "Non, car loi et éthique sont strictement identiques dans tous les cas"
+   ],
+   "reponse": 1,
+   "explication": "Éthique = décider selon ce que l'on représente, pas seulement selon la loi."
+  },
+  {
+   "question": "Quelle est la différence entre éthique et RSE ?",
+   "choix": [
+    "Ce sont deux termes strictement équivalents pour désigner la même démarche",
+    "L'éthique vise la décision individuelle, la RSE l'impact sur la société",
+    "La RSE ne concerne que la protection de l'environnement par l'entreprise",
+    "L'éthique vise l'impact sur la société, la RSE la décision individuelle"
+   ],
+   "reponse": 1,
+   "explication": "La RSE est l'obligation implicite des gestionnaires de protéger les intérêts d'autres groupes qu'eux-mêmes."
+  },
+  {
+   "question": "Quels sont des leviers du comportement éthique au travail ?",
+   "choix": [
+    "Un code de conduite",
+    "L'absence de contrôle",
+    "Les récompenses et sanctions",
+    "L'influence des collègues",
+    "Le secret sur les règles"
+   ],
+   "reponse": [
+    "Un code de conduite",
+    "Les récompenses et sanctions",
+    "L'influence des collègues"
+   ],
+   "explication": "Ce sont les trois leviers cités dans le cours."
+  },
+  {
+   "question": "Quelles sont des causes de comportements contraires à l'éthique ?",
+   "choix": [
+    "La pression des objectifs financiers ou commerciaux",
+    "L'avancement de carrière",
+    "La pression du patron",
+    "Un contrôle sans sanction",
+    "Un code de conduite clair"
+   ],
+   "reponse": [
+    "La pression des objectifs financiers ou commerciaux",
+    "L'avancement de carrière",
+    "La pression du patron"
+   ],
+   "explication": "Pression du patron et pressions liées à l'activité."
+  },
+  {
+   "question": "Que révèle le scandale Volkswagen ?",
+   "choix": [
+    "Une entente sur les prix",
+    "Un délit d'initié",
+    "Un logiciel truquait les tests d'émissions de NOx",
+    "Un système de Ponzi"
+   ],
+   "reponse": 2,
+   "explication": "11 millions de véhicules concernés, démission du patron Winterkorn, rappel de 8,5 millions de véhicules en Europe."
+  },
+  {
+   "question": "Qu'est-ce qu'une chaîne de Ponzi, comme dans l'affaire Madoff ?",
+   "choix": [
+    "Une fraude fiscale internationale",
+    "Un fonds qui investit en bourse uniquement",
+    "Une entente entre banques",
+    "Les placements des nouveaux investisseurs paient les intérêts des anciens"
+   ],
+   "reponse": 3,
+   "explication": "Le système s'effondre quand trop d'anciens investisseurs veulent se retirer."
+  },
+  {
+   "question": "Qu'est-ce que la RSE ?",
+   "choix": [
+    "Un label de qualité qu'une entreprise obtient pour ses produits vendus",
+    "Une obligation légale pour toute entreprise de verser des dividendes annuels",
+    "Une obligation pour toute entreprise de baisser ses prix chaque année",
+    "L'obligation implicite des gestionnaires de protéger les intérêts d'autres groupes qu'eux-mêmes"
+   ],
+   "reponse": 3,
+   "explication": "Elle porte sur l'impact de l'organisation sur la société (environnement, bien-être social, économie)."
+  },
+  {
+   "question": "Comment est défini le développement durable (Brundtland, 1987) ?",
+   "choix": [
+    "Un développement réservé aux seuls pays riches et industrialisés du monde",
+    "Un développement sans aucune croissance économique à aucun niveau",
+    "Un développement qui répond aux besoins du présent sans compromettre ceux du futur",
+    "Un développement qui maximise le profit immédiat de chaque entreprise du marché"
+   ],
+   "reponse": 2,
+   "explication": "Définition de référence du cours."
+  },
+  {
+   "question": "Que sont les ODD ?",
+   "choix": [
+    "Un traité de libre-échange signé entre plusieurs pays européens",
+    "Un code de conduite rédigé par chaque entreprise pour ses salariés",
+    "17 objectifs adoptés en 2015 par 193 pays, non contraignants",
+    "Des normes ISO obligatoires imposées à toutes les entreprises du monde entier"
+   ],
+   "reponse": 2,
+   "explication": "Chaque pays est libre de les appliquer, avec une obligation morale."
+  },
+  {
+   "question": "Que soutient la théorie des parties prenantes (Mitroff, 1983) ?",
+   "choix": [
+    "Seuls les salariés comptent dans la gestion de l'entreprise moderne",
+    "La responsabilité sociale concerne toutes les parties prenantes, pas que les actionnaires",
+    "Seul l'État compte dans la gestion de l'entreprise moderne et responsable",
+    "Seuls les actionnaires comptent dans la gestion de l'entreprise moderne"
+   ],
+   "reponse": 1,
+   "explication": "Salariés, consommateurs, fournisseurs, actionnaires, communauté."
+  },
+  {
+   "question": "Quelles références existantes citent les étapes de mise en œuvre d'une démarche RSE ?",
+   "choix": [
+    "Le traité de Maastricht",
+    "Le Pacte mondial des Nations Unies",
+    "La loi Pacte de 2019",
+    "L'ISO 26000"
+   ],
+   "reponse": [
+    "Le Pacte mondial des Nations Unies",
+    "L'ISO 26000"
+   ],
+   "explication": "Pacte mondial : 10 principes. ISO 26000 : 37 domaines d'action."
+  },
+  {
+   "question": "Quelle est la première étape d'une démarche RSE ?",
+   "choix": [
+    "Contrôler les fournisseurs",
+    "Mesurer la matérialité",
+    "Rédiger le code de conduite",
+    "Formuler un énoncé de mission avec un but sociétal"
+   ],
+   "reponse": 3,
+   "explication": "Ex. : il ne s'agit pas de voitures mais de mobilités."
+  },
+  {
+   "question": "À quoi sert un code de conduite ?",
+   "choix": [
+    "À mesurer la performance financière de l'entreprise sur le long terme",
+    "À fixer les salaires de tous les salariés de l'entreprise chaque année",
+    "À codifier les règles, par exemple sur les conflits d'intérêts",
+    "À remplacer entièrement la loi dans le domaine de l'éthique des affaires"
+   ],
+   "reponse": 2,
+   "explication": "Ex. : IBM interdit d'accepter des cadeaux en liquide d'un fournisseur ou client."
+  },
+  {
+   "question": "Que dit la vidéo « L'IA, alliée des RH ? » ?",
+   "choix": [
+    "L'IA supprime le besoin de neutralité",
+    "Les outils d'IA en RH sont classés à haut risque",
+    "L'IA remplace entièrement les DRH",
+    "Le temps gagné sert à passer plus de temps avec les employés",
+    "Les RH sont augmentées et non remplacées"
+   ],
+   "reponse": [
+    "Les outils d'IA en RH sont classés à haut risque",
+    "Le temps gagné sert à passer plus de temps avec les employés",
+    "Les RH sont augmentées et non remplacées"
+   ],
+   "explication": "L'IA réhausse la valeur stratégique des RH, mais soulève la question de sa neutralité."
+  },
+  {
+   "question": "Pourquoi des métiers apparaissent-ils autour de l'IA en RH ?",
+   "choix": [
+    "Pour s'assurer que l'IA est neutre et éthique",
+    "Pour réduire les salaires",
+    "Pour remplacer les recruteurs",
+    "Pour vendre plus d'outils"
+   ],
+   "reponse": 0,
+   "explication": "Question posée : l'IA est-elle bien neutre ?"
+  },
+  {
+   "question": "À quoi sert un chatbot mis à disposition des nouveaux employés, comme chez Decathlon ?",
+   "choix": [
+    "À contrôler leur temps de travail",
+    "À remplacer le manager",
+    "À réduire leur salaire",
+    "À accélérer leur intégration"
+   ],
+   "reponse": 3,
+   "explication": "Exemple de gain RH grâce à l'IA : l'intégration est plus rapide."
+  },
+  {
+   "question": "Pourquoi les transformations digitales échouent-elles le plus souvent ?",
+   "choix": [
+    "Pour des raisons techniques surtout, liées aux outils eux-mêmes",
+    "À cause d'un manque de budget qui empêche d'acheter les bons outils",
+    "À cause des concurrents qui copient très vite les nouvelles solutions",
+    "Pour des raisons humaines plus que techniques"
+   ],
+   "reponse": 3,
+   "explication": "Les freins humains sont le premier facteur d'échec."
+  },
+  {
+   "question": "Pourquoi parle-t-on de transformation identitaire ?",
+   "choix": [
+    "Ils changent la forme juridique de l'entreprise au bout de quelques mois",
+    "Ils changent le logo et l'identité visuelle de toute l'entreprise",
+    "Ils modifient routines, rôles, statut et perception de soi",
+    "Ils changent le nom et le prénom des salariés dans les systèmes"
+   ],
+   "reponse": 2,
+   "explication": "Quatre dimensions développées dans le cours."
+  },
+  {
+   "question": "Un commercial doit tout saisir dans le CRM et documenter chaque appel. Quelle dimension est touchée ?",
+   "choix": [
+    "Son contrat de travail",
+    "Son statut",
+    "Sa rémunération",
+    "Ses routines"
+   ],
+   "reponse": 3,
+   "explication": "Le changement oblige à réapprendre comment on fait son travail."
+  },
+  {
+   "question": "Un recruteur passe de « je trie des candidatures » à « je vérifie les filtres et corrige les biais ». Quelle dimension est touchée ?",
+   "choix": [
+    "Sa localisation, car il travaille désormais exclusivement depuis un autre site",
+    "Sa routine uniquement, car il saisit désormais les données dans un nouvel outil",
+    "Son rôle : de l'exécution vers la régulation et l'arbitrage",
+    "Sa rémunération, qui est réduite dès l'arrivée de l'outil"
+   ],
+   "reponse": 2,
+   "explication": "Exemple de l'IA qui classe automatiquement les CV."
+  },
+  {
+   "question": "Un junior maîtrisant l'IA devient la référence de l'équipe, au détriment d'un senior. Quelle dimension est touchée ?",
+   "choix": [
+    "La routine de travail du collaborateur junior",
+    "Le statut (reconnaissance, prestige, légitimité)",
+    "Le rôle contractuel inscrit dans le contrat de travail",
+    "La perception de soi uniquement, sans effet sur l'équipe"
+   ],
+   "reponse": 1,
+   "explication": "Cela modifie la hiérarchie symbolique."
+  },
+  {
+   "question": "« L'IA fait en 2 minutes ce que je faisais en 30. Suis-je encore expert ? » illustre quelle dimension ?",
+   "choix": [
+    "Le statut",
+    "La perception de soi",
+    "Les rôles",
+    "Les routines"
+   ],
+   "reponse": 1,
+   "explication": "L'outil amène chacun à repenser sa légitimité, sa valeur, son expertise."
+  },
+  {
+   "question": "Comment le cours qualifie-t-il la résistance au changement ?",
+   "choix": [
+    "Un phénomène rare, qui ne concerne que quelques personnes isolées",
+    "Un phénomène normal, naturel, prévisible et même utile",
+    "Un problème purement technique, sans lien avec les personnes concernées",
+    "Un défaut individuel qu'il faut sanctionner pour que l'équipe avance"
+   ],
+   "reponse": 1,
+   "explication": "Elle signale des zones de tension à gérer."
+  },
+  {
+   "question": "Combien de dimensions de la résistance distingue le modèle de Piderit (2000) ?",
+   "choix": [
+    "Deux : une résistance individuelle et une résistance collective",
+    "Cinq : A, D, K, A, R selon l'ordre du modèle de Hiatt",
+    "Quatre : routine, rôle, statut et perception de soi",
+    "Trois : cognitive, émotionnelle, comportementale"
+   ],
+   "reponse": 3,
+   "explication": "Les quatre dimensions identitaires et les cinq étapes ADKAR sont d'autres modèles."
+  },
+  {
+   "question": "« Je ne comprends pas pourquoi on change » correspond à quelle résistance ?",
+   "choix": [
+    "Sociale",
+    "Cognitive",
+    "Émotionnelle",
+    "Comportementale"
+   ],
+   "reponse": 1,
+   "explication": "Incompréhension, manque d'information, faible perception des bénéfices."
+  },
+  {
+   "question": "« J'ai peur, je me sens dévalorisé » correspond à quelle résistance ?",
+   "choix": [
+    "Technique",
+    "Cognitive",
+    "Émotionnelle",
+    "Comportementale"
+   ],
+   "reponse": 2,
+   "explication": "Souvent la plus forte : anxiété, perte de repères, remise en question de l'expertise."
+  },
+  {
+   "question": "« Je n'utilise pas le nouvel outil » correspond à quelle résistance ?",
+   "choix": [
+    "Émotionnelle",
+    "Comportementale",
+    "Cognitive",
+    "Culturelle"
+   ],
+   "reponse": 1,
+   "explication": "Contournement, passivité, sabotage symbolique, retour aux anciennes pratiques."
+  },
+  {
+   "question": "Qu'est-ce que la dissonance cognitive (Festinger, 1957) ?",
+   "choix": [
+    "Un désaccord ouvert avec son manager sur la façon de travailler",
+    "Une peur de la technologie liée à son niveau de complexité",
+    "Un manque de compétences qui empêche d'utiliser le nouvel outil",
+    "Un inconfort quand deux croyances s'opposent"
+   ],
+   "reponse": 3,
+   "explication": "Ex. : « Je suis expert mais un outil automatisé fait une partie de mon travail ». On peut résister pour réduire l'inconfort."
+  },
+  {
+   "question": "Que signifient les lettres du modèle ADKAR (Hiatt, 2006) ?",
+   "choix": [
+    "Analysis, Decision, Knowledge, Action, Review",
+    "Attitude, Desire, Knowledge, Ability, Rules",
+    "Awareness, Desire, Knowledge, Ability, Reinforcement",
+    "Awareness, Direction, Knowledge, Adaptation, Result"
+   ],
+   "reponse": 2,
+   "explication": "Comprendre pourquoi, avoir envie, savoir comment, être capable, maintenir."
+  },
+  {
+   "question": "« Je n'ai pas été formé » correspond à quelle étape d'ADKAR ?",
+   "choix": [
+    "Reinforcement",
+    "Awareness",
+    "Knowledge",
+    "Desire"
+   ],
+   "reponse": 2,
+   "explication": "Il manque le « savoir comment changer »."
+  },
+  {
+   "question": "« Je n'en vois pas l'intérêt » correspond à quelle étape d'ADKAR ?",
+   "choix": [
+    "Desire",
+    "Ability",
+    "Knowledge",
+    "Awareness"
+   ],
+   "reponse": 0,
+   "explication": "Il manque l'envie de changer."
+  },
+  {
+   "question": "« On revient à l'ancien système » correspond à quelle étape d'ADKAR ?",
+   "choix": [
+    "Ability",
+    "Reinforcement",
+    "Desire",
+    "Awareness"
+   ],
+   "reponse": 1,
+   "explication": "Le changement n'est pas maintenu."
+  },
+  {
+   "question": "« Pourquoi passer au cloud ? » correspond à quelle étape d'ADKAR ?",
+   "choix": [
+    "Desire",
+    "Knowledge",
+    "Ability",
+    "Awareness"
+   ],
+   "reponse": 3,
+   "explication": "Il manque la compréhension du pourquoi."
+  },
+  {
+   "question": "Quelles formes de technostress (Tarafdar, Tu et Ragu-Nathan, 2007) sont citées ?",
+   "choix": [
+    "Technoinvasion",
+    "Technoliteracy",
+    "Technocomplexity",
+    "Technoinsecurity",
+    "Technoethics"
+   ],
+   "reponse": [
+    "Technoinvasion",
+    "Technocomplexity",
+    "Technoinsecurity"
+   ],
+   "explication": "Plus overload (trop d'outils) et technouncertainty (changements permanents)."
+  },
+  {
+   "question": "Quelle forme de technostress correspond à la peur d'être remplacé par l'automatisation ?",
+   "choix": [
+    "Technoinvasion",
+    "Technocomplexity",
+    "Technoinsecurity",
+    "Technooverload"
+   ],
+   "reponse": 2,
+   "explication": "Le digital crée de nouvelles formes de stress professionnel."
+  },
+  {
+   "question": "Quelle forme de technostress correspond à la difficulté de séparer vie pro et vie perso ?",
+   "choix": [
+    "Technocomplexity",
+    "Technoinvasion",
+    "Technoinsecurity",
+    "Technouncertainty"
+   ],
+   "reponse": 1,
+   "explication": "Les outils envahissent la vie privée."
+  },
+  {
+   "question": "Quel levier humain traite la peur de perdre son emploi ?",
+   "choix": [
+    "Le levier cognitif : compréhension et sens du projet",
+    "Le levier juridique : contrat et obligations de chacun",
+    "Le levier émotionnel : sécurité et confiance",
+    "Le levier participatif : implication et empowerment"
+   ],
+   "reponse": 2,
+   "explication": "Garantir la sécurité de l'emploi, communiquer sur les bénéfices, bâtir la confiance."
+  },
+  {
+   "question": "Quel levier consiste à former et expliquer comment l'IA décide ?",
+   "choix": [
+    "Le levier hiérarchique",
+    "Le levier participatif",
+    "Le levier émotionnel",
+    "Le levier cognitif"
+   ],
+   "reponse": 3,
+   "explication": "Formation pratique, cas concrets, explications simples des algorithmes."
+  },
+  {
+   "question": "Que sont des groupes pilotes ?",
+   "choix": [
+    "Un plan de licenciement préparé en amont du projet de changement",
+    "Un audit externe mené par un cabinet indépendant sans les salariés",
+    "Impliquer les utilisateurs et recueillir leur feedback",
+    "Un comité de direction fermé qui décide seul de la suite à donner"
+   ],
+   "reponse": 2,
+   "explication": "Les individus acceptent mieux un changement s'ils en sont acteurs."
+  },
+  {
+   "question": "Qu'est-ce que l'externalisation ?",
+   "choix": [
+    "Fusionner avec un concurrent pour former un seul groupe économique",
+    "Confier à des partenaires extérieurs la réalisation d'activités",
+    "Vendre ses brevets à des partenaires pour obtenir des redevances",
+    "Rapatrier en interne une activité qui était auparavant sous-traitée"
+   ],
+   "reponse": 1,
+   "explication": "C'est la logique du faire-faire."
+  },
+  {
+   "question": "Quelles sont des raisons d'externaliser ?",
+   "choix": [
+    "Supprimer la dépendance aux fournisseurs",
+    "Réduire les coûts",
+    "Augmenter son contrôle sur la production",
+    "Accéder à une expertise extérieure",
+    "Gagner en flexibilité",
+    "Se concentrer sur le cœur de métier"
+   ],
+   "reponse": [
+    "Réduire les coûts",
+    "Accéder à une expertise extérieure",
+    "Gagner en flexibilité",
+    "Se concentrer sur le cœur de métier"
+   ],
+   "explication": "Et aussi se développer à l'international."
+  },
+  {
+   "question": "Quel est le modèle de Nike ?",
+   "choix": [
+    "Elle possède et gère elle-même toutes ses usines de production dans le monde",
+    "Elle ne vend ses produits que par un réseau de franchisés",
+    "Elle sous-traite la fabrication et garde conception, marketing et marque",
+    "Elle a tout externalisé, y compris le design et la marque"
+   ],
+   "reponse": 2,
+   "explication": "Aucune usine en propre. Conception, R&D, marketing, gestion de la marque et distribution restent en interne."
+  },
+  {
+   "question": "Quelles activités Nike garde-t-elle en interne ?",
+   "choix": [
+    "Le marketing et la communication",
+    "Le transport maritime",
+    "La recherche et développement",
+    "La conception et le design",
+    "La fabrication des chaussures"
+   ],
+   "reponse": [
+    "Le marketing et la communication",
+    "La recherche et développement",
+    "La conception et le design"
+   ],
+   "explication": "Elle garde aussi la gestion de la marque et la distribution."
+  },
+  {
+   "question": "Quels sont les risques de l'externalisation ?",
+   "choix": [
+    "Une hausse mécanique des coûts de production",
+    "La dépendance vis-à-vis des fournisseurs",
+    "Une perte de la marque",
+    "La perte de contrôle sur la production et la qualité",
+    "Les risques sociaux et éthiques",
+    "Les risques logistiques"
+   ],
+   "reponse": [
+    "La dépendance vis-à-vis des fournisseurs",
+    "La perte de contrôle sur la production et la qualité",
+    "Les risques sociaux et éthiques",
+    "Les risques logistiques"
+   ],
+   "explication": "Retards, tensions géopolitiques, conditions de travail chez les sous-traitants."
+  },
+  {
+   "question": "Si droits de douane et coûts de transport explosent en Asie, qu'est-ce qui coûte le plus à Nike ?",
+   "choix": [
+    "Fermer son siège",
+    "Ne rien changer",
+    "Réorganiser sa chaîne de valeur",
+    "Changer de fournisseur"
+   ],
+   "reponse": 2,
+   "explication": "C'est pourquoi Nike diversifie ses lieux de production."
+  },
+  {
+   "question": "Qu'est-ce qu'une licence ?",
+   "choix": [
+    "Un accord autorisant l'usage d'un brevet ou d'une marque contre redevances",
+    "Un accord de fusion entre deux entreprises qui deviennent un seul groupe",
+    "Un accord qui crée une société commune détenue par les deux partenaires",
+    "Un contrat qui confie à un sous-traitant la fabrication d'un produit"
+   ],
+   "reponse": 0,
+   "explication": "Exclusive ou non. Le propriétaire reste propriétaire."
+  },
+  {
+   "question": "Que montre l'exemple Google et InterDigital (2024) ?",
+   "choix": [
+    "InterDigital devient le franchisé exclusif de Google pour ses smartphones",
+    "Google et InterDigital créent ensemble une société commune à parts égales",
+    "Google rachète InterDigital pour récupérer l'ensemble de ses brevets",
+    "Google utilise des brevets d'InterDigital contre des redevances"
+   ],
+   "reponse": 3,
+   "explication": "InterDigital reste propriétaire de ses technologies."
+  },
+  {
+   "question": "Qu'est-ce qu'une franchise ?",
+   "choix": [
+    "Le franchiseur transmet marque, concept, savoir-faire et assistance à un indépendant",
+    "Le propriétaire autorise simplement l'usage d'un brevet contre une redevance",
+    "Deux entreprises créent ensemble une nouvelle société commune à parts égales",
+    "Une entreprise rachète une autre entreprise pour agrandir son réseau"
+   ],
+   "reponse": 0,
+   "explication": "Exemple : McDonald's, où tout est imposé, des recettes aux uniformes."
+  },
+  {
+   "question": "Quelle est la différence principale entre licence et franchise ?",
+   "choix": [
+    "La licence ne concerne que l'étranger alors que la franchise est locale",
+    "La licence est gratuite alors que la franchise est toujours payante",
+    "La franchise ne concerne que des marques, la licence que des brevets",
+    "La franchise transmet un concept complet, la licence seulement un droit d'usage"
+   ],
+   "reponse": 3,
+   "explication": "Dans la licence, le licencié garde sa liberté de méthodes et de gestion (ex. salon Jean Louis David)."
+  },
+  {
+   "question": "Qu'est-ce qu'une co-entreprise (joint-venture) ?",
+   "choix": [
+    "Plusieurs entreprises créent une structure commune et restent distinctes",
+    "Un franchiseur transmet son concept à un franchisé indépendant",
+    "Une entreprise rachète l'autre et absorbe toutes ses activités",
+    "Deux entreprises fusionnent pour former un seul ensemble économique"
+   ],
+   "reponse": 0,
+   "explication": "Chaque partenaire apporte des ressources et partage investissements, risques et bénéfices."
+  },
+  {
+   "question": "Quelle est l'idée de NUMMI (Toyota et General Motors, 1984) ?",
+   "choix": [
+    "Autoriser l'usage d'une marque contre le versement de redevances",
+    "Fusionner les deux groupes en une seule entreprise commune à tous",
+    "Créer un réseau de franchise pour vendre des voitures américaines",
+    "Partager ses ressources et apprendre de l'autre, à 50/50"
+   ],
+   "reponse": 3,
+   "explication": "Toyota apporte son savoir-faire de production, GM son usine de Fremont et sa connaissance du marché américain."
+  },
+  {
+   "question": "Quelle est la différence entre co-entreprise et fusion ?",
+   "choix": [
+    "Dans la co-entreprise elles restent indépendantes, dans la fusion elles ne forment qu'un ensemble",
+    "Dans la fusion elles restent indépendantes, dans la co-entreprise elles s'unissent",
+    "Il n'y a aucune différence entre les deux formes de partenariat",
+    "La co-entreprise supprime l'une des deux entreprises partenaires du projet"
+   ],
+   "reponse": 0,
+   "explication": "Une fusion peut être une fusion-absorption ou la création d'une société nouvelle."
+  },
+  {
+   "question": "Quels avantages attendus de la fusion FCA et PSA (Stellantis) ?",
+   "choix": [
+    "Capacité à investir dans l'électrique",
+    "Retour du monopole légal",
+    "Mutualisation de la R&D",
+    "Économies d'échelle",
+    "Fin de toute concurrence"
+   ],
+   "reponse": [
+    "Capacité à investir dans l'électrique",
+    "Mutualisation de la R&D",
+    "Économies d'échelle"
+   ],
+   "explication": "Et partage des plateformes, présence internationale, compétitivité face aux grands constructeurs."
+  },
+  {
+   "question": "Qui a introduit les coûts de transaction en 1937 ?",
+   "choix": [
+    "Jensen et Meckling",
+    "Oliver Williamson",
+    "Ronald Coase, dans The Nature of the Firm",
+    "Herbert Simon"
+   ],
+   "reponse": 2,
+   "explication": "Coase est prix Nobel 1991. Williamson leur donne toute leur ampleur."
+  },
+  {
+   "question": "Quel est l'apport de Williamson ?",
+   "choix": [
+    "Il a inventé le concept de rationalité limitée pour les économistes",
+    "Il a défini le monopole naturel pour les services publics en réseau",
+    "Il a créé les premiers contrats de franchise pour les entreprises",
+    "Il part des deux formes extrêmes, marché et firme, puis étudie les formes hybrides"
+   ],
+   "reponse": 3,
+   "explication": "Les alliances sont des formes hybrides."
+  },
+  {
+   "question": "Qu'est-ce qu'un coût de transaction ?",
+   "choix": [
+    "Le montant d'impôt payé par l'entreprise sur ses bénéfices annuels",
+    "Les coûts en argent et en temps liés à une transaction sur le marché",
+    "Le coût de fabrication d'un bien dans l'usine de l'entreprise",
+    "Le salaire versé à un employé pour son travail mensuel"
+   ],
+   "reponse": 1,
+   "explication": "Direct (commission) ou indirect (temps passé à comparer, négocier, vérifier)."
+  },
+  {
+   "question": "Quelles sont les trois catégories de coûts de transaction selon Dahlman ?",
+   "choix": [
+    "Négociation et décision",
+    "Recherche et information",
+    "Production et stockage",
+    "Publicité et marque",
+    "Surveillance et exécution"
+   ],
+   "reponse": [
+    "Négociation et décision",
+    "Recherche et information",
+    "Surveillance et exécution"
+   ],
+   "explication": "Prospection et comparaison, rédaction du contrat, contrôle de la livraison."
+  },
+  {
+   "question": "Dans l'exemple de Bob et Jack, combien Bob paie-t-il en trop ?",
+   "choix": [
+    "40 $ (écart de 20 $ et commission de 20 $)",
+    "20 $ seulement",
+    "220 $",
+    "180 $"
+   ],
+   "reponse": 0,
+   "explication": "Il paie 220 $ pour des actions valant 180 $."
+  },
+  {
+   "question": "Selon Coase, qu'explique le concept de coûts de transaction ?",
+   "choix": [
+    "L'existence même des firmes, qui limitent ces coûts",
+    "La baisse des prix en CPP",
+    "L'existence des monopoles légaux",
+    "Le besoin de la publicité"
+   ],
+   "reponse": 0,
+   "explication": "Les transactions de marché sont coûteuses, la firme les évite."
+  },
+  {
+   "question": "Quel est l'effet de l'externalisation sur les coûts ?",
+   "choix": [
+    "Elle baisse tous les coûts",
+    "Elle baisse les coûts de production mais augmente les coûts de transaction",
+    "Elle n'a aucun effet sur les coûts",
+    "Elle augmente les coûts de production"
+   ],
+   "reponse": 1,
+   "explication": "Il faut calculer et évaluer les risques avant d'externaliser."
+  },
+  {
+   "question": "Quelle est la forme courante d'externalisation ?",
+   "choix": [
+    "La sous-traitance",
+    "La fusion",
+    "La licence",
+    "La franchise"
+   ],
+   "reponse": 0,
+   "explication": "Faire-faire."
+  },
+  {
+   "question": "Que fait une entreprise quand les coûts de transaction sont trop élevés ?",
+   "choix": [
+    "Elle préfère internaliser, car externaliser n'est plus efficace",
+    "Elle ferme",
+    "Elle supprime ses contrats",
+    "Elle externalise davantage"
+   ],
+   "reponse": 0,
+   "explication": "Elle choisit la hiérarchie."
+  },
+  {
+   "question": "Qu'est-ce que l'intégration verticale ?",
+   "choix": [
+    "Fusionner avec un concurrent direct pour augmenter sa part de marché",
+    "Intégrer ce que faisaient clients ou fournisseurs dans son propre processus",
+    "Vendre ses actifs pour se recentrer sur son cœur de métier",
+    "Passer à la franchise pour développer son réseau commercial"
+   ],
+   "reponse": 1,
+   "explication": "Plus de contrôle sur la chaîne de valeur, par acquisition ou création."
+  },
+  {
+   "question": "Quand choisir la hiérarchie plutôt que le marché ?",
+   "choix": [
+    "Quand il y a très peu d'échanges entre les deux entreprises",
+    "Quand les coûts de transaction dépassent les coûts de supervision interne",
+    "Quand les prix de marché sont suffisamment bas pour tous les acheteurs",
+    "Quand le produit est parfaitement homogène et standardisé sur le marché"
+   ],
+   "reponse": 1,
+   "explication": "« Faire ou faire-faire »."
+  },
+  {
+   "question": "Quels critères de Williamson poussent vers la hiérarchie ?",
+   "choix": [
+    "Une fréquence élevée des échanges",
+    "Un prix unique de marché",
+    "Une forte incertitude",
+    "Des actifs très spécifiques",
+    "Des produits standardisés"
+   ],
+   "reponse": [
+    "Une fréquence élevée des échanges",
+    "Une forte incertitude",
+    "Des actifs très spécifiques"
+   ],
+   "explication": "Fréquence, incertitude, spécificité des actifs."
+  },
+  {
+   "question": "Pourquoi la fréquence élevée pousse-t-elle à internaliser ?",
+   "choix": [
+    "Cela supprime toute incertitude sur les prix et sur les quantités",
+    "Cela évite de multiplier les frais de contrat et amortit les coûts fixes",
+    "Cela augmente la concurrence entre les fournisseurs du marché local",
+    "Cela baisse mécaniquement le prix de marché des produits échangés"
+   ],
+   "reponse": 1,
+   "explication": "Échanges répétés."
+  },
+  {
+   "question": "Pourquoi l'incertitude favorise-t-elle la hiérarchie ?",
+   "choix": [
+    "Les contrats deviennent parfaits car tout est prévu à l'avance par écrit",
+    "Les contrats sont incomplets : l'autorité permet de s'adapter sans renégocier",
+    "Le marché devient transparent pour tous les acteurs qui l'observent",
+    "Les prix baissent mécaniquement dès que l'avenir devient imprévisible"
+   ],
+   "reponse": 1,
+   "explication": "Imprévisibilité."
+  },
+  {
+   "question": "Qu'est-ce qu'un actif spécifique ?",
+   "choix": [
+    "Un brevet arrivé à expiration et tombé dans le domaine public",
+    "Un actif standard que tout le monde peut utiliser partout facilement",
+    "Un actif coté en bourse que l'on peut revendre à tout moment",
+    "Un investissement non redéployable qui crée dépendance et risque de hold-up"
+   ],
+   "reponse": 3,
+   "explication": "D'où l'internalisation."
+  },
+  {
+   "question": "Quels comportements sont à l'origine de coûts de transaction chez Williamson (notes de cours) ?",
+   "choix": [
+    "L'altruisme",
+    "La rationalité limitée",
+    "La transparence parfaite",
+    "L'opportunisme"
+   ],
+   "reponse": [
+    "La rationalité limitée",
+    "L'opportunisme"
+   ],
+   "explication": "Les coûts sont liés à l'opportunisme et à la rationalité limitée."
+  },
+  {
+   "question": "Cas : une marque de sport sous-traite toute sa fabrication mais garde conception et marketing. Elle craint de dépendre d'une seule zone. Que lui conseiller ?",
+   "choix": [
+    "Se concentrer sur un seul pays pour simplifier le contrôle qualité",
+    "Confier aussi la conception à ses sous-traitants pour réduire encore les coûts",
+    "Diversifier ses lieux de production et garder conception et R&D en interne",
+    "Fermer toutes ses usines partenaires et tout produire en interne seule"
+   ],
+   "reponse": 2,
+   "explication": "C'est la démarche de Nike pour limiter la dépendance et le risque logistique."
+  },
+  {
+   "question": "Cas : un fabricant doit investir dans une machine utilisable seulement pour un client unique. Que prévoit la théorie des coûts de transaction ?",
+   "choix": [
+    "Aucun risque car le contrat est écrit",
+    "Une baisse automatique des prix",
+    "Un passage obligatoire en franchise",
+    "Un risque de hold-up qui pousse à internaliser"
+   ],
+   "reponse": 3,
+   "explication": "Actif spécifique : dépendance et risque pour le partenaire engagé."
+  },
+  {
+   "question": "Cas : deux restaurateurs ouvrent ensemble un 3e restaurant en partageant investissements et bénéfices, chacun gardant le sien. De quoi s'agit-il ?",
+   "choix": [
+    "D'une fusion",
+    "D'une co-entreprise",
+    "D'une franchise",
+    "D'une licence"
+   ],
+   "reponse": 1,
+   "explication": "Coopérer sans nécessairement fusionner."
+  },
+  {
+   "question": "Cas : un salon de coiffure utilise le nom d'une marque connue mais choisit ses méthodes de travail et sa gestion. De quoi s'agit-il ?",
+   "choix": [
+    "D'une co-entreprise",
+    "D'une licence de marque",
+    "D'une franchise",
+    "D'une fusion"
+   ],
+   "reponse": 1,
+   "explication": "Pas d'obligation de transmettre un savoir-faire ni d'accompagnement."
+  },
+  {
+   "question": "Cas : un franchisé vend des produits de mauvaise qualité sous la marque du franchiseur. Quel est le risque principal ?",
+   "choix": [
+    "Une atteinte à la réputation de la marque",
+    "Un monopole technique",
+    "Une fusion forcée",
+    "Une hausse du prix de marché"
+   ],
+   "reponse": 0,
+   "explication": "La marque est commune, l'image du franchiseur est exposée."
+  },
+  {
+   "question": "Cas : une entreprise veut protéger ses brevets dans une co-entreprise avec un partenaire local. Quelle combinaison est cohérente avec le cours ?",
+   "choix": [
+    "Fusionner immédiatement avec le partenaire pour tout partager en interne",
+    "Ne rien écrire dans le contrat pour préserver la confiance entre partenaires",
+    "Licence d'exploitation, « boîte noire » et clauses de confidentialité",
+    "Transférer tous les brevets à la co-entreprise dès sa création officielle"
+   ],
+   "reponse": 2,
+   "explication": "C'est la réponse du cas AeroClean avec Shanghai Medical Equipment."
+  },
+  {
+   "question": "Cas AeroClean : en franchise aux États-Unis, qui assume le risque financier ?",
+   "choix": [
+    "Une co-entreprise 50/50",
+    "L'État",
+    "Le franchiseur seul",
+    "Le franchisé"
+   ],
+   "reponse": 3,
+   "explication": "Dans la franchise, le franchisé assume les risques financiers et AeroClean fournit marque et concept."
+  },
+  {
+   "question": "Cas AeroClean : en Chine, la co-entreprise 50/50 apporte quoi par rapport à la franchise ?",
+   "choix": [
+    "Un partage du risque, des forces unies et un apprentissage mutuel",
+    "Un risque supporté uniquement par le partenaire local de l'entreprise",
+    "Très peu d'échanges avec le partenaire, comme dans une franchise",
+    "Un contrôle exclusif de l'entreprise sur toutes les décisions importantes"
+   ],
+   "reponse": 0,
+   "explication": "Même logique que NUMMI."
+  },
+  {
+   "question": "Cas AeroClean/BioShield : quels risques d'échec de l'intégration peut-on distinguer ?",
+   "choix": [
+    "Culturel : valeurs et manières de travailler différentes",
+    "Légal : aucun contrat nécessaire",
+    "Climatique : aucun lien avec la fusion",
+    "Organisationnel : deux structures à fusionner",
+    "Stratégique : synergies surestimées"
+   ],
+   "reponse": [
+    "Culturel : valeurs et manières de travailler différentes",
+    "Organisationnel : deux structures à fusionner",
+    "Stratégique : synergies surestimées"
+   ],
+   "explication": "Le cours cite aussi la résistance au changement des salariés."
+  },
+  {
+   "question": "Cas : après une fusion, des salariés contournent les nouveaux outils par peur de perdre leur statut. Quelle résistance principale ?",
+   "choix": [
+    "Comportementale, portée par une résistance émotionnelle",
+    "Technique",
+    "Contractuelle",
+    "Uniquement cognitive"
+   ],
+   "reponse": 0,
+   "explication": "Contournement (comportemental) lié à la peur et à la perte de statut (émotionnel)."
+  },
+  {
+   "question": "Cas : pour réussir l'intégration, la direction crée des groupes mixtes pour tester les nouveaux processus. Quel levier utilise-t-elle ?",
+   "choix": [
+    "Le levier participatif",
+    "Le levier émotionnel",
+    "Le levier cognitif",
+    "Le levier juridique"
+   ],
+   "reponse": 0,
+   "explication": "Impliquer les utilisateurs, groupes pilotes, feedback."
+  },
+  {
+   "question": "Cas : une DRH déploie une IA de tri de CV. Pour éviter les biais, que faire ?",
+   "choix": [
+    "Cacher le fonctionnement de l'outil aux candidats pour éviter les contestations",
+    "Supprimer tout contrôle humain pour laisser l'IA décider entièrement seule",
+    "Vérifier la neutralité de l'outil et garder un recruteur qui arbitre",
+    "Interdire l'IA en RH quel que soit le contexte d'utilisation prévu"
+   ],
+   "reponse": 2,
+   "explication": "Les outils d'IA sont classés à haut risque. Le rôle du recruteur évolue vers la régulation et l'arbitrage."
+  },
+  {
+   "question": "Cas : un opérateur baisse ses prix sous le coût de revient de son concurrent puis les remonte quand ce dernier disparaît. Quelle stratégie ?",
+   "choix": [
+    "Le dénigrement",
+    "La prédation",
+    "La barrière à l'entrée",
+    "L'externalisation"
+   ],
+   "reponse": 1,
+   "explication": "Deux étapes : baisse sous le coût de revient, puis hausse une fois seul."
+  },
+  {
+   "question": "Cas : un opérateur répand une rumeur sur les conditions de travail chez son concurrent. Quelle pratique ?",
+   "choix": [
+    "Le dénigrement",
+    "La prédation",
+    "Le cartel",
+    "L'économie d'échelle"
+   ],
+   "reponse": 0,
+   "explication": "Fausses informations sur le produit, l'éthique ou l'environnement."
+  },
+  {
+   "question": "Cas : trois fabricants de lessive s'accordent sur leurs prix à l'avance. Quelle situation ?",
+   "choix": [
+    "Un cartel, interdit",
+    "Un monopole naturel",
+    "Un duopole",
+    "Une CPP"
+   ],
+   "reponse": 0,
+   "explication": "Oligopole en coopération tacite, sanctionné par les autorités de la concurrence."
+  },
+  {
+   "question": "Cas : un dirigeant lance une stratégie à long terme alors que les actionnaires veulent des gains rapides. Quelle théorie l'analyse ?",
+   "choix": [
+    "La théorie des cartels appliquée aux ententes illicites sur les prix",
+    "La théorie du monopole naturel appliquée aux services publics en réseau",
+    "La théorie de la concurrence pure et parfaite sur les marchés agricoles",
+    "La théorie de l'agence : intérêts divergents entre principal et agent"
+   ],
+   "reponse": 3,
+   "explication": "Il faut aligner les intérêts, avec des coûts de surveillance et d'incitation."
+  },
+  {
+   "question": "Cas : un client choisit un téléphone au bout de trois magasins, sans comparer tous les prix de la ville. Quel concept ?",
+   "choix": [
+    "La rationalité limitée",
+    "Le biais d'ancrage uniquement",
+    "La CPP",
+    "La rationalité parfaite"
+   ],
+   "reponse": 0,
+   "explication": "Solution satisfaisante plutôt qu'optimale, car chercher l'optimum coûte trop."
+  },
+  {
+   "question": "Cas : un consommateur achète car l'ancien prix barré est très élevé. Quel biais ?",
+   "choix": [
+    "L'aversion à la perte uniquement",
+    "L'ancrage sur un prix de référence",
+    "La sympathie",
+    "La réciprocité"
+   ],
+   "reponse": 1,
+   "explication": "Le prix initial sert de référence pour juger la promotion."
+  },
+  {
+   "question": "Cas : en cas de forte incertitude et d'actifs très spécifiques, une entreprise doit-elle faire ou faire-faire ?",
+   "choix": [
+    "Ni l'un ni l'autre, car la théorie ne s'applique pas à ce cas",
+    "Faire-faire, car cela permet d'augmenter la dépendance au partenaire",
+    "Faire : les contrats incomplets et le hold-up coûtent trop cher",
+    "Faire-faire, car le marché est toujours moins cher que l'entreprise"
+   ],
+   "reponse": 2,
+   "explication": "Ce sont deux critères qui poussent à la hiérarchie."
+  },
+  {
+   "question": "À l'examen, on vous demande : « Qu'est-ce que la théorie des coûts de transaction ? » Quelle réponse est la plus complète ?",
+   "choix": [
+    "Les marchés s'autorégulent et conduisent à l'optimum économique sans intervention majeure de l'État, grâce aux prix et à la concurrence",
+    "Toute transaction a un coût : on choisit la hiérarchie si ces coûts dépassent les coûts internes, surtout avec fréquence, incertitude et actifs spécifiques",
+    "L'agent agit pour le compte du principal, ce qui crée des asymétries d'information, de l'aléa moral et des coûts d'agence",
+    "L'individu, limité par l'information et par le temps, choisit une solution satisfaisante plutôt qu'une solution optimale"
+   ],
+   "reponse": 1,
+   "explication": "Elle est due à Coase puis Williamson. Il faut définir, développer et illustrer par un exemple (Nike)."
+  },
+  {
+   "question": "« Que savez-vous de la rationalité limitée ? » Quelle réponse est la meilleure ?",
+   "choix": [
+    "Notion de Coase selon laquelle toute transaction de marché implique des coûts de recherche et de négociation",
+    "Notion d'agence selon laquelle un principal délègue un pouvoir de décision à un agent qui agit en son nom",
+    "Notion de Simon : information imparfaite, biais et manque de temps mènent à une décision satisfaisante, par exemple en recherche d'emploi",
+    "Notion néoclassique d'un individu parfaitement informé qui cherche toujours à maximiser son profit et son utilité"
+   ],
+   "reponse": 2,
+   "explication": "Il faut développer et donner un exemple."
+  },
+  {
+   "question": "« Quelle est la différence entre une franchise et une licence ? » Quelle réponse est la meilleure ?",
+   "choix": [
+    "La franchise transmet concept, savoir-faire et accompagnement, la licence seulement l'usage d'une marque ou d'un brevet contre redevance",
+    "Les deux sont identiques sauf que la franchise est réservée aux entreprises étrangères qui s'installent sur le marché",
+    "La licence est beaucoup plus encadrée que la franchise, qui laisse toute liberté de gestion au franchisé qui l'exploite",
+    "La franchise est gratuite alors que la licence donne lieu à des redevances, ce qui constitue la seule vraie différence"
+   ],
+   "reponse": 0,
+   "explication": "Exemples : McDonald's (franchise) et Jean Louis David (licence de marque)."
+  },
+  {
+   "question": "« Pourquoi une entreprise externalise-t-elle ? » Quelle réponse est la meilleure ?",
+   "choix": [
+    "Supprimer tout risque logistique en confiant chaque étape de la production à un seul fournisseur local spécialisé",
+    "Garder plus de contrôle sur la qualité en confiant la fabrication à des partenaires dont on connaît mal les méthodes",
+    "Réduire les coûts, se recentrer sur le cœur de métier, gagner en flexibilité, avec des risques de dépendance et de contrôle",
+    "Éviter toute relation contractuelle en rapatriant l'ensemble des activités de conception et de fabrication en interne"
+   ],
+   "reponse": 2,
+   "explication": "Exemple de Nike."
+  }
+ ]
+}

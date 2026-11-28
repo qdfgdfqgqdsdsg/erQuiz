@@ -1,0 +1,2035 @@
+{
+ "titre": "GRH (Mme S.) : marketing RH, marque employeur, management interculturel",
+ "questions": [
+  {
+   "question": "Comment définit-on la GRH dans le cours ?",
+   "choix": [
+    "Le service chargé de recruter les candidats et de suivre leur période d'essai avant l'embauche",
+    "La gestion de la paie, des contrats et des obligations légales liées aux salariés dans l'entreprise",
+    "L'ensemble des outils informatiques qui permettent de suivre les salariés, leurs dossiers et leurs absences",
+    "Le management et la gestion des femmes et des hommes au travail, de leur recrutement à tout leur cycle de vie dans l'entreprise"
+   ],
+   "reponse": 3,
+   "explication": "Le cours parle d'accompagner les salariés tout au long de leur cycle de vie dans l'entreprise, c'est l'expérience collaborateur."
+  },
+  {
+   "question": "Que fait le marketing RH ?",
+   "choix": [
+    "Il mesure la satisfaction des clients externes pour adapter ensuite l'offre commerciale de l'entreprise",
+    "Il remplace les services RH par des campagnes publicitaires destinées aux clients de l'entreprise",
+    "Il applique à la GRH la logique et les outils du marketing pour attirer et fidéliser les ressources humaines",
+    "Il applique à la GRH les outils du marketing pour vendre les produits de l'entreprise aux candidats et aux clients"
+   ],
+   "reponse": 2,
+   "explication": "Études de marché, positionnement, 4P/7P et communication sont transposés aux RH."
+  },
+  {
+   "question": "Dans le parallèle du marketing RH, qui est le « client » ?",
+   "choix": [
+    "Les actionnaires",
+    "Les candidats",
+    "Les futurs retraités",
+    "Les fournisseurs",
+    "Les salariés actuels"
+   ],
+   "reponse": [
+    "Les candidats",
+    "Les futurs retraités",
+    "Les salariés actuels"
+   ],
+   "explication": "Les clients du marketing RH sont les salariés (actuels, futurs, candidats, futurs retraités). Les concurrents sont les autres entreprises visant les mêmes profils."
+  },
+  {
+   "question": "Qui sont les concurrents du marketing RH ?",
+   "choix": [
+    "Les autres services de l'entreprise qui se partagent le budget",
+    "Uniquement les entreprises du même secteur d'activité",
+    "Les syndicats qui défendent les salariés",
+    "Les autres entreprises qui visent les mêmes profils"
+   ],
+   "reponse": 3,
+   "explication": "Les concurrents sont directs (même secteur) ou indirects (même profil recherché)."
+  },
+  {
+   "question": "Quelle est la différence entre clients internes et clients externes en RH ?",
+   "choix": [
+    "Les internes sont les candidats, les externes sont les anciens salariés partis à la retraite de l'entreprise",
+    "Les internes travaillent sur site, les externes sont les salariés qui travaillent à distance en télétravail",
+    "Les internes sont les collaborateurs déjà en poste, les externes sont les personnes susceptibles de rejoindre l'entreprise",
+    "Les internes sont les managers, les externes sont tous les autres salariés présents dans l'entreprise"
+   ],
+   "reponse": 2,
+   "explication": "Points communs avec le marketing : attirer les bonnes personnes, donner une bonne image, fidéliser, accompagner."
+  },
+  {
+   "question": "Quelle est la différence entre concurrents directs et indirects en marketing RH ?",
+   "choix": [
+    "Directs : même secteur ; indirects : entreprises qui recherchent le même profil",
+    "Directs : entreprises qui recrutent en CDI ; indirects : celles qui recrutent en CDD",
+    "Directs : grandes entreprises ; indirects : PME qui recrutent localement",
+    "Directs : entreprises françaises ; indirects : entreprises étrangères"
+   ],
+   "reponse": 0,
+   "explication": "Un concurrent indirect n'est pas du même secteur mais vise le même profil de candidat."
+  },
+  {
+   "question": "Quelles sont les deux dimensions du marketing RH ?",
+   "choix": [
+    "Externe : actions vers les futurs collaborateurs pour renforcer l'image et la marque employeur",
+    "Juridique : respect du droit du travail",
+    "Stratégique : choix du positionnement du groupe",
+    "Financière : maîtrise de la masse salariale",
+    "Interne : actions, outils et processus qui renforcent la relation employeur / collaborateurs"
+   ],
+   "reponse": [
+    "Externe : actions vers les futurs collaborateurs pour renforcer l'image et la marque employeur",
+    "Interne : actions, outils et processus qui renforcent la relation employeur / collaborateurs"
+   ],
+   "explication": "L'interne vise l'attractivité et la fidélisation, l'externe l'image, la marque employeur et l'identité."
+  },
+  {
+   "question": "Que désigne la marque employeur dans la fiche marketing RH ?",
+   "choix": [
+    "La marque des produits vendus, mise en avant auprès des clients et des salariés",
+    "Le logo et la charte graphique utilisés dans les offres d'emploi publiées par l'entreprise",
+    "Le nom de l'entreprise tel qu'il apparaît dans les contrats de travail et les bulletins de paie",
+    "L'image de marque et la réputation d'une organisation en tant qu'employeur, perçue par les salariés actuels et les candidats potentiels"
+   ],
+   "reponse": 3,
+   "explication": "Elle est construite par la politique RH."
+  },
+  {
+   "question": "Quelles sont les 4 dimensions du marketing RH ?",
+   "choix": [
+    "Prix / rémunération",
+    "Expériences collaborateurs",
+    "Produits / services",
+    "Collaborateurs / organisations",
+    "Veille / concurrence",
+    "Événements / information"
+   ],
+   "reponse": [
+    "Expériences collaborateurs",
+    "Produits / services",
+    "Collaborateurs / organisations",
+    "Événements / information"
+   ],
+   "explication": "Les événements répondent aux « moments de vie » des collaborateurs, les expériences visent l'attractivité et la fidélisation."
+  },
+  {
+   "question": "Que recouvre la dimension « événements / information » du marketing RH ?",
+   "choix": [
+    "Diffuser les résultats financiers de l'entreprise aux salariés pendant l'année",
+    "Organiser des salons de recrutement pour attirer des candidats vers l'entreprise",
+    "Communiquer les offres d'emploi de l'entreprise sur les réseaux sociaux et les jobboards",
+    "Identifier et répondre aux « moments de vie » des collaborateurs"
+   ],
+   "reponse": 3,
+   "explication": "Exemples de moments de vie : arrivée, mobilité, parentalité, départ."
+  },
+  {
+   "question": "Quelle démarche suit le marketing RH ?",
+   "choix": [
+    "Copier les pratiques RH des concurrents puis les adapter aux attentes internes",
+    "Fixer le budget, puis recruter, puis mesurer la satisfaction des salariés",
+    "Concevoir d'abord l'offre RH puis chercher les candidats qui y correspondent",
+    "Partir des attentes des clients internes et externes, puis une démarche stratégique (design, implémentation, contrôle), puis l'offre RH"
+   ],
+   "reponse": 3,
+   "explication": "Le marketing RH sert aussi à connaître son marché, son environnement, ses concurrents et ses publics."
+  },
+  {
+   "question": "Que distingue la théorie bi-factorielle d'Herzberg ?",
+   "choix": [
+    "Les facteurs individuels et les facteurs collectifs qui expliquent la performance au travail des équipes",
+    "Les besoins physiologiques et les besoins d'estime au sein d'une pyramide hiérarchisée de besoins",
+    "Les facteurs d'hygiène (environnement de travail) et les facteurs de motivation (nature du travail)",
+    "Les motivations intrinsèques liées à la tâche et les motivations extrinsèques liées à l'argent et au statut"
+   ],
+   "reponse": 2,
+   "explication": "Hygiène : conditions de travail, rémunération, sécurité d'emploi. Motivation : contenu des tâches, réussite, autonomie, reconnaissance."
+  },
+  {
+   "question": "Lesquels sont des facteurs de motivation chez Herzberg ?",
+   "choix": [
+    "L'autonomie",
+    "La rémunération",
+    "La reconnaissance par la direction",
+    "Le contenu des tâches",
+    "La sécurité d'emploi"
+   ],
+   "reponse": [
+    "L'autonomie",
+    "La reconnaissance par la direction",
+    "Le contenu des tâches"
+   ],
+   "explication": "La rémunération et la sécurité d'emploi sont des facteurs d'hygiène."
+  },
+  {
+   "question": "Dans la théorie d'Herzberg, que provoque un manque de facteurs d'hygiène ?",
+   "choix": [
+    "L'insatisfaction du salarié",
+    "Une forte motivation au travail",
+    "Un désengagement immédiat sans insatisfaction préalable",
+    "Un attachement renforcé à l'entreprise"
+   ],
+   "reponse": 0,
+   "explication": "L'échelle va de « extrêmement insatisfait » (hygiène) à « extrêmement satisfait » (motivation)."
+  },
+  {
+   "question": "Qu'est-ce que la « psychological safety » ?",
+   "choix": [
+    "Un dispositif juridique qui sanctionne le harcèlement moral dans l'entreprise",
+    "Un climat où chacun se sent libre de s'exprimer, poser des questions, signaler des erreurs ou proposer des idées sans craindre de jugement",
+    "L'assurance que l'emploi est garanti à vie par un contrat à durée indéterminée",
+    "La protection de la santé mentale du salarié grâce à un suivi par un psychologue du travail"
+   ],
+   "reponse": 1,
+   "explication": "Sans crainte de répercussions négatives."
+  },
+  {
+   "question": "Qu'est-ce que le « quiet quitting » ?",
+   "choix": [
+    "Le salarié démissionne discrètement sans prévenir son employeur, du jour au lendemain sans préavis",
+    "Le salarié part en silence après avoir négocié avec la direction une rupture conventionnelle à l'amiable",
+    "Le salarié refuse toute communication avec son équipe et se met en arrêt maladie de longue durée",
+    "Le salarié se limite strictement aux tâches de sa fiche de poste, sans heures supplémentaires non payées ni surcharge mentale"
+   ],
+   "reponse": 3,
+   "explication": "C'est la conséquence d'un manquement au contrat psychologique."
+  },
+  {
+   "question": "Comment définit-on le contrat psychologique ?",
+   "choix": [
+    "Le contrat de travail signé qui précise les obligations de l'employeur et du salarié sur la durée de l'emploi",
+    "Le règlement intérieur qui encadre les comportements et les sanctions au sein de l'entreprise concernée",
+    "Un système de croyances sur les obligations réciproques entre l'individu et l'organisation, tacites et non écrites",
+    "L'accord oral conclu lors de l'entretien d'embauche sur le niveau de salaire et les avantages promis"
+   ],
+   "reponse": 2,
+   "explication": "Il inclut les attentes et les promesses perçues et influence la façon de penser, ressentir et agir."
+  },
+  {
+   "question": "Qu'est-ce qui pèse sur la satisfaction, l'intention de départ et la performance à propos du contrat psychologique ?",
+   "choix": [
+    "Son niveau de confidentialité",
+    "Sa rédaction par le service juridique",
+    "Sa durée de validité",
+    "Son respect ou sa violation"
+   ],
+   "reponse": 3,
+   "explication": "Le contrat psychologique est une notion centrale, aussi présente dans le cours de RSE."
+  },
+  {
+   "question": "Quelle est la différence entre un manquement et une violation (Morrison & Robinson, 1997) ?",
+   "choix": [
+    "Le manquement est une perception cognitive (promesses non tenues), la violation est une réaction émotionnelle (trahison, colère)",
+    "Le manquement est une réaction émotionnelle, la violation est une perception cognitive de l'employeur",
+    "Le manquement concerne l'employeur, la violation concerne uniquement le salarié",
+    "Le manquement est toujours volontaire, la violation est toujours accidentelle"
+   ],
+   "reponse": 0,
+   "explication": "La violation vient après le manquement."
+  },
+  {
+   "question": "Un manquement au contrat psychologique mène-t-il toujours à une violation ?",
+   "choix": [
+    "Non : si l'employé juge le manquement justifié (par exemple une crise financière), il n'y a pas de violation",
+    "Oui, mais seulement si le salarié a plus de cinq ans d'ancienneté dans l'entreprise concernée par la promesse",
+    "Non, car le manquement n'est jamais perçu par le salarié de manière consciente avant sa réaction",
+    "Oui, car tout manquement perçu provoque forcément une réaction émotionnelle de colère chez le salarié"
+   ],
+   "reponse": 0,
+   "explication": "Le jugement du salarié compte : un manquement jugé justifié ne produit pas de réaction émotionnelle."
+  },
+  {
+   "question": "Quelles sont les 4 réponses à un manquement (Oreg et al., 2018) ?",
+   "choix": [
+    "Démission",
+    "Acceptation",
+    "Négociation",
+    "Conflit",
+    "Proactivité",
+    "Désengagement"
+   ],
+   "reponse": [
+    "Acceptation",
+    "Conflit",
+    "Proactivité",
+    "Désengagement"
+   ],
+   "explication": "Conflit : confrontation, critique, résistance. Désengagement : moins d'efforts. Proactivité : résoudre et éviter de futurs manquements. Acceptation : adaptation sans réaction négative forte."
+  },
+  {
+   "question": "Pourquoi une crise de réputation perturbe-t-elle le contrat psychologique ?",
+   "choix": [
+    "Les salariés perdent automatiquement leur droit à la formation",
+    "Les managers rédigent un nouveau contrat de travail pour chaque salarié",
+    "Les salariés réévaluent leurs obligations et leurs attentes",
+    "Les salariés sont immédiatement licenciés par l'entreprise"
+   ],
+   "reponse": 2,
+   "explication": "Pendant la crise, le relationnel est affaibli mais survit chez les salariés fortement identifiés."
+  },
+  {
+   "question": "Quelle distinction oppose contrat relationnel et contrat transactionnel ?",
+   "choix": [
+    "Le relationnel est écrit, le transactionnel est oral et tacite entre les deux parties",
+    "Le relationnel repose sur la loyauté et la confiance, le transactionnel sur le salaire, les avantages et le court terme",
+    "Le relationnel concerne les cadres, le transactionnel concerne les ouvriers et les employés",
+    "Le relationnel est à court terme, le transactionnel est un engagement durable"
+   ],
+   "reponse": 1,
+   "explication": "Mentalité relationnelle : « nous vs ils ». Mentalité transactionnelle : « What's in it for me ? » (WIIFM)."
+  },
+  {
+   "question": "Que signifie WIIFM ?",
+   "choix": [
+    "« Work Is Important For Management », valeur centrale de la culture d'entreprise",
+    "« Where Is It For Me », question posée par le candidat sur la localisation du poste",
+    "« What's in it for me ? », la logique instrumentale du contrat transactionnel",
+    "« What Is Important For Me », outil d'évaluation des attentes du salarié"
+   ],
+   "reponse": 2,
+   "explication": "Elle prend le dessus chez les salariés faiblement identifiés pendant une crise."
+  },
+  {
+   "question": "Pendant une crise de réputation, que se passe-t-il chez les salariés fortement identifiés à l'entreprise ?",
+   "choix": [
+    "Ils se désengagent progressivement de leurs missions et passent en quiet quitting à moyen terme",
+    "Ils adoptent une logique transactionnelle et négocient une hausse de salaire avec la direction",
+    "Ils quittent immédiatement l'entreprise pour protéger leur propre image auprès des recruteurs",
+    "Ils vivent la crise comme personnelle mais restent loyaux et défendent l'entreprise"
+   ],
+   "reponse": 3,
+   "explication": "Le contrat relationnel est affaibli mais il survit chez eux. Chez les faiblement identifiés, le transactionnel prend le dessus."
+  },
+  {
+   "question": "Comment les 4P du marketing se traduisent-ils en RH ?",
+   "choix": [
+    "Product : le salaire versé",
+    "Promotion : la marque employeur",
+    "Price : la rémunération proposée",
+    "Price : l'effort de l'employé",
+    "Product : le poste à pourvoir",
+    "Place : la localisation"
+   ],
+   "reponse": [
+    "Promotion : la marque employeur",
+    "Price : l'effort de l'employé",
+    "Product : le poste à pourvoir",
+    "Place : la localisation"
+   ],
+   "explication": "En RH, le salaire est le produit, pas le prix. Le prix, c'est ce que l'employé « dépense » : énergie, temps, compétences, stress, trajet."
+  },
+  {
+   "question": "Dans le marketing mix RH, que représente le « prix » ?",
+   "choix": [
+    "L'effort de l'employé : énergie, temps, compétences, stress, temps de trajet",
+    "Le budget alloué par la direction à la communication RH et aux salons de recrutement de l'année",
+    "Le coût de recrutement supporté par l'entreprise pour chaque candidat embauché sur le poste",
+    "Le salaire proposé au candidat pour le poste, versé chaque mois par l'employeur"
+   ],
+   "reponse": 0,
+   "explication": "Piège classique : le salaire fait partie du produit."
+  },
+  {
+   "question": "Dans le marketing mix RH, à quoi correspond le « produit » ?",
+   "choix": [
+    "Le poste à pourvoir : l'opportunité professionnelle avec des tâches et une rétribution attractives",
+    "Le logiciel de gestion RH utilisé pour gérer les candidatures et les dossiers des collaborateurs",
+    "L'image de marque de l'entreprise auprès de ses clients, de ses candidats et de ses salariés",
+    "Les formations proposées dans le plan de développement des compétences de l'entreprise pour ses salariés"
+   ],
+   "reponse": 0,
+   "explication": "S'y ajoutent les personnels et la culture, le statut social et le développement de carrière."
+  },
+  {
+   "question": "Dans le marketing mix RH, à quoi correspond la « place » ?",
+   "choix": [
+    "La place de la marque employeur dans la stratégie de communication de l'entreprise auprès des candidats",
+    "La localisation : où sont les meilleurs viviers de talents, lieu de travail, sur site ou télétravail",
+    "Le poste occupé par le salarié dans l'organigramme, entre le niveau opérationnel et la direction générale",
+    "Le rang de l'entreprise dans le classement des employeurs préférés des étudiants et des jeunes diplômés"
+   ],
+   "reponse": 1,
+   "explication": "Le télétravail peut être complet ou partiel."
+  },
+  {
+   "question": "Dans le marketing mix RH, à quoi correspond la « promotion » ?",
+   "choix": [
+    "La marque employeur : communiquer l'offre RH (réseaux, sites, salons) et être transparent sur la localisation",
+    "La réduction du prix des produits proposée aux salariés de l'entreprise comme avantage social",
+    "Les primes versées aux collaborateurs qui cooptent un candidat dans leur réseau personnel",
+    "L'avancement de carrière proposé chaque année aux salariés les plus performants de l'entreprise"
+   ],
+   "reponse": 0,
+   "explication": "Piège : la promotion RH n'est pas la promotion professionnelle."
+  },
+  {
+   "question": "Pourquoi le « statut social » fait-il partie du produit en RH ?",
+   "choix": [
+    "Les salariés peuvent se sentir valorisés quand ils disent où ils travaillent, comme avec un objet de luxe",
+    "Il est inscrit dans la convention collective et s'impose à l'employeur lors de chaque recrutement",
+    "Il détermine le niveau de rémunération brute du salarié selon sa classification dans l'entreprise",
+    "Il remplace le développement de carrière pour les postes qui n'offrent aucune promotion interne"
+   ],
+   "reponse": 0,
+   "explication": "Le cours demande si l'entreprise fait ressentir cela à ses employés."
+  },
+  {
+   "question": "Quels P s'ajoutent aux 4P pour former les 7P ?",
+   "choix": [
+    "Planification",
+    "Performance",
+    "Personnes",
+    "Packaging",
+    "Processus"
+   ],
+   "reponse": [
+    "Personnes",
+    "Packaging",
+    "Processus"
+   ],
+   "explication": "Le cours ne détaille pas le lien avec la GRH : c'est une question ouverte."
+  },
+  {
+   "question": "Quelle est la bonne affirmation à propos des 7P dans le cours ?",
+   "choix": [
+    "Les 3 P supplémentaires sont tous transposés en RH dans une grille détaillée présentée en cours",
+    "Les 7P ne s'appliquent qu'au marketing des services, jamais aux ressources humaines des organisations",
+    "Les 3 P supplémentaires remplacent la promotion, le prix et le produit dans le marketing mix RH",
+    "Le lien entre les 3 P supplémentaires et la GRH est laissé comme une question ouverte"
+   ],
+   "reponse": 3,
+   "explication": "Personnes (contact humain), packaging (présentation du produit) et processus (optimisation de l'expérience)."
+  },
+  {
+   "question": "Pourquoi différencier le marketing mix RH selon les générations X, Y et Z ?",
+   "choix": [
+    "Leur ancienneté est identique dans l'entreprise",
+    "Leurs attentes diffèrent",
+    "Leur salaire est fixé par la convention collective",
+    "Leurs diplômes sont différents"
+   ],
+   "reponse": 1,
+   "explication": "Application des études de marché : veille sur l'évolution des goûts, besoins et tendances."
+  },
+  {
+   "question": "Quelles sont les 4 étapes de l'étude de marché appliquée aux RH ?",
+   "choix": [
+    "Recrutement des candidats",
+    "Comportement des clients",
+    "Études de marché",
+    "Analyse des marchés et acteurs",
+    "Veille et prévision",
+    "Signature des contrats"
+   ],
+   "reponse": [
+    "Comportement des clients",
+    "Études de marché",
+    "Analyse des marchés et acteurs",
+    "Veille et prévision"
+   ],
+   "explication": "Le comportement observé diffère souvent du besoin exprimé."
+  },
+  {
+   "question": "Que montre l'écart entre besoin exprimé et comportement réel d'un client ?",
+   "choix": [
+    "Ce que les gens disent vouloir ne correspond pas toujours à ce qu'ils font face à une offre",
+    "Les clients mentent systématiquement pour obtenir un meilleur prix auprès des entreprises concernées",
+    "Les enquêtes ne servent à rien et doivent être abandonnées au profit de l'observation des concurrents",
+    "Les besoins des clients ne changent jamais dans le temps, ce qui rend l'étude de marché inutile"
+   ],
+   "reponse": 0,
+   "explication": "D'où l'étape « comportement des clients » dans l'étude de marché."
+  },
+  {
+   "question": "À quoi sert la « veille et prévision » dans l'étude de marché appliquée aux RH ?",
+   "choix": [
+    "À contrôler les temps de travail des salariés en poste et à mesurer leur productivité",
+    "À rédiger les fiches de poste des postes à pourvoir et à les diffuser sur les jobboards",
+    "À mesurer le chiffre d'affaires réalisé par chaque service de l'entreprise sur l'exercice",
+    "À suivre l'évolution des goûts, besoins, tendances et de la demande"
+   ],
+   "reponse": 3,
+   "explication": "C'est la dernière étape : anticiper l'évolution du marché."
+  },
+  {
+   "question": "Que désigne un SIRH ?",
+   "choix": [
+    "Un système d'information appliqué à la fonction RH",
+    "Un logiciel de paie utilisé uniquement par les services comptables",
+    "Une base de données qui stocke les CV des candidats",
+    "Un réseau social interne qui relie les salariés entre eux"
+   ],
+   "reponse": 0,
+   "explication": "Le cours voit le SI en général, son lien avec la stratégie, puis le SIRH."
+  },
+  {
+   "question": "Comment Reix (2000) définit-il un système d'information ?",
+   "choix": [
+    "Une base de données centralisée qui contient toutes les informations de l'entreprise",
+    "Un réseau informatique qui relie les ordinateurs d'une même organisation",
+    "Un logiciel de gestion qui automatise les tâches administratives de l'entreprise",
+    "Un ensemble organisé de ressources (matériel, logiciel, personnel, données, procédures) pour acquérir, traiter, stocker et communiquer des informations"
+   ],
+   "reponse": 3,
+   "explication": "La définition ne se limite pas à la technique : elle inclut les personnes et les procédures."
+  },
+  {
+   "question": "Comment fonctionne un SI selon Laudon & Laudon (2022) ?",
+   "choix": [
+    "Output, puis input, puis feedback, sans phase de transformation des données",
+    "Input (collecte des données brutes), process (transformation en information utile), output (documents, rapports), avec un feedback",
+    "Input, output, puis process, avec une validation par l'utilisateur à chaque étape",
+    "Process, puis input, puis output, avec un contrôle final réalisé par la direction"
+   ],
+   "reponse": 1,
+   "explication": "Le feedback : l'output peut modifier l'input et le traitement."
+  },
+  {
+   "question": "Que signifie GIGO ?",
+   "choix": [
+    "Global Information, Global Output : l'information doit circuler partout et librement dans toute l'entreprise",
+    "Garbage In, Garbage Out : des données mauvaises en entrée donnent des résultats mauvais en sortie",
+    "General Information Gathering Operation : la phase de collecte des informations auprès des utilisateurs",
+    "Good Input, Good Output : un bon logiciel garantit toujours un bon résultat quelles que soient les données"
+   ],
+   "reponse": 1,
+   "explication": "D'où l'importance de la qualité des données."
+  },
+  {
+   "question": "Quels systèmes correspondent au niveau opérationnel ?",
+   "choix": [
+    "MIS",
+    "PCS (suivi des processus physiques)",
+    "EIS",
+    "TPS (paie, commandes, réservations)",
+    "DSS"
+   ],
+   "reponse": [
+    "PCS (suivi des processus physiques)",
+    "TPS (paie, commandes, réservations)"
+   ],
+   "explication": "EIS = direction. MIS et DSS = management intermédiaire."
+  },
+  {
+   "question": "À quel niveau se situent les MIS et les DSS ?",
+   "choix": [
+    "Le niveau opérationnel",
+    "Le niveau de l'actionnariat",
+    "Le management intermédiaire",
+    "La direction"
+   ],
+   "reponse": 2,
+   "explication": "Les TPS et PCS sont opérationnels, les EIS pour la direction."
+  },
+  {
+   "question": "Quelle différence y a-t-il entre SI stratégique et information stratégique ?",
+   "choix": [
+    "Il n'y a aucune différence, ce sont deux termes synonymes pour parler du même concept",
+    "Le SI stratégique est un output (le SI devient la stratégie), l'information stratégique est un input (elle permet de construire la stratégie)",
+    "Le SI stratégique sert l'opérationnel, l'information stratégique sert uniquement la direction",
+    "Le SI stratégique est un input, l'information stratégique est un output du système"
+   ],
+   "reponse": 1,
+   "explication": "Exemple de SI stratégique : eBay."
+  },
+  {
+   "question": "Que représente le SIRH dans la relation SI et stratégie ?",
+   "choix": [
+    "Un outil réservé à la direction pour piloter la politique de rémunération",
+    "Un support qui fournit de l'information stratégique (input)",
+    "Un SI stratégique qui devient lui-même la stratégie de l'entreprise",
+    "Un système opérationnel sans lien avec la stratégie de l'entreprise"
+   ],
+   "reponse": 1,
+   "explication": "Le SIRH apporte aux dirigeants des informations et modélisations pour décider."
+  },
+  {
+   "question": "Que retenir du modèle MIT 90 ?",
+   "choix": [
+    "Le SI remplace entièrement la stratégie et la structure de l'organisation, qui deviennent secondaires",
+    "Le SI doit être conçu en 90 jours maximum pour rester efficace face à l'évolution de l'environnement",
+    "Le SI ne concerne que le service informatique et n'a aucun lien avec le reste de l'organisation de l'entreprise",
+    "Le SI n'est pas « une machine comme une autre » : il peut impacter le fonctionnement et la culture de l'entreprise"
+   ],
+   "reponse": 3,
+   "explication": "Le modèle relie stratégie, structure, processus de management, individus et rôles, culture, technologies de l'information et deux environnements externes."
+  },
+  {
+   "question": "Quels sont les trois pôles du triangle stratégique ?",
+   "choix": [
+    "La rémunération",
+    "La technologie de l'information",
+    "Le marché",
+    "La stratégie",
+    "L'organisation (structure, culture)"
+   ],
+   "reponse": [
+    "La technologie de l'information",
+    "La stratégie",
+    "L'organisation (structure, culture)"
+   ],
+   "explication": "Le SI stratégique est à la jonction de ces trois pôles."
+  },
+  {
+   "question": "Comment Storhaye (2011) définit-il le SIRH ?",
+   "choix": [
+    "Un tableau de bord qui regroupe uniquement les indicateurs de performance RH",
+    "Un logiciel unique et fermé qui gère exclusivement les salariés de l'entreprise",
+    "Un ensemble de procédures papier qui organise les dossiers du personnel",
+    "Un système plus ou moins intégré de briques applicatives qui partagent des informations pour traiter des processus RH, ouvert à des acteurs internes et externes"
+   ],
+   "reponse": 3,
+   "explication": "Il est ouvert à des acteurs internes et externes."
+  },
+  {
+   "question": "Qu'est-ce que l'e-RH (e-HRM) ?",
+   "choix": [
+    "Le recrutement de candidats uniquement par des entretiens en visioconférence",
+    "L'envoi des bulletins de paie par messagerie électronique aux salariés",
+    "La formation des salariés par des modules en ligne exclusivement",
+    "L'utilisation d'Internet et de technologies connexes par le service RH, avec une intégration complète des systèmes et processus RH"
+   ],
+   "reponse": 3,
+   "explication": "Elle repose sur des données communes et des outils interdépendants."
+  },
+  {
+   "question": "Quel est l'enjeu majeur du SIRH selon le cours ?",
+   "choix": [
+    "La productivité, grâce à un dispositif unique qui produit, gère et exploite les données",
+    "La satisfaction des candidats pendant le processus de recrutement et l'expérience d'intégration",
+    "La conformité avec les obligations légales uniquement, pour éviter les sanctions et les amendes",
+    "La réduction du nombre de salariés dans le service RH grâce à l'automatisation des tâches"
+   ],
+   "reponse": 0,
+   "explication": "Les données viennent des employés eux-mêmes."
+  },
+  {
+   "question": "Parmi ces fonctions du SIRH, lesquelles sont « à valeur ajoutée » ?",
+   "choix": [
+    "Gérer les carrières",
+    "Faciliter la mobilité",
+    "Payer correctement les salariés",
+    "Former",
+    "Respecter les obligations légales"
+   ],
+   "reponse": [
+    "Gérer les carrières",
+    "Faciliter la mobilité",
+    "Former"
+   ],
+   "explication": "Obligatoire : paie juste et obligations légales. À développer : travail collaboratif, bien-être."
+  },
+  {
+   "question": "Parmi ces fonctions, laquelle est « obligatoire » pour un SIRH ?",
+   "choix": [
+    "L'accompagnement du changement",
+    "Une paie juste et le respect des obligations légales",
+    "Le bien-être des collaborateurs",
+    "Le travail collaboratif"
+   ],
+   "reponse": 1,
+   "explication": "Travail collaboratif et bien-être sont « à développer »."
+  },
+  {
+   "question": "Quels sont les 4 éléments structurants d'un SIRH ?",
+   "choix": [
+    "Le dossier individuel",
+    "Les rôles et l'organisation",
+    "Le portail RH",
+    "Les règles et calculs",
+    "Les tables et référentiels",
+    "Le tableau de bord"
+   ],
+   "reponse": [
+    "Le dossier individuel",
+    "Les rôles et l'organisation",
+    "Les règles et calculs",
+    "Les tables et référentiels"
+   ],
+   "explication": "Les rôles et l'organisation définissent les droits sur l'information selon les « profils »."
+  },
+  {
+   "question": "Que contiennent les « règles et calculs » d'un SIRH ?",
+   "choix": [
+    "Les moteurs de traitement",
+    "Les informations sur les personnes",
+    "Les droits d'accès selon les profils",
+    "Les informations partagées entre les modules"
+   ],
+   "reponse": 0,
+   "explication": "Dossier individuel : informations sur les personnes. Tables et référentiels : informations partagées."
+  },
+  {
+   "question": "Quelle est la première étape pour choisir son SIRH ?",
+   "choix": [
+    "Choisir le logiciel le plus adapté parmi ceux proposés sur le marché par les différents éditeurs",
+    "Composer l'équipe projet chargée de piloter la mise en place du système dans l'entreprise",
+    "Établir un planning pour suivre l'avancement du projet et respecter les délais fixés au départ",
+    "Définir les attentes (besoins, fonctionnalités, processus) avec une analyse de l'existant"
+   ],
+   "reponse": 3,
+   "explication": "Les 5 étapes : attentes, équipe projet, limites budgétaires, planning, choix du logiciel."
+  },
+  {
+   "question": "Quels sont les 3 types d'apports d'un SIRH ?",
+   "choix": [
+    "L'efficacité",
+    "La rapidité",
+    "La confidentialité",
+    "La qualité",
+    "La simplicité"
+   ],
+   "reponse": [
+    "L'efficacité",
+    "La qualité",
+    "La simplicité"
+   ],
+   "explication": "Simplicité : tâches allégées. Efficacité : processus optimisés, données centralisées. Qualité : communication interne plus riche et fluide."
+  },
+  {
+   "question": "Qu'est-ce que la centralisation des données RH apporte ?",
+   "choix": [
+    "Un accès libre des salariés à tous les dossiers du personnel",
+    "Une suppression des obligations légales liées à la paie",
+    "Plus de reports ni de ressaisies, donc moins de pertes",
+    "Une diminution du nombre de salariés dans le service RH"
+   ],
+   "reponse": 2,
+   "explication": "C'est un apport d'efficacité du SIRH."
+  },
+  {
+   "question": "Quelles sont les trois étapes du management du changement de Kurt Lewin ?",
+   "choix": [
+    "Analyse, Décision, Contrôle",
+    "Information, Formation, Évaluation",
+    "Planification, Mise en œuvre, Suivi",
+    "Unfreeze, Change, Refreeze"
+   ],
+   "reponse": 3,
+   "explication": "Unfreeze : « on ne peut plus faire comme avant ». Change : « on ne peut faire autrement ». Refreeze : « on fait maintenant différemment »."
+  },
+  {
+   "question": "Que signifie BYOD ?",
+   "choix": [
+    "Back Up Your Own Data : les salariés sauvegardent leurs propres fichiers",
+    "Buy Your Own Domain : les salariés achètent leur nom de domaine",
+    "Build Your Own Data : les salariés construisent leurs propres bases de données",
+    "Bring Your Own Device : les salariés utilisent leurs propres appareils"
+   ],
+   "reponse": 3,
+   "explication": "Enjeux : sécurité, données."
+  },
+  {
+   "question": "Quels modules figurent dans les fonctionnalités d'un SIRH ?",
+   "choix": [
+    "Gestion administrative",
+    "Comptabilité analytique",
+    "Paie et analyses de la masse salariale",
+    "Compétences et carrières",
+    "E-formation et suivi des formations",
+    "Gestion de la production"
+   ],
+   "reponse": [
+    "Gestion administrative",
+    "Paie et analyses de la masse salariale",
+    "Compétences et carrières",
+    "E-formation et suivi des formations"
+   ],
+   "explication": "S'ajoute le portail RH : travail collaboratif, chacun n'accède qu'aux contenus qui lui sont dédiés."
+  },
+  {
+   "question": "À quoi sert un portail RH ?",
+   "choix": [
+    "À simuler la masse salariale de l'entreprise pour anticiper les indicateurs de l'année suivante",
+    "Au travail collaboratif : chacun n'accède qu'aux contenus qui lui sont dédiés",
+    "À calculer la paie de tous les salariés de l'entreprise à partir des temps de présence",
+    "À publier les offres d'emploi de l'entreprise sur les réseaux sociaux et les jobboards externes"
+   ],
+   "reponse": 1,
+   "explication": "Le module est l'un de ceux listés avec la gestion administrative, l'e-formation, compétences et carrières, paie."
+  },
+  {
+   "question": "Quelle est la fonctionnalité de recrutement la plus utilisée dans les SIRH ?",
+   "choix": [
+    "Les entretiens vidéo",
+    "L'onboarding",
+    "Le tri / filtre des CV et la gestion des candidatures",
+    "La création de dashboards"
+   ],
+   "reponse": 2,
+   "explication": "En queue : onboarding et entretiens vidéo."
+  },
+  {
+   "question": "Quelles sont les 3 évolutions du pilotage RH ?",
+   "choix": [
+    "L'externalisation du pilotage RH",
+    "L'interactivité",
+    "Le reporting évolué",
+    "La diffusion et le partage facilités",
+    "La suppression des indicateurs de base"
+   ],
+   "reponse": [
+    "L'interactivité",
+    "Le reporting évolué",
+    "La diffusion et le partage facilités"
+   ],
+   "explication": "Interactivité : requêtes sans connaissances informatiques et résultats quasi en temps réel."
+  },
+  {
+   "question": "Quelle est la logique de l'exemple « turnover en hausse dans un service » ?",
+   "choix": [
+    "Indicateurs, puis dashboard en temps réel, puis décision basée sur les données (formation, plan de fidélisation), puis optimisation continue",
+    "Enquête de satisfaction annuelle, puis rapport de la direction, puis plan pluriannuel",
+    "Décision de licenciement, puis communication, puis recrutement de remplaçants, puis contrôle",
+    "Collecte des CV, puis entretiens, puis recrutement, puis évaluation de la période d'essai"
+   ],
+   "reponse": 0,
+   "explication": "Exemples d'indicateurs : turnover, satisfaction, temps moyen de recrutement."
+  },
+  {
+   "question": "Quel lien le cours établit-il entre marque employeur et marketing mix dans le contexte du SIRH ?",
+   "choix": [
+    "La marque employeur correspond au P de Place, le prix est le coût de recrutement",
+    "La marque employeur correspond au P de Promotion, le « prix » pour l'entreprise est ce que donnent les employés (temps, efforts)",
+    "La marque employeur correspond au P de Product, le prix est la rémunération brute",
+    "La marque employeur n'a aucun lien avec le marketing mix"
+   ],
+   "reponse": 1,
+   "explication": "Le recruteur est aussi plus visible : la page entreprise doit donner accès à toutes les informations."
+  },
+  {
+   "question": "Quel est l'effet d'une diffusion massive des offres d'emploi sur le recrutement ?",
+   "choix": [
+    "Une disparition des jobboards au profit des réseaux sociaux",
+    "Une baisse du nombre de candidatures reçues par l'entreprise",
+    "Une hausse automatique de la qualité des candidatures reçues",
+    "Une masse de CV, donc du big data, puis de l'IA"
+   ],
+   "reponse": 3,
+   "explication": "Les nouveaux outils : blogs, jobboards, réseaux sociaux, forums, plateformes vidéo."
+  },
+  {
+   "question": "Quel principe lie les biais des algorithmes de recrutement à la qualité des données ?",
+   "choix": [
+    "Le principe de précaution, qui interdit tout algorithme de recrutement",
+    "Le principe d'unicité, qui évite les doublons dans les bases de CV",
+    "GIGO : des données biaisées en entrée donnent des résultats biaisés en sortie",
+    "Le principe d'équité, qui garantit des résultats neutres quelle que soit la donnée"
+   ],
+   "reponse": 2,
+   "explication": "Le cours évoque une discussion sur les biais des algorithmes, par exemple en recrutement."
+  },
+  {
+   "question": "Comment définit-on les HR Analytics ?",
+   "choix": [
+    "Mesurer la satisfaction des clients externes de l'entreprise pour adapter les produits proposés",
+    "Remplacer le service RH par un algorithme de décision automatique pour tous les processus RH",
+    "Identifier quelles données utiliser et comment, pour simuler et prédire les compétences futures",
+    "Compter le nombre de salariés par service dans un tableau de bord annuel destiné à la direction"
+   ],
+   "reponse": 2,
+   "explication": "Elles redonnent de la crédibilité aux RH et valorisent la marque employeur."
+  },
+  {
+   "question": "Quel est le but des HR Analytics dans l'exemple du lieu d'habitation et de l'absentéisme ?",
+   "choix": [
+    "Sanctionner les salariés qui habitent trop loin du site",
+    "Relier des phénomènes sans lien évident",
+    "Réduire les coûts de transport des salariés",
+    "Vérifier que les salariés habitent à proximité de leur lieu de travail"
+   ],
+   "reponse": 1,
+   "explication": "L'exemple cité : lieu d'habitation et absentéisme ou surcharge de travail."
+  },
+  {
+   "question": "Quels sont les 3 types de données RH ?",
+   "choix": [
+    "Semi-structurées (sondage de satisfaction)",
+    "Confidentielles (données du dossier médical)",
+    "Structurées (chiffres de vente)",
+    "Statistiques (données officielles)",
+    "Non structurées (commentaires sur les réseaux sociaux)"
+   ],
+   "reponse": [
+    "Semi-structurées (sondage de satisfaction)",
+    "Structurées (chiffres de vente)",
+    "Non structurées (commentaires sur les réseaux sociaux)"
+   ],
+   "explication": "Elles servent aux analyses RH."
+  },
+  {
+   "question": "Quelle est la dernière étape du processus de HR analytics ?",
+   "choix": [
+    "Collecter les données",
+    "Mettre en œuvre des stratégies basées sur les données",
+    "Analyser les résultats",
+    "Établir des indicateurs de performance"
+   ],
+   "reponse": 1,
+   "explication": "Les 7 étapes vont de l'identification des domaines à améliorer à la mise en œuvre."
+  },
+  {
+   "question": "Que montre l'exemple E.ON (78 000 employés, absentéisme élevé, 55 hypothèses testées) ?",
+   "choix": [
+    "La revente des jours de congé réduit fortement les congés imprévus des salariés",
+    "L'absentéisme est identique dans tous les services quelle que soit leur taille",
+    "Les salariés absents sont ceux qui habitent le plus loin de leur site",
+    "La durée et le moment des vacances influencent les congés imprévus, alors que revendre ses jours de congé n'a aucun impact significatif"
+   ],
+   "reponse": 3,
+   "explication": "Actions : managers plus flexibles sur les congés, salariés incités à prendre plusieurs pauses dans l'année, dont un congé plus long."
+  },
+  {
+   "question": "Comment la marque employeur se définit-elle, selon Beaumont (2003) ?",
+   "choix": [
+    "La communication de l'entreprise auprès de ses clients et de ses actionnaires sur ses résultats annuels",
+    "La politique de rémunération mise en place par la direction des ressources humaines pour tous",
+    "L'ensemble des avantages sociaux accordés aux salariés après la période d'essai prévue au contrat",
+    "La gestion de l'image de la société à travers les yeux de ses associés et des candidats à l'embauche"
+   ],
+   "reponse": 3,
+   "explication": "La marque employeur est aussi une communication de recrutement et une politique produit."
+  },
+  {
+   "question": "Quelles sont les 3 composantes de la marque employeur ?",
+   "choix": [
+    "Réputation employeur",
+    "Identité employeur",
+    "Image employeur",
+    "Positionnement employeur",
+    "Notoriété employeur"
+   ],
+   "reponse": [
+    "Réputation employeur",
+    "Identité employeur",
+    "Image employeur"
+   ],
+   "explication": "Identité : mission, valeurs, culture. Image : perception interne. Réputation : perception externe."
+  },
+  {
+   "question": "Quelle est la différence entre image employeur et réputation employeur ?",
+   "choix": [
+    "L'image est externe (perception des candidats), la réputation est interne (perception des salariés)",
+    "L'image est écrite par l'entreprise, la réputation est écrite par la presse uniquement",
+    "L'image est interne (représentation mentale des employés et « anciens »), la réputation est externe (perception du public, avec une notion de collectif et de durée)",
+    "Il n'y a aucune différence, les deux termes désignent exactement la même chose"
+   ],
+   "reponse": 2,
+   "explication": "L'identité employeur est ce que l'entreprise est : mission, pratiques managériales, secteur, métiers, expertises, valeurs, culture."
+  },
+  {
+   "question": "Quelles sont les 4 dimensions pour développer la marque employeur ?",
+   "choix": [
+    "Rémunération",
+    "Différenciation",
+    "Réputation",
+    "Notoriété",
+    "Attractivité",
+    "Engagement des salariés"
+   ],
+   "reponse": [
+    "Différenciation",
+    "Réputation",
+    "Attractivité",
+    "Engagement des salariés"
+   ],
+   "explication": "Elles permettent de développer la marque employeur."
+  },
+  {
+   "question": "Qu'est-ce que la proposition de valeur employeur (PVE) ?",
+   "choix": [
+    "Une combinaison de récompenses et d'avantages offerts aux employés en échange de leur bonne performance au travail",
+    "Le salaire fixé dans le contrat de travail et les primes de performance qui s'y ajoutent",
+    "Le prix que l'entreprise paie pour chaque candidat recruté sur le marché de l'emploi",
+    "Le message publicitaire diffusé auprès des candidats externes par l'équipe de communication"
+   ],
+   "reponse": 0,
+   "explication": "Rémunération, équilibre vie professionnelle / personnelle, stabilité, emplacement, respect."
+  },
+  {
+   "question": "Quelle est la différence entre PVE et marque employeur ?",
+   "choix": [
+    "La PVE est une obligation légale, la marque employeur est un choix facultatif",
+    "La PVE concerne le recrutement, la marque employeur concerne uniquement la paie",
+    "La PVE vise les employés (interne, ce que l'on offre), la marque employeur vise les candidats potentiels (externe, ce que l'on communique)",
+    "La PVE vise les candidats (externe, ce que l'on communique), la marque employeur vise les employés (interne)"
+   ],
+   "reponse": 2,
+   "explication": "La PVE : ce que l'on offre. La marque employeur : ce que l'on communique."
+  },
+  {
+   "question": "Que représente le parcours Begin, Belong, Become chez Marriott ?",
+   "choix": [
+    "Les 3 types de contrats proposés aux salariés selon leur ancienneté",
+    "Les 3 étapes du processus de recrutement : candidature, entretien, embauche",
+    "Les 3 piliers du parcours d'un employé, avec le message « Be you »",
+    "Les 3 niveaux hiérarchiques du groupe : employé, manager, directeur"
+   ],
+   "reponse": 2,
+   "explication": "Gartner propose 5 piliers, HubSpot un message : « Your best work starts here »."
+  },
+  {
+   "question": "Quelles sont les 3 dimensions de l'engagement selon Kahn (1990) ?",
+   "choix": [
+    "Financière",
+    "Cognitive",
+    "Sociale",
+    "Physique",
+    "Émotionnelle"
+   ],
+   "reponse": [
+    "Cognitive",
+    "Physique",
+    "Émotionnelle"
+   ],
+   "explication": "Physique : « I actually work hard ». Cognitive : « I should work hard ». Émotionnelle : « I am enthusiastic for work »."
+  },
+  {
+   "question": "Quelle formule correspond à la dimension émotionnelle de l'engagement chez Kahn ?",
+   "choix": [
+    "« I need to work »",
+    "« I should work hard »",
+    "« I am enthusiastic for work » (joie)",
+    "« I actually work hard »"
+   ],
+   "reponse": 2,
+   "explication": "La formule physique est « I actually work hard », la cognitive « I should work hard »."
+  },
+  {
+   "question": "Quelles sont les 3 conditions psychologiques nécessaires à l'engagement selon Kahn ?",
+   "choix": [
+    "L'autonomie",
+    "La rémunération",
+    "La disponibilité",
+    "La sécurité psychologique",
+    "Le sens"
+   ],
+   "reponse": [
+    "La disponibilité",
+    "La sécurité psychologique",
+    "Le sens"
+   ],
+   "explication": "Sécurité : s'impliquer et avoir une vision positive. Sens : comprendre comment son travail contribue à un objectif. Disponibilité : capacité mentale et physique de réussir."
+  },
+  {
+   "question": "Que signifie la condition « disponibilité » de Kahn ?",
+   "choix": [
+    "Les managers sont disponibles pour répondre aux questions de leurs équipes et accompagner leur développement",
+    "Les tâches sont raisonnables et réalisables si les employés ont la capacité mentale et physique de réussir",
+    "Les employés peuvent poser leurs congés quand ils le souhaitent, sans validation de leur hiérarchie directe",
+    "Les employés sont disponibles à tout moment pour répondre aux demandes de l'entreprise et de leurs managers"
+   ],
+   "reponse": 1,
+   "explication": "Le sens : comprendre comment son travail contribue à un objectif significatif."
+  },
+  {
+   "question": "Que permet la sécurité psychologique, selon le cours ?",
+   "choix": [
+    "Éviter toute situation de conflit en supprimant les désaccords au sein de l'équipe de travail",
+    "Demander de l'aide, admettre qu'on ne sait pas, prendre des risques, sans craindre de répercussions négatives",
+    "Être protégé contre le licenciement économique en cas de difficultés de l'entreprise ou de son secteur",
+    "Obtenir une garantie d'emploi et une rémunération stable pendant toute la carrière dans l'entreprise"
+   ],
+   "reponse": 1,
+   "explication": "Elle dépend de la confiance des employés dans leur culture d'entreprise."
+  },
+  {
+   "question": "Quels sont les 4 facteurs du modèle de Morin (2006) sur l'attraction organisationnelle ?",
+   "choix": [
+    "Taille de l'entreprise",
+    "Compatibilité",
+    "Réputation organisationnelle",
+    "Comportement de l'interviewer",
+    "Attributs organisationnels et liés au travail",
+    "Rémunération globale"
+   ],
+   "reponse": [
+    "Compatibilité",
+    "Réputation organisationnelle",
+    "Comportement de l'interviewer",
+    "Attributs organisationnels et liés au travail"
+   ],
+   "explication": "Résultat : l'attraction organisationnelle, mesurée par l'attraction générale, l'intention de soumettre sa candidature et le prestige."
+  },
+  {
+   "question": "Dans le modèle de Morin, que comprend le facteur « comportement de l'interviewer » ?",
+   "choix": [
+    "Réputation de l'organisation auprès des candidats",
+    "Rémunération proposée, lieu de travail, perspectives de promotion et conciliation travail/famille",
+    "Compétence, structure de l'entrevue, transmission d'information sur l'organisation, style agréable",
+    "Compatibilité candidat/organisation et candidat/poste de travail"
+   ],
+   "reponse": 2,
+   "explication": "Les attributs, eux, regroupent conciliation travail/famille, rémunération, climat de travail, promotion, défis, lieu, performance sociale."
+  },
+  {
+   "question": "Comment l'attraction organisationnelle est-elle mesurée dans le modèle de Morin ?",
+   "choix": [
+    "Par l'attraction générale, l'intention de soumettre sa candidature et le prestige",
+    "Par le niveau de salaire proposé, la taille de l'entreprise et la localisation du poste à pourvoir",
+    "Par la durée moyenne du processus de recrutement et le nombre d'entretiens réalisés par candidat",
+    "Par le nombre de candidatures reçues et le taux de turnover constatés chaque année dans l'entreprise"
+   ],
+   "reponse": 0,
+   "explication": "Elle résulte des 4 facteurs."
+  },
+  {
+   "question": "Quelle idée retenir d'Edwards (2010) sur marque employeur et contrats psychologiques ?",
+   "choix": [
+    "La marque employeur fait le lien entre ce que l'organisation promet et ce que les employés, futurs ou actuels, ont vécu, à travers le contrat psychologique",
+    "La marque employeur est indépendante des attentes des salariés",
+    "Le contrat psychologique ne concerne que les employés existants, pas les candidats",
+    "La marque employeur remplace le contrat psychologique dans les relations de travail"
+   ],
+   "reponse": 0,
+   "explication": "Les deux schémas relient message de marque, attentes des organisations et des employés, et expérience de travail."
+  },
+  {
+   "question": "Quels sont les avantages d'une marque employeur solide ?",
+   "choix": [
+    "Soigner la réputation",
+    "Réduire à zéro le turnover",
+    "Fidéliser et accroître le sentiment d'appartenance",
+    "Augmenter le volume de candidatures pertinentes et de qualité",
+    "Supprimer le besoin de recruter"
+   ],
+   "reponse": [
+    "Soigner la réputation",
+    "Fidéliser et accroître le sentiment d'appartenance",
+    "Augmenter le volume de candidatures pertinentes et de qualité"
+   ],
+   "explication": "Elle développe aussi le bien-être, la qualité de vie au travail, et attire les hauts potentiels."
+  },
+  {
+   "question": "Quels sont les leviers pour booster la marque employeur ?",
+   "choix": [
+    "Privilégier sa culture",
+    "Définir la promesse employeur",
+    "Limiter la communication",
+    "Bien se connaître",
+    "Baisser les salaires",
+    "Choisir les ambassadeurs"
+   ],
+   "reponse": [
+    "Privilégier sa culture",
+    "Définir la promesse employeur",
+    "Bien se connaître",
+    "Choisir les ambassadeurs"
+   ],
+   "explication": "S'ajoutent : comprendre la perception de la marque, posséder son espace."
+  },
+  {
+   "question": "Que comprend la promesse employeur ?",
+   "choix": [
+    "La description du poste, la liste des tâches et les objectifs annuels fixés au salarié",
+    "Uniquement le salaire et les primes proposés par l'entreprise aux candidats et aux salariés",
+    "La somme des avantages économiques, psychologiques et fonctionnels",
+    "Le règlement intérieur et la convention collective applicables dans l'entreprise concernée"
+   ],
+   "reponse": 2,
+   "explication": "Économiques : salaire, primes. Psychologiques : sécurité, reconnaissance, estime de soi, accomplissement. Fonctionnels : conditions de travail, intérêt des missions."
+  },
+  {
+   "question": "Que signifie « posséder son espace » pour la marque employeur ?",
+   "choix": [
+    "Interdire aux salariés de parler de l'entreprise sur les réseaux sociaux pour protéger l'image de marque",
+    "Acheter des locaux plus grands pour accueillir davantage de salariés et de candidats en entretien",
+    "Déposer la marque employeur auprès de l'institut national de la propriété industrielle de l'État",
+    "Être là où se trouve le talent cible, par exemple Microsoft sur Twitter ou McDonald's sur Snapchat"
+   ],
+   "reponse": 3,
+   "explication": "Le choix du canal dépend du public ciblé."
+  },
+  {
+   "question": "Qui sont les bons « ambassadeurs » de la marque employeur ?",
+   "choix": [
+    "Les clients réguliers de l'entreprise qui l'ont recommandée",
+    "Uniquement les dirigeants et le service communication",
+    "Les collaborateurs que leur poste autorise à prendre la parole à l'extérieur, ou qui parlent naturellement de leur environnement de travail",
+    "Les candidats qui ont été refusés lors du processus de recrutement"
+   ],
+   "reponse": 2,
+   "explication": "Le cours cite deux critères : poste ou comportement naturel."
+  },
+  {
+   "question": "Pourquoi « comprendre la perception de la marque » est-il un levier ?",
+   "choix": [
+    "Il faut mesurer le chiffre d'affaires de l'entreprise avant de communiquer",
+    "Il faut écouter les avis (exemple Glassdoor) car beaucoup de personnes les consultent avant une décision de carrière",
+    "Il faut faire valider chaque avis par la direction avant publication",
+    "Il faut surveiller les concurrents pour copier leur marque employeur"
+   ],
+   "reponse": 1,
+   "explication": "Les avis en ligne pèsent sur l'attractivité."
+  },
+  {
+   "question": "Qu'est-ce que la cooptation (hors cours) ?",
+   "choix": [
+    "Un candidat se présente spontanément à l'entreprise sans offre d'emploi publiée",
+    "Un salarié recommande un candidat de son réseau et reçoit souvent une prime si la personne passe la période d'essai",
+    "Un manager recrute un membre de sa propre famille sans publier le poste",
+    "Un cabinet de recrutement sélectionne des candidats pour le compte de l'entreprise"
+   ],
+   "reponse": 1,
+   "explication": "Avantages : coût et délai réduits. Limite : copinage, moins de diversité."
+  },
+  {
+   "question": "Pourquoi la cooptation a-t-elle une limite pour la diversité ?",
+   "choix": [
+    "Elle augmente systématiquement le coût du recrutement, car chaque prime de cooptation est très élevée",
+    "Elle peut favoriser le copinage et donc réduire la diversité des profils",
+    "Elle n'est utilisable qu'en dehors de la période d'essai, sur des postes déjà pourvus dans l'entreprise",
+    "Elle est interdite par le droit du travail pour les postes de cadre et les postes de direction"
+   ],
+   "reponse": 1,
+   "explication": "Mais elle est moins coûteuse et plus rapide."
+  },
+  {
+   "question": "Pourquoi le cours part-il de statistiques montrant un déficit d'engagement et de fidélisation ?",
+   "choix": [
+    "Pour critiquer les pratiques managériales des entreprises françaises",
+    "Pour comparer le niveau de salaire entre pays",
+    "Pour démontrer que le turnover est inévitable dans toutes les entreprises",
+    "Pour justifier la marque employeur"
+   ],
+   "reponse": 3,
+   "explication": "Les chiffres montrent turnover en hausse, faible engagement et désengagement."
+  },
+  {
+   "question": "Quelles hypothèses les chiffres du cours suggèrent-ils ?",
+   "choix": [
+    "Faible niveau d'engagement des salariés",
+    "Hausse du turnover en France",
+    "Baisse générale de l'absentéisme",
+    "Stabilité de la mobilité des jeunes cadres",
+    "Importance de la notoriété et du networking"
+   ],
+   "reponse": [
+    "Faible niveau d'engagement des salariés",
+    "Hausse du turnover en France",
+    "Importance de la notoriété et du networking"
+   ],
+   "explication": "Autres hypothèses : coût élevé de l'absentéisme et mobilité croissante des jeunes cadres."
+  },
+  {
+   "question": "Quelle question de départ pose la partie sur le management interculturel ?",
+   "choix": [
+    "Comment traduire les documents de l'entreprise dans toutes les langues ?",
+    "Comment supprimer les différences culturelles dans les équipes internationales ?",
+    "Comment mieux gérer les relations interculturelles au sein des organisations ou dans les relations interpersonnelles ?",
+    "Comment recruter uniquement des collaborateurs qui partagent la même culture ?"
+   ],
+   "reponse": 2,
+   "explication": "Idée de départ : les gens sont tous semblables et pourtant différents."
+  },
+  {
+   "question": "Quels sont parmi ces énoncés des postulats du cours sur le management interculturel ?",
+   "choix": [
+    "Chaque culture a ses propres présupposés, source d'incompréhensions",
+    "La collaboration entre nationalités concerne toutes les fonctions et tous les niveaux hiérarchiques",
+    "Chaque pays a sa propre culture",
+    "Les différences culturelles disparaissent avec la mondialisation",
+    "Une seule culture d'entreprise suffit à gérer toutes les équipes"
+   ],
+   "reponse": [
+    "Chaque culture a ses propres présupposés, source d'incompréhensions",
+    "La collaboration entre nationalités concerne toutes les fonctions et tous les niveaux hiérarchiques",
+    "Chaque pays a sa propre culture"
+   ],
+   "explication": "Le 2e postulat : élaborer un management multiculturel pour limiter l'incidence des différences culturelles sur les relations d'affaires."
+  },
+  {
+   "question": "Quelles sont les 3 idées de l'introduction sur la culture ?",
+   "choix": [
+    "Les compétences interculturelles transforment les différences en avantages organisationnels",
+    "La culture n'a d'effet que dans les relations interpersonnelles",
+    "Les différences culturelles peuvent être transformées en création de valeur",
+    "La culture est un obstacle à éliminer dans les organisations",
+    "La culture est une énorme source d'énergie dans les relations d'affaires"
+   ],
+   "reponse": [
+    "Les compétences interculturelles transforment les différences en avantages organisationnels",
+    "Les différences culturelles peuvent être transformées en création de valeur",
+    "La culture est une énorme source d'énergie dans les relations d'affaires"
+   ],
+   "explication": "La culture est une source d'énergie latente à transformer en valeur."
+  },
+  {
+   "question": "Comment Tylor (1871) définit-il la culture ?",
+   "choix": [
+    "La langue, la nourriture et les traditions d'un pays",
+    "Les comportements hérités génétiquement et transmis par la famille",
+    "Un ensemble de valeurs partagées par les salariés d'une même entreprise",
+    "Un ensemble complexe incluant les savoirs, les croyances religieuses, l'art, la morale, les coutumes et toute disposition ou usage acquis par l'homme vivant en société"
+   ],
+   "reponse": 3,
+   "explication": "La définition ne limite pas la culture à la langue ou aux traditions."
+  },
+  {
+   "question": "Comment Cohen et Bailey définissent-ils une équipe ?",
+   "choix": [
+    "Un groupe de collaborateurs réunis par un projet de courte durée",
+    "Un groupe de personnes placées sous l'autorité d'un même manager",
+    "Un ensemble d'individus interdépendants dans leurs tâches, qui partagent la responsabilité des résultats et se considèrent comme une même entité sociale",
+    "Un ensemble d'individus qui travaillent dans le même bureau"
+   ],
+   "reponse": 2,
+   "explication": "Les trois éléments : interdépendance, responsabilité partagée, appartenance à une même entité sociale."
+  },
+  {
+   "question": "À partir de combien de cultures différentes parle-t-on d'équipe multiculturelle ?",
+   "choix": [
+    "Au moins deux",
+    "Au moins trois",
+    "Au moins quatre",
+    "Au moins cinq"
+   ],
+   "reponse": 1,
+   "explication": "Avec deux cultures, l'équipe est biculturelle."
+  },
+  {
+   "question": "Une équipe de cinq personnes comprend trois Français et deux Allemands. Est-elle multiculturelle selon le cours ?",
+   "choix": [
+    "Oui, elle est multiculturelle car elle regroupe plusieurs personnes de nationalités différentes",
+    "Oui, car elle compte plus de quatre membres issus d'au moins deux pays",
+    "Non, car une équipe multiculturelle doit comporter autant de membres de chaque culture",
+    "Non, elle est biculturelle car elle ne compte que deux cultures"
+   ],
+   "reponse": 3,
+   "explication": "Multiculturel = au moins trois cultures différentes, sinon c'est biculturel."
+  },
+  {
+   "question": "Quelles sont parmi ces propositions des conditions clés de succès ou d'échec d'une équipe ?",
+   "choix": [
+    "Un coaching collectif",
+    "Une rémunération supérieure à la moyenne du marché",
+    "Une direction claire",
+    "Des échanges honnêtes et basés sur la confiance",
+    "Un manager qui décide seul de tout"
+   ],
+   "reponse": [
+    "Un coaching collectif",
+    "Une direction claire",
+    "Des échanges honnêtes et basés sur la confiance"
+   ],
+   "explication": "Les 5 conditions : confiance, direction claire, tâches et règles claires et acceptées, organisation qui aide et accompagne, coaching collectif."
+  },
+  {
+   "question": "Quelles sont les différences spécifiques entre membres d'une équipe multiculturelle ?",
+   "choix": [
+    "Le diplôme, l'ancienneté et la fonction exercée dans l'entreprise",
+    "Le niveau de rémunération et la localisation du poste de travail",
+    "La langue et la culture du pays dans lequel on a grandi (valeurs, croyances, idées, habitudes, comportements, traditions)",
+    "L'âge, le genre et la génération (X, Y ou Z)"
+   ],
+   "reponse": 2,
+   "explication": "Valeurs : l'importance donnée aux choses. Croyances : la façon dont les choses fonctionnent."
+  },
+  {
+   "question": "Quelles sont parmi ces dimensions de Hofstede celles du cours ?",
+   "choix": [
+    "Long terme / court terme",
+    "Masculinité / féminité",
+    "Individualisme / collectivisme",
+    "Distance hiérarchique",
+    "Rapport au temps de travail",
+    "Évitement de l'incertitude"
+   ],
+   "reponse": [
+    "Long terme / court terme",
+    "Masculinité / féminité",
+    "Individualisme / collectivisme",
+    "Distance hiérarchique",
+    "Évitement de l'incertitude"
+   ],
+   "explication": "Le cours ne donne pas de définition écrite de ces dimensions."
+  },
+  {
+   "question": "Combien de dimensions culturelles Hofstede propose-t-il dans le cours ?",
+   "choix": [
+    "Six",
+    "Cinq",
+    "Quatre",
+    "Trois"
+   ],
+   "reponse": 1,
+   "explication": "Distance hiérarchique, individualisme / collectivisme, évitement de l'incertitude, masculinité / féminité, long terme / court terme."
+  },
+  {
+   "question": "Quelles sont les trois composantes de la performance d'une équipe selon Tuckman ?",
+   "choix": [
+    "Les processus",
+    "Le contenu",
+    "Les résultats",
+    "Les ressources",
+    "Les sentiments ou émotions"
+   ],
+   "reponse": [
+    "Les processus",
+    "Le contenu",
+    "Les sentiments ou émotions"
+   ],
+   "explication": "Contenu : ce que veut l'équipe. Processus : façon de fonctionner. Sentiments : liens personnels."
+  },
+  {
+   "question": "Quelles sont les 5 étapes du modèle de Tuckman, dans l'ordre ?",
+   "choix": [
+    "Constitution, tensions, réalisation, normalisation, dissolution",
+    "Tensions, constitution, réalisation, normalisation, dissolution",
+    "Constitution, tensions, normalisation, réalisation, dissolution",
+    "Constitution, normalisation, tensions, réalisation, dissolution"
+   ],
+   "reponse": 2,
+   "explication": "La séquence est présentée comme une vie d'équipe."
+  },
+  {
+   "question": "Que caractérise l'étape 1 (constitution) ?",
+   "choix": [
+    "Les conflits sont ouverts, le climat est tendu et les rôles sont contestés par les membres de l'équipe",
+    "Les positions sont acceptées, le climat est positif et la confiance est établie entre tous les membres",
+    "Les rôles ne sont pas clairs, l'équipe teste les règles et le manager, le climat est neutre mais en général positif",
+    "Les membres s'adaptent les uns aux autres et la performance est déjà très bonne dans l'équipe"
+   ],
+   "reponse": 2,
+   "explication": "L'incertitude et la confusion peuvent exister."
+  },
+  {
+   "question": "Quel style de leadership est approprié à l'étape de constitution ?",
+   "choix": [
+    "Délégatif",
+    "Majoritairement visionnaire et meneur",
+    "Consensuel",
+    "Directif et collaboratif à la fois"
+   ],
+   "reponse": 1,
+   "explication": "Le manager met en place une dynamique autour des rôles, missions et objectifs (team building)."
+  },
+  {
+   "question": "Que caractérise l'étape 2 (tensions) ?",
+   "choix": [
+    "Les rôles ne sont pas clairs et les membres sont curieux de se connaître, dans un climat neutre",
+    "Les raisons de la constitution disparaissent et l'équipe se sépare avec un désengagement progressif",
+    "Les rôles sont clarifiés, les membres confrontent leurs idées et cherchent leur place, le climat est en général tendu",
+    "L'équipe est stabilisée et applique des règles communes dans l'harmonie, avec un climat positif"
+   ],
+   "reponse": 2,
+   "explication": "Les tensions sont liées aux désaccords : l'équipe cherche son équilibre et sa stabilité."
+  },
+  {
+   "question": "Quels styles de leadership sont appropriés à l'étape des tensions ?",
+   "choix": [
+    "Visionnaire et meneur",
+    "Collaboratif pour soutenir la collaboration commune",
+    "Directif pour cadrer ou recadrer",
+    "Consensuel"
+   ],
+   "reponse": [
+    "Collaboratif pour soutenir la collaboration commune",
+    "Directif pour cadrer ou recadrer"
+   ],
+   "explication": "Le manager anticipe ou accompagne la gestion des conflits et crée un environnement sécurisé."
+  },
+  {
+   "question": "Que caractérise l'étape 3 (normalisation) ?",
+   "choix": [
+    "La flexibilité est maximale et la performance s'accroît",
+    "L'équipe se sépare et le désengagement apparaît",
+    "Les positions sont claires et acceptées, c'est une période de consensus et de stabilisation, la confiance est établie",
+    "Les conflits sont à leur maximum et le climat est très tendu"
+   ],
+   "reponse": 2,
+   "explication": "Climat en général positif."
+  },
+  {
+   "question": "Que doivent faire les membres de l'équipe à l'étape de normalisation pour limiter l'intervention du manager ?",
+   "choix": [
+    "Se spécialiser chacun dans une seule tâche pour limiter les risques de conflit entre les membres",
+    "Développer leur connaissance multiculturelle pour anticiper et gérer les conflits",
+    "Respecter strictement les consignes données par le manager sans les remettre en question",
+    "Éviter tout désaccord entre eux pour préserver l'harmonie du groupe et la cohésion de l'équipe"
+   ],
+   "reponse": 1,
+   "explication": "Compétences du manager : animer et déléguer."
+  },
+  {
+   "question": "Que caractérise l'étape 4 (réalisation) ?",
+   "choix": [
+    "L'équipe est dissoute et les membres célèbrent leurs succès",
+    "Le climat est tendu car les membres se disputent leurs positions",
+    "Une certaine flexibilité, les membres s'adaptent pour atteindre les objectifs avec les ressources juste nécessaires, la performance est très bonne et s'accroît",
+    "Les rôles sont encore flous et la performance est neutre"
+   ],
+   "reponse": 2,
+   "explication": "Climat en général très positif."
+  },
+  {
+   "question": "Quel style de leadership est approprié à l'étape de réalisation ?",
+   "choix": [
+    "Consensuel",
+    "Visionnaire et meneur",
+    "Directif",
+    "Collaboratif pour soutenir"
+   ],
+   "reponse": 0,
+   "explication": "Compétences : motiver, challenger, développer son équipe. Il célèbre les victoires, comprend et corrige les difficultés."
+  },
+  {
+   "question": "Que se passe-t-il lors de l'étape 5 (dissolution) ?",
+   "choix": [
+    "L'équipe définit ses standards et teste les règles",
+    "Les membres se confrontent sur leurs rôles et cherchent leur place",
+    "L'équipe atteint sa performance maximale grâce à l'interdépendance",
+    "Les raisons de la constitution disparaissent, l'équipe se sépare et le désengagement apparaît"
+   ],
+   "reponse": 3,
+   "explication": "Séparation non planifiée : frustration, tristesse, colère. Planifiée : célébrations possibles."
+  },
+  {
+   "question": "Qu'est-ce qui distingue une dissolution planifiée d'une dissolution non planifiée ?",
+   "choix": [
+    "Planifiée : le climat peut être positif avec des célébrations. Non planifiée : le climat est en général mauvais (frustration, tristesse, colère)",
+    "Planifiée : le climat est toujours tendu. Non planifiée : le climat est en général très positif",
+    "Planifiée : l'équipe continue de travailler. Non planifiée : l'équipe est reconstituée",
+    "Il n'y a aucune différence de climat entre les deux situations"
+   ],
+   "reponse": 0,
+   "explication": "La différence tient à l'anticipation de la fin."
+  },
+  {
+   "question": "Que souligne Tuckman à propos de la vie d'une équipe ?",
+   "choix": [
+    "Le temps pour franchir les étapes varie énormément d'une équipe à l'autre",
+    "Toutes les équipes franchissent les étapes dans le même délai",
+    "Un nombre important d'équipes ne dépassent jamais cette étape",
+    "Une équipe ne peut jamais revenir en arrière",
+    "Beaucoup d'équipes acceptent la tension comme normale"
+   ],
+   "reponse": [
+    "Le temps pour franchir les étapes varie énormément d'une équipe à l'autre",
+    "Un nombre important d'équipes ne dépassent jamais cette étape",
+    "Beaucoup d'équipes acceptent la tension comme normale"
+   ],
+   "explication": "Une équipe peut aussi revenir en arrière."
+  },
+  {
+   "question": "Quelles raisons peuvent faire revenir une équipe en arrière dans le modèle de Tuckman ?",
+   "choix": [
+    "Un événement extérieur à l'équipe",
+    "La fin d'un projet interne",
+    "L'arrivée de nouveaux membres",
+    "Une réorganisation externe qui change les rôles et missions",
+    "Le départ en vacances du manager"
+   ],
+   "reponse": [
+    "Un événement extérieur à l'équipe",
+    "L'arrivée de nouveaux membres",
+    "Une réorganisation externe qui change les rôles et missions"
+   ],
+   "explication": "Le cours laisse un point d'interrogation pour l'événement extérieur."
+  },
+  {
+   "question": "Qu'est-ce qui distingue le management d'une équipe virtuelle multiculturelle de celui d'une équipe monoculturelle colocalisée ?",
+   "choix": [
+    "Une gestion plus importante des différences entre membres, et des outils et méthodes pour la distance géographique",
+    "Un recrutement uniquement local pour limiter les différences",
+    "Un budget plus élevé pour les déplacements des managers",
+    "Une absence de règles communes pour respecter chaque culture"
+   ],
+   "reponse": 0,
+   "explication": "Deux éléments clés : le multiculturalisme et la distance géographique."
+  },
+  {
+   "question": "Quels leviers permettent de bien gérer une équipe virtuelle ?",
+   "choix": [
+    "Définir un plan de travail",
+    "Laisser chacun choisir sa méthode",
+    "Utiliser des outils de télétravail adaptés",
+    "Embaucher les bonnes personnes",
+    "Supprimer toute réunion",
+    "Articuler clairement les objectifs"
+   ],
+   "reponse": [
+    "Définir un plan de travail",
+    "Utiliser des outils de télétravail adaptés",
+    "Embaucher les bonnes personnes",
+    "Articuler clairement les objectifs"
+   ],
+   "explication": "S'ajoutent : communication, confiance, esprit d'équipe."
+  },
+  {
+   "question": "Pourquoi définir une méthode de travail unique dans une équipe virtuelle ?",
+   "choix": [
+    "Pour supprimer les différences culturelles entre les membres",
+    "Pour limiter le nombre de réunions entre les membres",
+    "Chacun peut facilement développer ses propres façons de faire, un logiciel de gestion de projet permet d'être en phase",
+    "Pour éviter que les membres se connaissent trop"
+   ],
+   "reponse": 2,
+   "explication": "Tous les membres doivent tomber d'accord sur une méthode."
+  },
+  {
+   "question": "Comment les objectifs doivent-ils être communiqués dans une équipe virtuelle ?",
+   "choix": [
+    "Une seule fois au lancement du projet, lors de la première réunion avec tous les membres de l'équipe",
+    "Seulement à la fin du projet, au moment du bilan final et de l'évaluation de chaque membre de l'équipe",
+    "Par écrit uniquement, dans un document unique envoyé à chaque membre de l'équipe par courrier électronique",
+    "Explicitement, lors des réunions, des contacts périodiques et des évaluations de rendement"
+   ],
+   "reponse": 3,
+   "explication": "Articuler clairement les objectifs fait partie des leviers."
+  },
+  {
+   "question": "Pourquoi renforcer l'esprit d'équipe dans une équipe virtuelle ?",
+   "choix": [
+    "La solidarité est inutile dès lors que les objectifs sont clairs",
+    "Les occasions de se côtoyer en télétravail sont rares, il faut développer des rapports sociaux entre collègues",
+    "Les équipes virtuelles n'ont aucun besoin de cohésion",
+    "Le télétravail supprime les conflits entre les membres"
+   ],
+   "reponse": 1,
+   "explication": "Même logique pour la confiance : embaucher des personnes fiables."
+  },
+  {
+   "question": "Quels types d'outils une équipe virtuelle doit-elle utiliser ?",
+   "choix": [
+    "Partage d'écran, messagerie instantanée, logiciel de gestion de projet ou solution propre à l'industrie",
+    "Uniquement le courrier électronique, car il laisse une trace écrite de chaque échange entre les membres",
+    "Aucun outil particulier, car les membres s'organisent comme ils le souhaitent selon leurs habitudes culturelles",
+    "Uniquement des réunions physiques organisées dans un lieu central pour tous les membres de l'équipe"
+   ],
+   "reponse": 0,
+   "explication": "Les outils servent à réaliser l'objectif."
+  },
+  {
+   "question": "Comment l'orateur du TEDx définit-il la confiance (Simmel) ?",
+   "choix": [
+    "La capacité de croire sans preuve",
+    "L'absence totale de contrôle sur les autres",
+    "La certitude que les autres ne se tromperont pas",
+    "La suspension temporaire du doute"
+   ],
+   "reponse": 3,
+   "explication": "Georg Simmel, philosophe allemand."
+  },
+  {
+   "question": "Que montre l'expérience de la plage ?",
+   "choix": [
+    "Un petit geste et quelques mots (demander de surveiller ses affaires) font passer le billet rendu de 24 % à 78 %",
+    "Les gens rendent toujours un billet tombé quand ils sont observés par un tiers",
+    "Les personnes isolées rendent plus facilement que les personnes en groupe",
+    "La honnêteté dépend uniquement de l'âge de la personne"
+   ],
+   "reponse": 0,
+   "explication": "Le même acteur, 100 fois, avec des personnes isolées différentes."
+  },
+  {
+   "question": "Quels sont les effets de la confiance dans une équipe selon l'orateur ?",
+   "choix": [
+    "Les coûts diminuent",
+    "Tout va plus vite",
+    "Les contrôles augmentent",
+    "Les salariés demandent moins d'autonomie",
+    "Le stress diminue",
+    "La créativité et l'audace augmentent"
+   ],
+   "reponse": [
+    "Les coûts diminuent",
+    "Tout va plus vite",
+    "Le stress diminue",
+    "La créativité et l'audace augmentent"
+   ],
+   "explication": "L'engagement augmente aussi."
+  },
+  {
+   "question": "Quelle objection les dirigeants font-ils à la construction de la confiance ?",
+   "choix": [
+    "Ils n'ont pas le temps, ils ont des enjeux à court terme",
+    "Ils pensent que la confiance coûte trop cher en formation",
+    "Ils préfèrent le contrôle car il est plus efficace",
+    "Ils estiment que la confiance est inutile en entreprise"
+   ],
+   "reponse": 0,
+   "explication": "L'orateur répond que la confiance n'est pas une question de temps."
+  },
+  {
+   "question": "Que montre l'exemple BlaBlaCar sur la confiance ?",
+   "choix": [
+    "Elle ne dépend pas du temps mais du nombre de jalons : 5 étoiles, c'est 5 occasions de la tester",
+    "Elle ne se construit que lorsqu'on connaît personnellement la personne",
+    "Elle se mesure uniquement avec des notes sur 5",
+    "Elle exige toujours cinq ans pour se construire"
+   ],
+   "reponse": 0,
+   "explication": "Si le conducteur voyage toutes les semaines, cela prend 5 semaines. Pour accélérer, il faut multiplier les jalons."
+  },
+  {
+   "question": "Quels sont les 5 leviers de la confiance dans une équipe ?",
+   "choix": [
+    "Le contrôle",
+    "La compétence",
+    "Les comportements",
+    "L'intention",
+    "La vulnérabilité",
+    "Les succès"
+   ],
+   "reponse": [
+    "La compétence",
+    "Les comportements",
+    "L'intention",
+    "La vulnérabilité",
+    "Les succès"
+   ],
+   "explication": "Les cinq leviers du TEDx."
+  },
+  {
+   "question": "Quels comportements génèrent la confiance selon l'orateur ?",
+   "choix": [
+    "Dire ce que l'on fait et faire ce que l'on dit",
+    "Garder certaines informations confidentielles",
+    "Être transparent",
+    "Contrôler les résultats de chacun",
+    "Savoir écouter en profondeur"
+   ],
+   "reponse": [
+    "Dire ce que l'on fait et faire ce que l'on dit",
+    "Être transparent",
+    "Savoir écouter en profondeur"
+   ],
+   "explication": "Certains comportements la détruisent."
+  },
+  {
+   "question": "Que montre l'exemple du pilote d'avion qui fait un malaise ?",
+   "choix": [
+    "Que la compétence est clé : intentions et comportements ne suffisent pas",
+    "Que la vulnérabilité est inutile en situation d'urgence",
+    "Que la confiance se construit avec les amis proches",
+    "Que les succès passés garantissent la confiance"
+   ],
+   "reponse": 0,
+   "explication": "On fait confiance au voisin qui sait piloter, même s'il est désagréable."
+  },
+  {
+   "question": "Quel est le paradoxe du levier des succès ?",
+   "choix": [
+    "Il faut de la confiance pour avoir du succès, et des succès pour développer la confiance",
+    "Il faut du temps pour réussir, et réussir pour gagner du temps",
+    "Il faut contrôler pour réussir, et réussir pour contrôler",
+    "Il faut des succès pour être compétent, et de la compétence pour réussir"
+   ],
+   "reponse": 0,
+   "explication": "Un succès est quelque chose que l'on souhaite et dont on n'est pas certain."
+  },
+  {
+   "question": "Que signifie « décider d'avoir un succès la semaine prochaine » ?",
+   "choix": [
+    "Planifier un grand succès pour dans douze ans",
+    "Se fixer un objectif réaliste mais incertain à court terme pour générer des succès",
+    "Choisir un objectif certain pour éviter l'échec",
+    "Attendre la fin du projet pour célébrer le succès"
+   ],
+   "reponse": 1,
+   "explication": "L'équipe EDF sur l'EPR ne voyait son succès que dans 12 ans."
+  },
+  {
+   "question": "Qu'illustre l'exemple du directeur marketing qui avoue au board qu'il panique ?",
+   "choix": [
+    "La vulnérabilité comme levier de confiance",
+    "Les succès comme levier de confiance",
+    "L'intention comme levier de confiance",
+    "La compétence comme levier de confiance"
+   ],
+   "reponse": 0,
+   "explication": "Un moment qui aurait pu être une panique devient un moment magique."
+  },
+  {
+   "question": "Quelle est la conclusion de l'orateur ?",
+   "choix": [
+    "Renforcer le contrôle pour sécuriser la confiance",
+    "Se méfier des autres pour se protéger",
+    "Limiter la confiance aux équipes de petite taille",
+    "Oser suspendre le doute et oser la confiance"
+   ],
+   "reponse": 3,
+   "explication": "Le monde encourage à douter de tout."
+  },
+  {
+   "question": "Mini-cas : une entreprise perd ses jeunes recrues après six mois. Elles disent que les promesses du recrutement (télétravail, évolution) n'ont pas été tenues, et se limitent désormais à leurs tâches. Quel concept explique la situation ?",
+   "choix": [
+    "Une étape de normalisation du modèle de Tuckman",
+    "Un problème de distance hiérarchique au sens de Hofstede",
+    "Un manquement au contrat psychologique, avec du quiet quitting",
+    "Un défaut de qualité des données RH dans le SIRH"
+   ],
+   "reponse": 2,
+   "explication": "Les promesses perçues non tenues = manquement ; se limiter strictement aux tâches = quiet quitting."
+  },
+  {
+   "question": "Mini-cas : après un manquement, une salariée critique ouvertement la direction et refuse de participer à un projet. Quelle réponse d'Oreg et al. observe-t-on ?",
+   "choix": [
+    "La proactivité",
+    "L'acceptation",
+    "Le désengagement",
+    "Le conflit"
+   ],
+   "reponse": 3,
+   "explication": "Le conflit regroupe confrontation, critique et résistance."
+  },
+  {
+   "question": "Mini-cas : une PME veut attirer des ingénieurs. Elle dévoile la culture et les valeurs de ses équipes sur Twitter et LinkedIn, où se trouvent ses cibles. Quels leviers de la marque employeur utilise-t-elle ?",
+   "choix": [
+    "Définir la promesse employeur et comprendre la perception",
+    "Privilégier sa culture et posséder son espace",
+    "Bien se connaître et choisir les ambassadeurs",
+    "Écouter les avis et définir la promesse employeur"
+   ],
+   "reponse": 1,
+   "explication": "Posséder son espace = être là où se trouve le talent cible."
+  },
+  {
+   "question": "Mini-cas : un DRH constate un turnover en hausse dans un service. Il suit des indicateurs sur un dashboard en temps réel, puis lance un plan de fidélisation. Quel apport du SIRH illustre-t-il ?",
+   "choix": [
+    "Le portail RH collaboratif qui donne accès aux contenus selon le profil de chaque utilisateur",
+    "Le pilotage RH : indicateurs, dashboard, décision basée sur les données",
+    "La gestion administrative de la paie et des absences des salariés dans l'entreprise",
+    "La e-formation et le suivi des formations suivies par les salariés tout au long de l'année"
+   ],
+   "reponse": 1,
+   "explication": "Optimisation continue de la décision à partir des données."
+  },
+  {
+   "question": "Mini-cas : une équipe de 6 personnes issues de 4 pays travaille à distance. Chacun utilise ses propres outils et méthodes, les objectifs ne sont pas communiqués clairement et les délais ne sont pas tenus. Que recommandent les leviers du cours ?",
+   "choix": [
+    "Définir un plan de travail avec une méthode unique, des outils communs et des objectifs clairement articulés",
+    "Supprimer les réunions pour laisser plus d'autonomie",
+    "Embaucher uniquement des personnes de la même culture",
+    "Réduire la taille de l'équipe à deux personnes"
+   ],
+   "reponse": 0,
+   "explication": "Équipe multiculturelle (4 cultures) et virtuelle : méthode, outils, objectifs, communication."
+  },
+  {
+   "question": "Mini-cas : une équipe de projet vient d'être constituée. Les rôles ne sont pas encore clairs, les membres se testent mutuellement. À quelle étape de Tuckman est-elle, et quel style de leadership est approprié ?",
+   "choix": [
+    "Réalisation, avec un style consensuel",
+    "Normalisation, avec un style consensuel",
+    "Constitution, avec un style visionnaire et meneur",
+    "Tensions, avec un style directif et collaboratif"
+   ],
+   "reponse": 2,
+   "explication": "Climat neutre, en général positif."
+  },
+  {
+   "question": "Mini-cas : une équipe est en forte tension : les membres confrontent leurs idées et le climat est tendu. Quel comportement du manager correspond au modèle de Tuckman ?",
+   "choix": [
+    "Célébrer les victoires et déléguer aux membres",
+    "Dissoudre l'équipe et en reconstituer une nouvelle",
+    "Laisser l'équipe gérer seule ses désaccords sans intervenir",
+    "Anticiper et accompagner la gestion des conflits dans un environnement sécurisé, de façon directive puis collaborative"
+   ],
+   "reponse": 3,
+   "explication": "Compétences : patience, détermination, convaincre, négocier, fédérer."
+  },
+  {
+   "question": "Mini-cas : un salarié n'ose pas proposer son idée de peur d'être moqué. Quel concept du cours est en jeu ?",
+   "choix": [
+    "L'absence de sécurité psychologique",
+    "Un problème de qualité des données",
+    "Un contrat transactionnel",
+    "Un manquement au contrat psychologique"
+   ],
+   "reponse": 0,
+   "explication": "La sécurité psychologique permet de proposer des idées sans craindre de jugement."
+  },
+  {
+   "question": "Mini-cas : un recruteur reçoit un candidat qui parle du bien-être, de la culture et de l'évolution dans l'entreprise. Il note que l'entretien est bien structuré et que l'interviewer est agréable. Quel modèle utilise-t-on pour analyser son attraction envers l'entreprise ?",
+   "choix": [
+    "La théorie bi-factorielle d'Herzberg",
+    "Le modèle MIT 90",
+    "Le modèle de Tuckman",
+    "Le modèle de Morin (2006), avec le comportement de l'interviewer"
+   ],
+   "reponse": 3,
+   "explication": "Morin : attributs, compatibilité, réputation, comportement de l'interviewer."
+  },
+  {
+   "question": "Pourquoi la GRH devrait-elle ressembler au marketing, selon le cours ?",
+   "choix": [
+    "Parce que les salariés sont des clients qui paient pour travailler dans l'entreprise",
+    "Parce que le marketing remplace progressivement la GRH dans toutes les organisations",
+    "Parce que la GRH doit vendre les produits de l'entreprise aux candidats",
+    "Parce que les deux cherchent à attirer les bonnes personnes, donner une bonne image de l'entreprise, fidéliser et accompagner"
+   ],
+   "reponse": 3,
+   "explication": "Le marketing RH reprend la logique client pour les clients internes et externes."
+  },
+  {
+   "question": "Selon l'enquête Fractl / HBR citée dans le cours, quels avantages arrivent loin derrière dans les préférences des candidats ?",
+   "choix": [
+    "Les « petits plus » : café, snacks, sorties d'équipe",
+    "L'assurance santé et les horaires flexibles proposés aux salariés",
+    "Les congés et la possibilité de télétravailler au moins en partie",
+    "La rémunération et la sécurité de l'emploi dans le contrat"
+   ],
+   "reponse": 0,
+   "explication": "Les avantages les plus valorisés : assurance santé et horaires flexibles, congés et télétravail."
+  },
+  {
+   "question": "Selon le cours, que représentent la réputation et la marque employeur pour les étudiants qui choisissent leur première entreprise ?",
+   "choix": [
+    "Deux des trois principaux critères de choix",
+    "Les deux seuls critères qu'ils prennent réellement en compte lors du choix",
+    "Des critères secondaires qu'ils n'évoquent presque jamais",
+    "Des critères réservés à ceux qui visent une PME ou une startup"
+   ],
+   "reponse": 0,
+   "explication": "Le cours cite Jobteaser / Deloitte pour les préférences des étudiants."
+  },
+  {
+   "question": "Quels sont les enjeux du BYOD cités dans le cours ?",
+   "choix": [
+    "La compatibilité des appareils avec les outils de bureautique",
+    "Le coût d'achat des appareils et leur renouvellement",
+    "La sécurité et les données",
+    "La formation des salariés à l'usage des appareils personnels"
+   ],
+   "reponse": 2,
+   "explication": "BYOD : les salariés utilisent leurs propres appareils."
+  },
+  {
+   "question": "Que dit le cours à propos de la sécurité d'un data center par rapport à l'on-premises ?",
+   "choix": [
+    "Les deux solutions sont équivalentes en matière de sécurité des données",
+    "Un data center est plus sécurisé que l'on-premises",
+    "L'on-premises est toujours plus sécurisé car l'entreprise garde le contrôle des serveurs",
+    "Le data center est plus sûr mais interdit pour les données personnelles des salariés"
+   ],
+   "reponse": 1,
+   "explication": "Le cloud contre l'on-premises est aussi une question de réflexion du cours."
+  },
+  {
+   "question": "Selon le cours, dans quel cas peut-on dire que « le SI est la stratégie » ?",
+   "choix": [
+    "Quand le SI est stratégique (output) : il devient le système qui permet de dominer les concurrents, comme eBay",
+    "Quand le SI fournit des informations aux dirigeants pour construire la stratégie",
+    "Quand le SI remplace complètement les dirigeants dans leurs décisions de stratégie",
+    "Quand le SI est utilisé uniquement au niveau opérationnel de l'entreprise"
+   ],
+   "reponse": 0,
+   "explication": "Quand l'information est stratégique (input), elle sert à construire la stratégie, mais le SI n'est pas la stratégie."
+  },
+  {
+   "question": "Par quoi commence la démarche pour booster la marque employeur ?",
+   "choix": [
+    "Par une analyse des éléments identitaires de l'entreprise (bien se connaître)",
+    "Par une enquête de satisfaction auprès des clients de l'entreprise",
+    "Par la désignation des collaborateurs qui seront les ambassadeurs de la marque",
+    "Par la publication d'offres d'emploi sur les réseaux sociaux ciblés"
+   ],
+   "reponse": 0,
+   "explication": "Les autres leviers : privilégier sa culture, définir la promesse, comprendre la perception, posséder son espace, choisir les ambassadeurs."
+  },
+  {
+   "question": "Que montre l'exemple des milléniaux engagés dans une culture inclusive ?",
+   "choix": [
+    "Que l'engagement dépend uniquement des conditions de travail",
+    "Que les milléniaux préfèrent les entreprises qui versent de fortes primes",
+    "Que la culture inclusive n'a d'effet que sur les nouveaux embauchés",
+    "Qu'il faut s'appuyer sur la culture de l'entreprise pour booster la marque employeur"
+   ],
+   "reponse": 3,
+   "explication": "Le cours cite 83 % des milléniaux activement engagés quand ils croient que l'organisation favorise une culture inclusive."
+  },
+  {
+   "question": "Mini-cas : une entreprise précise dans son annonce que le poste est à Lyon, avec deux jours de télétravail par semaine. Quel P du marketing mix RH est ainsi travaillé ?",
+   "choix": [
+    "La place (localisation, télétravail partiel)",
+    "Le prix (effort de l'employé)",
+    "La promotion (marque employeur)",
+    "Le produit (tâches et rétribution)"
+   ],
+   "reponse": 0,
+   "explication": "La place couvre le lieu de travail, sur site ou en télétravail complet / partiel."
+  },
+  {
+   "question": "Mini-cas : un salarié ne comprend pas comment son travail contribue aux objectifs de l'entreprise et s'investit de moins en moins. Quelle condition de Kahn fait défaut ?",
+   "choix": [
+    "La sécurité psychologique",
+    "Le sens",
+    "L'autonomie",
+    "La disponibilité"
+   ],
+   "reponse": 1,
+   "explication": "Le sens : comprendre comment son travail contribue à un objectif significatif."
+  },
+  {
+   "question": "Mini-cas : des salariés disent que leurs objectifs sont irréalisables compte tenu de leur charge mentale et physique. Quelle condition de Kahn fait défaut ?",
+   "choix": [
+    "La reconnaissance",
+    "La sécurité psychologique",
+    "La disponibilité",
+    "Le sens"
+   ],
+   "reponse": 2,
+   "explication": "Les tâches doivent être raisonnables et réalisables."
+  },
+  {
+   "question": "Mini-cas : un manager envoie les mêmes consignes à une équipe internationale, sans tenir compte des différences. Des incompréhensions apparaissent. Quel postulat du cours l'explique ?",
+   "choix": [
+    "Chaque pays n'a pas de culture propre",
+    "Chaque culture a ses propres présupposés",
+    "Les différences culturelles disparaissent dans les relations d'affaires",
+    "La collaboration entre nationalités ne concerne que les cadres"
+   ],
+   "reponse": 1,
+   "explication": "Des incompréhensions dues aux échanges entre différentes cultures."
+  },
+  {
+   "question": "Selon le cours, comment transformer les différences culturelles en avantages organisationnels ?",
+   "choix": [
+    "En imposant une seule langue et une seule culture à tous les collaborateurs",
+    "En recrutant uniquement des collaborateurs qui parlent la langue du siège",
+    "En dotant les collaborateurs de compétences interculturelles",
+    "En réduisant les échanges entre les équipes de cultures différentes"
+   ],
+   "reponse": 2,
+   "explication": "Les différences sont une énergie latente à transformer en création de valeur."
+  },
+  {
+   "question": "Quels sont les deux axes clés qui permettent d'aller vers un monde enthousiasmant, selon l'orateur du TEDx ?",
+   "choix": [
+    "La technologie et la confiance",
+    "La technologie et la formation",
+    "La performance et le contrôle",
+    "La confiance et la compétence"
+   ],
+   "reponse": 0,
+   "explication": "L'orateur dit que la technologie ne suffira pas."
+  },
+  {
+   "question": "Selon l'orateur du TEDx, combien de temps faut-il pour détruire la confiance, par opposition à la bâtir ?",
+   "choix": [
+    "Autant de temps que pour la bâtir, car elle repose sur les mêmes étapes",
+    "Plusieurs mois, car elle se détruit à mesure que les jalons s'effacent",
+    "Une seconde, alors que bâtir demande des jalons",
+    "Plusieurs années, car elle repose sur l'historique complet de la relation"
+   ],
+   "reponse": 2,
+   "explication": "La confiance n'est pas une question de temps, mais de jalons."
+  },
+  {
+   "question": "Quelle association étape de Tuckman / style de leadership est correcte ?",
+   "choix": [
+    "Constitution : directif ; tensions : consensuel ; réalisation : visionnaire et meneur",
+    "Constitution : visionnaire et meneur ; tensions : directif puis collaboratif ; réalisation : consensuel",
+    "Constitution : consensuel ; tensions : visionnaire et meneur ; réalisation : directif",
+    "Constitution : collaboratif ; tensions : visionnaire et meneur ; réalisation : directif"
+   ],
+   "reponse": 1,
+   "explication": "Les étapes de normalisation et de dissolution sont décrites avec les compétences du manager (animer et déléguer, valoriser le travail réalisé)."
+  }
+ ]
+}

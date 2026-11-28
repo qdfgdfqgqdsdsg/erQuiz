@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#161616" media="(prefers-color-scheme: dark)">
+  <meta name="robots" content="noindex, nofollow">
+  <title>ErQuiz</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="entete">
+      <h1 class="logo">ErQuiz</h1>
+    </header>
+
+    <!-- Vue : liste des cours -->
+    <section id="vue-cours">
+      <h2 class="titre-section">Quel cours travailler ?</h2>
+      <div id="liste-cours" class="liste" aria-live="polite">
+        <p class="discret">Chargement…</p>
+      </div>
+
+      <!-- Calendrier des examens (M1 CMSI – Session 1, S1 2026-2027) -->
+      <section id="examens">
+        <h2 class="titre-section">Mes examens · M1 CMSI – S1 2026-2027</h2>
+        <table class="tableau-examens">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Horaire</th>
+              <th>Matière</th>
+              <th>Type</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-date="2026-12-07">
+              <td data-label="Date">Lun. 7 déc.</td>
+              <td data-label="Horaire">9h30 – 11h30 <span class="discret">(12h10)</span></td>
+              <td data-label="Matière"><strong>Théorie des organisations</strong> <span class="discret">Mme B. · 2h</span></td>
+              <td data-label="Type">Écrit</td>
+            </tr>
+            <tr data-date="2026-12-11" class="hors-site">
+              <td data-label="Date">Ven. 11 déc.</td>
+              <td data-label="Horaire">12h30 – 14h</td>
+              <td data-label="Matière"><strong>Contrôle <span class="badge">Exos pratiques</span></strong> <span class="discret">Mme A. · 1h</span></td>
+              <td data-label="Type">QCM Moodle</td>
+            </tr>
+            <tr data-date="2026-12-11">
+              <td data-label="Date">Ven. 11 déc.</td>
+              <td data-label="Horaire">15h – 16h30</td>
+              <td data-label="Matière"><strong>GRH</strong> <span class="discret">Mme S.</span>
+                <span class="obs">Infos de l'examen communiquées par mail.</span></td>
+              <td data-label="Type">Écrit</td>
+            </tr>
+            <tr data-date="2026-12-14">
+              <td data-label="Date">Lun. 14 déc.</td>
+              <td data-label="Horaire">8h – 10h <span class="discret">(10h40)</span></td>
+              <td data-label="Matière"><strong>Théorie de la firme</strong> <span class="discret">Mme B. · 2h</span></td>
+              <td data-label="Type">Écrit</td>
+            </tr>
+            <tr data-date="2026-12-14">
+              <td data-label="Date">Lun. 14 déc.</td>
+              <td data-label="Horaire">14h30 – 16h <span class="discret">(16h30)</span></td>
+              <td data-label="Matière"><strong>GRH</strong> <span class="discret">Mme L. · 1h30</span></td>
+              <td data-label="Type">Écrit</td>
+            </tr>
+            <tr data-date="2026-12-16" class="hors-site">
+              <td data-label="Date">Mar. 15 et mer. 16 déc.</td>
+              <td data-label="Horaire">11h – 13h / 11h – 14h</td>
+              <td data-label="Matière"><strong>Marketing <span class="badge">Exos pratiques</span></strong> <span class="discret">M. E. S.</span>
+                <span class="obs">Mail à venir pour le dépôt des diaporamas sur Moodle.</span></td>
+              <td data-label="Type">Oral</td>
+            </tr>
+            <tr data-date="2026-12-16">
+              <td data-label="Date">Mer. 16 déc.</td>
+              <td data-label="Horaire">11h – 14h</td>
+              <td data-label="Matière"><strong>Management des systèmes d'information</strong></td>
+              <td data-label="Type">Oral</td>
+            </tr>
+            <tr data-date="2026-12-17" class="hors-site">
+              <td data-label="Date">Jeu. 17 déc.</td>
+              <td data-label="Horaire">8h – 10h <span class="discret">(10h40)</span></td>
+              <td data-label="Matière"><strong>Comptabilité <span class="badge">Exos pratiques</span></strong> <span class="discret">Mme S. · 2h</span>
+                <span class="obs">Arriver 15-20 min avant (vérif. du plan comptable). Calculatrice + plan comptable. Salle précise par mail.</span></td>
+              <td data-label="Type">Écrit</td>
+            </tr>
+            <tr data-date="2026-12-17">
+              <td data-label="Date">Jeu. 17 déc.</td>
+              <td data-label="Horaire">14h – 20h <span class="discret">(selon groupe)</span></td>
+              <td data-label="Matière"><strong>Informatique de gestion</strong> <span class="discret">2 × 15 min</span>
+                <span class="obs">Par groupe (planning ENT) : B 14h–15h30 · A 15h30–17h · C 17h–18h30 · D 18h30–20h.</span></td>
+              <td data-label="Type">Moodle</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="legende"><span class="badge">Exos pratiques</span> révision en dehors du site, pas de banque de questions.</p>
+
+        <details class="consignes">
+          <summary>Consignes d'examen</summary>
+          <ul>
+            <li>Les horaires ci-dessus font foi, même si l'ENT indique autre chose.</li>
+            <li>Arriver au plus tard 15 min avant ; attendre l'autorisation pour entrer.</li>
+            <li>Carte d'étudiant obligatoire à l'émargement.</li>
+            <li>Sac, portable et objets connectés déposés en bas de l'amphi avant d'émarger.</li>
+            <li>S'installer uniquement aux places avec copies, sans les déplacer.</li>
+            <li>Ne rien écrire sur le brouillon avant le début de l'épreuve.</li>
+            <li>Numéroter les copies (1/2, 2/2…), remplir l'identité en haut à droite et plier le coin d'anonymat.</li>
+          </ul>
+        </details>
+      </section>
+    </section>
+
+    <!-- Vue : choix du nombre de questions -->
+    <section id="vue-config" hidden>
+      <a href="#" class="lien-retour">← Cours</a>
+      <h2 id="config-titre" class="titre-cours"></h2>
+      <p id="config-desc" class="discret"></p>
+      <p id="config-total" class="discret"></p>
+      <h3 class="titre-section">Nombre de questions</h3>
+      <div id="choix-nombre" class="grille-nombres"></div>
+    </section>
+  </main>
+
+  <script src="js/commun.js"></script>
+  <script src="js/accueil.js"></script>
+</body>
+</html>

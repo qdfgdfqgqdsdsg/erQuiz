@@ -1,0 +1,2612 @@
+{
+ "titre": "GRH (Mme L.) : intro GRH, GEPP, formation professionnelle et RSE",
+ "questions": [
+  {
+   "question": "Dans la citation d'ouverture de Michel Authier, d'où vient le mot « management » ?",
+   "choix": [
+    "De « mandater », c'est-à-dire déléguer des responsabilités à des managers",
+    "De « manœuvrer », c'est-à-dire diriger des équipes avec autorité et discipline",
+    "De « ménager », c'est-à-dire soigner une richesse humaine précieuse",
+    "De « mesurer », c'est-à-dire évaluer la performance de chaque collaborateur"
+   ],
+   "reponse": 2,
+   "explication": "Citation du cours : « Management vient de ménager, c'est-à-dire soigner une richesse humaine précieuse ». Le « soigner » renvoie au care."
+  },
+  {
+   "question": "Que désigne la notion de care dans le cours ?",
+   "choix": [
+    "Un dispositif de protection sociale financé par l'employeur pour couvrir la santé des salariés",
+    "Une méthode d'évaluation de la performance fondée sur des indicateurs de bien-être",
+    "Un outil de contrôle du climat social utilisé par la direction des ressources humaines",
+    "Tout ce que nous faisons pour maintenir, perpétuer et réparer notre « monde » afin d'y vivre aussi bien que possible (sollicitude et/ou soin)"
+   ],
+   "reponse": 3,
+   "explication": "Paperman et Laugier (2005) : se soucier des autres, par l'attitude (sollicitude) et/ou la pratique (soin)."
+  },
+  {
+   "question": "Quelle est la définition simple de la GRH dans le cours ?",
+   "choix": [
+    "L'ensemble des procédures administratives liées à l'embauche et à la paie des salariés",
+    "Le management et la gestion des femmes et des hommes au travail dans les organisations",
+    "La fonction chargée de réduire les coûts de main-d'œuvre de l'entreprise",
+    "La discipline qui étudie uniquement les relations entre l'employeur et les syndicats"
+   ],
+   "reponse": 1,
+   "explication": "Chaque mot est à questionner : manager, gérer ? femmes et hommes ? travail ? organisations ?"
+  },
+  {
+   "question": "Quelle est la définition académique de la GRH de Brabet (1993) ?",
+   "choix": [
+    "Une approche économique qui mesure la valeur des compétences des salariés sur le marché de l'emploi",
+    "Une fonction de support chargée d'appliquer le droit du travail et de produire les bulletins de paie",
+    "Une discipline des sciences sociales qui crée et mobilise des savoirs utiles aux acteurs pour comprendre, négocier et résoudre les problèmes liés à la régulation du travail dans les organisations",
+    "Un ensemble de techniques de gestion visant à maximiser la productivité individuelle des salariés dans l'entreprise"
+   ],
+   "reponse": 2,
+   "explication": "Définition de Brabet (1993) : discipline des sciences sociales, savoirs utiles aux acteurs, régulation du travail."
+  },
+  {
+   "question": "Que désigne le capital humain selon Becker (1975) ?",
+   "choix": [
+    "Les relations de confiance et de partenariat tissées entre l'entreprise et ses partenaires",
+    "Les compétences que l'individu maîtrise",
+    "L'ensemble des actifs financiers détenus par les salariés actionnaires de l'entreprise",
+    "La culture d'entreprise, les routines et les apprentissages collectifs de l'organisation"
+   ],
+   "reponse": 1,
+   "explication": "Les deux autres propositions correspondent au capital relationnel et au capital organisationnel."
+  },
+  {
+   "question": "Parmi ces éléments, lesquels relèvent du capital organisationnel ?",
+   "choix": [
+    "Les relations de confiance et de partenariat",
+    "Les compétences individuelles de chaque salarié",
+    "Les routines et les apprentissages",
+    "Les compétences collectives",
+    "La culture d'entreprise"
+   ],
+   "reponse": [
+    "Les routines et les apprentissages",
+    "Les compétences collectives",
+    "La culture d'entreprise"
+   ],
+   "explication": "Le capital organisationnel regroupe compétences collectives, culture, routines, apprentissages. Les relations de confiance relèvent du capital relationnel, les compétences individuelles du capital humain."
+  },
+  {
+   "question": "Dans le modèle d'Ulrich (1999), quels sont les deux axes qui structurent les 4 rôles de la DRH ?",
+   "choix": [
+    "Stratégique ↔ opérationnel et interne ↔ externe",
+    "Administratif ↔ juridique et entreprise ↔ salariés",
+    "Court terme ↔ long terme et individuel ↔ collectif",
+    "Futur ↔ quotidien et processus ↔ hommes"
+   ],
+   "reponse": 3,
+   "explication": "Ouvrage : Human Resource Champions. Les croisements donnent 4 rôles."
+  },
+  {
+   "question": "Dans le modèle d'Ulrich à 4 rôles, quel rôle consiste à « prévoir, aligner, mesurer » ?",
+   "choix": [
+    "Expert administratif",
+    "Strategic Partner",
+    "Human Partner",
+    "Business Partner"
+   ],
+   "reponse": 1,
+   "explication": "Strategic Partner = futur × processus (direction stratégique). Business Partner = futur × hommes. Human Partner = quotidien × hommes. Expert administratif = quotidien × processus."
+  },
+  {
+   "question": "Quel rôle d'Ulrich consiste à « manager les talents, coacher les managers, transformer l'organisation » ?",
+   "choix": [
+    "Strategic Partner",
+    "Human Partner",
+    "Business Partner",
+    "Expert administratif"
+   ],
+   "reponse": 2,
+   "explication": "Business Partner = direction opérationnelle, croisement futur × hommes."
+  },
+  {
+   "question": "Quel rôle d'Ulrich consiste à « écouter, dialoguer, engager » ?",
+   "choix": [
+    "Business Partner",
+    "Expert administratif",
+    "Strategic Partner",
+    "Human Partner"
+   ],
+   "reponse": 3,
+   "explication": "Human Partner = direction des relations humaines, croisement quotidien × hommes."
+  },
+  {
+   "question": "Quel rôle d'Ulrich consiste à « administrer, sécuriser, garantir » ?",
+   "choix": [
+    "Strategic Partner",
+    "Expert administratif",
+    "Human Partner",
+    "Business Partner"
+   ],
+   "reponse": 1,
+   "explication": "Expert administratif = direction fonctionnelle, croisement quotidien × processus."
+  },
+  {
+   "question": "Parmi ces rôles, lesquels font partie des 5 rôles actuels de la DRH dans le cours ?",
+   "choix": [
+    "Développeur de capital humain",
+    "Négociateur commercial",
+    "Leader",
+    "Avocat des salariés",
+    "Expert fonctionnel",
+    "Contrôleur de gestion sociale"
+   ],
+   "reponse": [
+    "Développeur de capital humain",
+    "Leader",
+    "Avocat des salariés",
+    "Expert fonctionnel"
+   ],
+   "explication": "Les 5 rôles : expert fonctionnel, développeur de capital humain, avocat des salariés, partenaire stratégique + agent de changement, leader."
+  },
+  {
+   "question": "Comment le Human Partner a-t-il évolué dans le modèle à 5 rôles ?",
+   "choix": [
+    "Il a fusionné avec l'expert administratif pour former le seul rôle d'expert fonctionnel",
+    "Il est devenu un rôle de contrôle exercé directement par les managers de proximité",
+    "Il a disparu au profit du seul rôle de leader dans l'organisation",
+    "Il s'est éclaté en deux rôles : développeur de capital humain et avocat des salariés"
+   ],
+   "reponse": 3,
+   "explication": "Les rôles 2 et 3 viennent de l'éclatement du Human Partner."
+  },
+  {
+   "question": "Que deviennent le Strategic Partner et l'agent de changement dans les 5 rôles actuels ?",
+   "choix": [
+    "Ils sont séparés entre la direction générale et la direction financière",
+    "Ils sont délégués aux managers de proximité et aux représentants du personnel",
+    "Les deux rôles se confondent de plus en plus : le DRH stratège participe aussi aux transformations",
+    "Ils sont remplacés par le seul rôle d'expert fonctionnel"
+   ],
+   "reponse": 2,
+   "explication": "Rôle 4 : partenaire stratégique + agent de changement."
+  },
+  {
+   "question": "Que fait le rôle de leader, ajouté dans le modèle actuel ?",
+   "choix": [
+    "Remplacer les managers de proximité dans l'animation quotidienne et le suivi des équipes",
+    "Assurer à lui seul la gestion administrative et la paie des salariés de l'entreprise",
+    "Négocier les accords collectifs avec les organisations syndicales de l'entreprise",
+    "Apporter du leadership dans l'organisation pour atteindre les objectifs futurs"
+   ],
+   "reponse": 3,
+   "explication": "Le leader est le 5e rôle ajouté."
+  },
+  {
+   "question": "Quelles activités relèvent du bloc « Développement » des 4 blocs d'activité de la DRH ?",
+   "choix": [
+    "Gestion des carrières, haut potentiels et dirigeants",
+    "Mobilité",
+    "Formation",
+    "Gestion des temps et des absences",
+    "Paie",
+    "Recrutement"
+   ],
+   "reponse": [
+    "Gestion des carrières, haut potentiels et dirigeants",
+    "Mobilité",
+    "Formation",
+    "Recrutement"
+   ],
+   "explication": "Développement : gestion des carrières, haut potentiels et dirigeants, formation, mobilité, recrutement. La paie et les absences relèvent de la gestion administrative."
+  },
+  {
+   "question": "Dans quel bloc d'activité de la DRH classe-t-on la gestion prévisionnelle des emplois et des compétences ?",
+   "choix": [
+    "Gestion prospective",
+    "Développement",
+    "Organisation et pilotage",
+    "Gestion administrative"
+   ],
+   "reponse": 0,
+   "explication": "Gestion prospective : stratégie RH, GPEC, politique de rémunération."
+  },
+  {
+   "question": "Dans quel bloc d'activité de la DRH classe-t-on le pilotage de la masse salariale et la gestion des arbitrages ?",
+   "choix": [
+    "Gestion administrative",
+    "Développement",
+    "Organisation et pilotage",
+    "Gestion prospective"
+   ],
+   "reponse": 2,
+   "explication": "Organisation et pilotage : organisation RH, référentiels RH, pilotage de la masse salariale et de la performance RH, arbitrages."
+  },
+  {
+   "question": "Quelle période Aline Scouarnec associe-t-elle au passage de « la fonction personnel » à « la fonction RH » ?",
+   "choix": [
+    "2000-2010",
+    "1916-1947",
+    "1947-1960",
+    "1975-2000"
+   ],
+   "reponse": 3,
+   "explication": "1916-1947 prémisses, 1947-1960 extension, 1961-1975 stabilisation, 1975-2000 fonction RH, 2000-2010 recentrage sur la personne, 2010 « managing people », 2020 éclatement."
+  },
+  {
+   "question": "Que dit le cours de la fonction RH en 2020 ?",
+   "choix": [
+    "Elle s'éclate",
+    "Elle se recentre sur la personne",
+    "Elle se stabilise",
+    "Elle devient « managing people »"
+   ],
+   "reponse": 0,
+   "explication": "Dernière étape des mutations de la fonction RH décrites par Scouarnec."
+  },
+  {
+   "question": "Parmi ces enjeux, lesquels figurent dans les 7 enjeux incontournables de 2026 du cours ?",
+   "choix": [
+    "Suppression des entretiens individuels",
+    "Sécurité des données et éthique de l'IA",
+    "Fidélisation par l'équilibre et la culture",
+    "Accélération de l'upskilling et de la formation",
+    "Retour généralisé au travail sur site",
+    "Renforcement de l'écoute collaborateur"
+   ],
+   "reponse": [
+    "Sécurité des données et éthique de l'IA",
+    "Fidélisation par l'équilibre et la culture",
+    "Accélération de l'upskilling et de la formation",
+    "Renforcement de l'écoute collaborateur"
+   ],
+   "explication": "Les 7 enjeux : paie et coûts, IA de recrutement ciblé, retard numérique, fidélisation, upskilling, sécurité des données et éthique de l'IA, écoute collaborateur."
+  },
+  {
+   "question": "Qu'est-ce que l'upskilling ?",
+   "choix": [
+    "Développer des compétences étendues pour effectuer des tâches hors de son champ habituel",
+    "Anticiper l'obsolescence des compétences par l'apprentissage en continu",
+    "Appauvrir un métier à cause de l'automatisation ou de nouvelles technologies",
+    "Recruter des candidats sans toutes les compétences du poste et les former ensuite"
+   ],
+   "reponse": 1,
+   "explication": "Les trois autres propositions sont respectivement le reskilling, le cross-skilling et le deskilling."
+  },
+  {
+   "question": "Qu'est-ce que le reskilling ?",
+   "choix": [
+    "Développer des compétences étendues pour effectuer des tâches hors de son champ habituel",
+    "Recruter des candidats sans toutes les compétences du poste et leur donner la formation nécessaire",
+    "Anticiper l'obsolescence des compétences par l'apprentissage en continu des salariés",
+    "Appauvrir un métier à cause de l'automatisation ou de nouvelles technologies"
+   ],
+   "reponse": 1,
+   "explication": "Reskilling : former pour combler l'écart de compétences à l'embauche."
+  },
+  {
+   "question": "Qu'est-ce que le deskilling ?",
+   "choix": [
+    "La formation de candidats recrutés sans toutes les compétences requises par le poste",
+    "L'élargissement des compétences pour réaliser des tâches hors de son périmètre habituel",
+    "Un apprentissage en continu pour éviter l'obsolescence des compétences des salariés",
+    "L'appauvrissement d'un métier causé par l'automatisation ou de nouvelles technologies"
+   ],
+   "reponse": 3,
+   "explication": "Deskilling = perte de richesse d'un métier."
+  },
+  {
+   "question": "Qu'est-ce que le cross-skilling ?",
+   "choix": [
+    "Développer des compétences étendues pour effectuer des tâches hors de son champ habituel",
+    "Appauvrir un métier à cause de l'automatisation ou de nouvelles technologies, avec perte de savoir-faire",
+    "Anticiper l'obsolescence des compétences par l'apprentissage en continu",
+    "Recruter des candidats sans toutes les compétences du poste et leur donner la formation nécessaire"
+   ],
+   "reponse": 0,
+   "explication": "Cross-skilling = élargir son champ d'action (polyvalence)."
+  },
+  {
+   "question": "Comment le livre vert de la Commission européenne (2001) définit-il la RSE ?",
+   "choix": [
+    "L'intégration volontaire de préoccupations sociales et environnementales aux activités et aux relations avec les parties prenantes",
+    "L'obligation légale pour toute entreprise de publier chaque année un rapport social détaillé",
+    "L'ensemble des actions caritatives financées par les actionnaires de l'entreprise sur leurs bénéfices",
+    "Une démarche de certification imposée par l'État aux entreprises cotées en bourse"
+   ],
+   "reponse": 0,
+   "explication": "Le caractère volontaire est central dans cette définition."
+  },
+  {
+   "question": "Parmi ces questions centrales, lesquelles figurent dans l'ISO 26000 ?",
+   "choix": [
+    "Loyauté des pratiques",
+    "Rémunération des actionnaires",
+    "Droits de l'homme",
+    "Relations et conditions de travail",
+    "Stratégie commerciale à l'export",
+    "Gouvernance"
+   ],
+   "reponse": [
+    "Loyauté des pratiques",
+    "Droits de l'homme",
+    "Relations et conditions de travail",
+    "Gouvernance"
+   ],
+   "explication": "7 questions centrales : gouvernance, droits de l'homme, relations et conditions de travail, environnement, loyauté des pratiques, consommateurs, communautés et développement local."
+  },
+  {
+   "question": "Combien de questions centrales compte l'ISO 26000 ?",
+   "choix": [
+    "9",
+    "3",
+    "5",
+    "7"
+   ],
+   "reponse": 3,
+   "explication": "La RSE s'articule autour de 7 questions centrales."
+  },
+  {
+   "question": "Que fait la GRH verte ?",
+   "choix": [
+    "Elle intègre le développement durable aux politiques RH pour réduire l'empreinte écologique et favoriser le bien-être des salariés",
+    "Elle se limite au recrutement de salariés issus de filières écologiques ou environnementales",
+    "Elle remplace les entretiens individuels par des outils numériques moins consommateurs de papier",
+    "Elle réserve les avantages sociaux aux salariés qui utilisent des transports non polluants"
+   ],
+   "reponse": 0,
+   "explication": "Définition du cours, avec 6 aspects (recrutement et mobilité durable, formation, conditions de travail éco-responsables, avantages sociaux verts, QVT et environnement, engagement et motivation)."
+  },
+  {
+   "question": "Parmi ces exemples, lesquels relèvent de la GRH verte ?",
+   "choix": [
+    "Un projet RSE qui renforce le sentiment d'utilité",
+    "Une hausse des déplacements en avion pour les rendez-vous clients",
+    "Un vélo de fonction ou une cantine bio",
+    "Un télétravail ou un covoiturage encouragé pour limiter les déplacements",
+    "Une sensibilisation des salariés aux enjeux environnementaux",
+    "Un recrutement exclusivement national sans critère de distance"
+   ],
+   "reponse": [
+    "Un projet RSE qui renforce le sentiment d'utilité",
+    "Un vélo de fonction ou une cantine bio",
+    "Un télétravail ou un covoiturage encouragé pour limiter les déplacements",
+    "Une sensibilisation des salariés aux enjeux environnementaux"
+   ],
+   "explication": "Voir les 6 aspects : recrutement et mobilité durable, formation, conditions de travail éco-responsables, avantages sociaux verts, QVT et environnement, engagement."
+  },
+  {
+   "question": "Que s'est-il passé avec l'ANI du 9 décembre 2020 sur la santé au travail ?",
+   "choix": [
+    "L'entretien professionnel est devenu obligatoire tous les 4 ans",
+    "La QVT est devenue la QVCT, qualité de vie et des conditions de travail",
+    "Le CHSCT a été rétabli comme instance autonome",
+    "La QVCT a été supprimée au profit de la seule prévention des risques professionnels"
+   ],
+   "reponse": 1,
+   "explication": "L'ANI de 2020 a fait évoluer la QVT en QVCT."
+  },
+  {
+   "question": "Parmi ces sujets, lesquels font partie des 6 sujets de la QVCT (ANACT) ?",
+   "choix": [
+    "Compétences et parcours professionnels",
+    "Politique de dividendes de l'entreprise",
+    "Choix des fournisseurs stratégiques",
+    "Égalité au travail",
+    "Organisation, contenu et réalisation du travail",
+    "Santé au travail et prévention"
+   ],
+   "reponse": [
+    "Compétences et parcours professionnels",
+    "Égalité au travail",
+    "Organisation, contenu et réalisation du travail",
+    "Santé au travail et prévention"
+   ],
+   "explication": "6 sujets : organisation du travail, projet d'entreprise et management, égalité, dialogue professionnel et social, compétences et parcours, santé et prévention."
+  },
+  {
+   "question": "Que dit l'OCDE sur l'impact de l'IA sur les métiers d'ici 2030 ?",
+   "choix": [
+    "50 à 70 % des métiers seront transformés",
+    "Seuls les métiers de bureau seront concernés par la transformation",
+    "Moins de 10 % des métiers seront touchés",
+    "La majorité des métiers disparaîtront sans être remplacés"
+   ],
+   "reponse": 0,
+   "explication": "Chiffre cité dans le cours pour introduire l'IA et la RH. Il s'agit d'une transformation, pas d'une disparition."
+  },
+  {
+   "question": "À quels niveaux l'IA générative touche-t-elle les RH selon le cours ?",
+   "choix": [
+    "Acculturer tous les collaborateurs aux nouvelles technologies",
+    "Transformer les métiers RH eux-mêmes",
+    "Supprimer toute obligation de dialogue social",
+    "Accompagner les équipes dans la transformation",
+    "Remplacer entièrement la DRH par des agents conversationnels"
+   ],
+   "reponse": [
+    "Acculturer tous les collaborateurs aux nouvelles technologies",
+    "Transformer les métiers RH eux-mêmes",
+    "Accompagner les équipes dans la transformation"
+   ],
+   "explication": "Trois niveaux : accompagner, transformer les métiers RH, acculturer."
+  },
+  {
+   "question": "Parmi ces tâches, lesquelles l'IA peut-elle appuyer en RH selon le cours ?",
+   "choix": [
+    "La gestion de conflits entre collaborateurs",
+    "Les contrôles de cohérence de la paie",
+    "Le tri de CV et la rédaction d'offres d'emploi",
+    "La création de contenus de formation",
+    "L'écoute et le soutien des salariés en difficulté",
+    "L'analyse des campagnes d'entretiens annuels et professionnels"
+   ],
+   "reponse": [
+    "Les contrôles de cohérence de la paie",
+    "Le tri de CV et la rédaction d'offres d'emploi",
+    "La création de contenus de formation",
+    "L'analyse des campagnes d'entretiens annuels et professionnels"
+   ],
+   "explication": "Ce qui ne sera pas délégué : intelligence émotionnelle, écoute, soutien, gestion de conflits."
+  },
+  {
+   "question": "Qu'illustre l'exemple de Ford qui réembauche 350 ingénieurs (actualité 2026) ?",
+   "choix": [
+    "Les limites de l'IA",
+    "La transparence des salaires",
+    "L'emploi des seniors",
+    "Les coûts cachés du télétravail"
+   ],
+   "reponse": 0,
+   "explication": "Dans l'actualité RH 2026 vue en cours : limites de l'IA (Ford), transparence des salaires, santé mentale, RH coach, seniors."
+  },
+  {
+   "question": "Quelle tendance de l'actualité RH est associée à Microsoft France en 2023 ?",
+   "choix": [
+    "La rupture conventionnelle collective (RCC)",
+    "La proposition de valeur employeur, au-delà du seul salaire",
+    "La suppression de jours fériés, débattue en entreprise",
+    "Le quiet quitting, observé chez les jeunes salariés"
+   ],
+   "reponse": 0,
+   "explication": "2023 : loud quitting, RH et transition écologique, RCC (Microsoft France), tendances du recrutement."
+  },
+  {
+   "question": "Comment la GEPP est-elle définie dans le cours ?",
+   "choix": [
+    "Un bilan annuel des formations suivies par les salariés au cours de l'exercice",
+    "Un outil de recrutement qui compare les candidats externes aux fiches de poste",
+    "Une démarche proactive des RH qui anticipe l'évolution des métiers, des compétences et de l'organisation",
+    "Une procédure de licenciement économique qui encadre les suppressions de postes dans l'entreprise"
+   ],
+   "reponse": 2,
+   "explication": "La GEPP est une approche évolutive de la GPEC, qui remet au centre le parcours professionnel."
+  },
+  {
+   "question": "Quelle différence principale entre la GPEC et la GEPP ?",
+   "choix": [
+    "La GEPP se limite à la formation professionnelle et exclut la mobilité",
+    "La GEPP supprime toute négociation avec les partenaires sociaux",
+    "La GEPP remet au centre le parcours professionnel du salarié, là où la GPEC restait une gestion prévisionnelle",
+    "La GEPP ne concerne que les entreprises de plus de 300 salariés, la GPEC toutes les entreprises"
+   ],
+   "reponse": 2,
+   "explication": "Ordonnances Macron 2017 : on passe d'une simple gestion prévisionnelle à une gestion dynamique, plus humaine et centrée sur l'individu."
+  },
+  {
+   "question": "Quel article du code du travail impose à l'employeur l'adaptation des salariés à leur poste et le maintien de leur employabilité ?",
+   "choix": [
+    "L'article L6315-1",
+    "L'article L6353-1",
+    "L'article L6321-1",
+    "L'article L6111-1"
+   ],
+   "reponse": 2,
+   "explication": "L6111-1 = formation professionnelle (but). L6315-1 = EPP (5 thématiques). L6353-1 = attestation de fin de formation."
+  },
+  {
+   "question": "Quel est le caractère de la GEPP pour l'employeur ?",
+   "choix": [
+    "Une obligation légale, mais aussi un outil RSE et de sécurisation des parcours",
+    "Une obligation réservée aux seules entreprises cotées",
+    "Une démarche facultative réservée aux groupes internationaux",
+    "Une simple recommandation sans portée juridique"
+   ],
+   "reponse": 0,
+   "explication": "La GEPP est à la fois obligation légale, outil de développement durable et de sécurisation des parcours de tous les salariés."
+  },
+  {
+   "question": "Pourquoi la GEPP est-elle qualifiée de démarche participative ?",
+   "choix": [
+    "Elle est décidée par la direction puis communiquée aux salariés par simple affichage",
+    "Elle est réservée aux représentants du personnel qui négocient sans la direction de l'entreprise",
+    "Elle est confiée au seul service RH qui consulte ensuite les managers de proximité",
+    "Elle implique toute la ligne hiérarchique et renforce la construction d'une identité commune"
+   ],
+   "reponse": 3,
+   "explication": "L'enjeu est de mettre les compétences au cœur du management (Dietrich, 2015)."
+  },
+  {
+   "question": "Parmi ces axes, lesquels sont des axes de la GEPP selon les notes de cours ?",
+   "choix": [
+    "Fidéliser les collaborateurs",
+    "Améliorer la performance de l'entreprise tout en dialoguant",
+    "La sécurité de l'emploi",
+    "Limiter le recours à la formation continue",
+    "Lutter contre le chômage",
+    "Réduire la masse salariale à court terme"
+   ],
+   "reponse": [
+    "Fidéliser les collaborateurs",
+    "Améliorer la performance de l'entreprise tout en dialoguant",
+    "La sécurité de l'emploi",
+    "Lutter contre le chômage"
+   ],
+   "explication": "Axes : sécurité de l'emploi, fidélisation, lutte contre le chômage, performance de l'entreprise avec dialogue."
+  },
+  {
+   "question": "Que prévoit la loi de cohésion sociale du 18 janvier 2005 (loi Borloo) ?",
+   "choix": [
+    "Une négociation tous les trois ans sur la GPEC dans les entreprises de 300 salariés et plus",
+    "Une négociation chaque année pour toutes les entreprises de plus de 50 salariés, avec le CSE",
+    "La création du compte personnel de formation alimenté en euros",
+    "La fusion des instances représentatives du personnel dans le seul CSE"
+   ],
+   "reponse": 0,
+   "explication": "Elle s'impose aussi aux groupes de dimension communautaire de plus de 1000 salariés en Europe et 150 en France."
+  },
+  {
+   "question": "Quel est le seuil de la loi Borloo pour les groupes de dimension communautaire ?",
+   "choix": [
+    "Plus de 1000 salariés en Europe et 150 salariés en France",
+    "Plus de 300 salariés en Europe et 50 salariés en France, au total",
+    "Plus de 1000 salariés en France et 150 salariés en Europe, au total",
+    "Plus de 150 salariés en Europe et 1000 salariés en France, au total"
+   ],
+   "reponse": 0,
+   "explication": "Les entreprises sont soumises à partir de 300 salariés."
+  },
+  {
+   "question": "Qu'a apporté la loi Rebsamen (2015) en matière de consultations ?",
+   "choix": [
+    "La disparition de la négociation sur la GPEC",
+    "L'obligation d'un entretien professionnel tous les 4 ans",
+    "La création du compte personnel d'activité",
+    "Le regroupement des 17 consultations obligatoires du CSE en 3 grands blocs"
+   ],
+   "reponse": 3,
+   "explication": "3 blocs : orientations stratégiques (dont GPEC), situation économique et financière, politique sociale, conditions de travail et emploi."
+  },
+  {
+   "question": "Quelle réforme transforme la GPEC en GEPP ?",
+   "choix": [
+    "La loi Delors de 1971",
+    "La loi Rebsamen de 2015",
+    "La loi pour la liberté de choisir son avenir professionnel de 2018",
+    "Les ordonnances Macron de 2017"
+   ],
+   "reponse": 3,
+   "explication": "La GPEC devient la GEPP en 2017."
+  },
+  {
+   "question": "Parmi ces sujets, lesquels sont obligatoirement discutés dans la négociation GPEC (loi Borloo) ?",
+   "choix": [
+    "Les perspectives de recours aux différents contrats de travail",
+    "La politique de dividendes versés aux actionnaires",
+    "La mise en place d'un dispositif de GPEC et les mesures d'accompagnement (formation, VAE, bilan de compétences)",
+    "Le choix du siège social de l'entreprise",
+    "L'information des entreprises sous-traitantes sur les orientations stratégiques ayant un effet sur leurs métiers",
+    "Les conditions de la mobilité professionnelle ou géographique interne"
+   ],
+   "reponse": [
+    "Les perspectives de recours aux différents contrats de travail",
+    "La mise en place d'un dispositif de GPEC et les mesures d'accompagnement (formation, VAE, bilan de compétences)",
+    "L'information des entreprises sous-traitantes sur les orientations stratégiques ayant un effet sur leurs métiers",
+    "Les conditions de la mobilité professionnelle ou géographique interne"
+   ],
+   "explication": "Autre sujet : les grandes orientations à trois ans de la formation et les objectifs du plan de formation."
+  },
+  {
+   "question": "Quelles négociations sont annuelles selon la loi Rebsamen ?",
+   "choix": [
+    "Égalité professionnelle entre les femmes et les hommes et qualité de vie au travail",
+    "La gestion des emplois et des parcours professionnels",
+    "La formation professionnelle",
+    "Rémunération, temps de travail, partage de la valeur ajoutée"
+   ],
+   "reponse": [
+    "Égalité professionnelle entre les femmes et les hommes et qualité de vie au travail",
+    "Rémunération, temps de travail, partage de la valeur ajoutée"
+   ],
+   "explication": "La GEPP est triennale : tous les 3 ans."
+  },
+  {
+   "question": "Quelle est la périodicité de la négociation sur la GEPP ?",
+   "choix": [
+    "Tous les deux ans, comme l'entretien professionnel avant la réforme de 2025",
+    "Tous les trois ans, la fréquence ne pouvant excéder 3 ans selon la loi Rebsamen",
+    "Tous les ans, en même temps que la négociation sur les salaires de l'entreprise",
+    "Tous les cinq ans, comme l'état des lieux récapitulatif du parcours du salarié"
+   ],
+   "reponse": 1,
+   "explication": "Le cours précise que la loi n'impose pas une réunion dédiée : chaque entreprise établit son rythme."
+  },
+  {
+   "question": "Que change la GEPP (Macron, 2017) pour la formation professionnelle dans les thèmes obligatoires ?",
+   "choix": [
+    "Elle devient le seul thème obligatoire de la négociation",
+    "Elle disparaît des thèmes obligatoires au profit de la formation en continu et de la notion de parcours professionnel",
+    "Elle est supprimée sans être remplacée",
+    "Elle est transférée aux branches professionnelles qui négocient à la place de l'entreprise"
+   ],
+   "reponse": 1,
+   "explication": "L'idée : renforcer le devoir d'employabilité (y compris externe) de l'employeur."
+  },
+  {
+   "question": "Que reconnaît la GEPP (2017) concernant la transition écologique ?",
+   "choix": [
+    "Qu'elle est un thème facultatif de la négociation",
+    "Qu'elle est un sujet réservé à la direction RSE",
+    "Qu'elle est une obligation de reporting extra-financier",
+    "Qu'elle est un facteur de changement systémique qui demande une adaptabilité renforcée"
+   ],
+   "reponse": 3,
+   "explication": "Voir aussi GEPP et contraintes énergétiques : trajets domicile-travail (loi d'orientation des mobilités de 2020)."
+  },
+  {
+   "question": "Dans la GEPP, qui est le « premier RH » ?",
+   "choix": [
+    "Le manager",
+    "Le salarié lui-même",
+    "Le dirigeant de l'entreprise",
+    "Le délégué syndical"
+   ],
+   "reponse": 0,
+   "explication": "Associer les managers est essentiel dans une démarche GEPP : les managers sont les premiers RH."
+  },
+  {
+   "question": "Que devient le CHSCT ?",
+   "choix": [
+    "Il disparaît comme entité autonome et est remplacé par le CSE",
+    "Il est maintenu comme instance autonome pour les entreprises de plus de 50 salariés",
+    "Il devient une commission facultative de la DRH, sans pouvoir de consultation",
+    "Il fusionne avec la direction RH et perd toute compétence en matière de santé"
+   ],
+   "reponse": 0,
+   "explication": "Le CSE (ordonnance du 22 septembre 2017) fusionne DP, CE et CHSCT."
+  },
+  {
+   "question": "Que se passe-t-il avec les RRH de proximité ?",
+   "choix": [
+    "Ils ont disparu avec la création du CSE",
+    "Ils sont désormais interdits par la loi",
+    "Leur présence tend à réapparaître en ce moment",
+    "Ils sont remplacés par des outils d'intelligence artificielle"
+   ],
+   "reponse": 2,
+   "explication": "Note de cours dans « Comment réaliser un accord GEPP »."
+  },
+  {
+   "question": "Que recouvre le volet collectif d'un dispositif de GEPP ?",
+   "choix": [
+    "Détecter en amont l'évolution des métiers, des emplois, des compétences et des effectifs, et anticiper les écarts entre besoins et ressources",
+    "Organiser les entretiens de parcours professionnel de tous les salariés selon un calendrier précis",
+    "Promouvoir le développement des capacités d'évolution et l'employabilité de chaque salarié dans son parcours professionnel",
+    "Négocier avec le CSE les écarts de rémunération entre les différentes catégories de salariés"
+   ],
+   "reponse": 0,
+   "explication": "La deuxième proposition correspond au volet individuel."
+  },
+  {
+   "question": "Que recouvre le volet individuel d'un dispositif de GEPP ?",
+   "choix": [
+    "Définir les moyens d'ajustement entre besoins et ressources en effectifs",
+    "Promouvoir de manière anticipée le développement des capacités d'évolution et de l'employabilité de chaque salarié",
+    "Détecter l'évolution des métiers et des effectifs à l'échelle de l'entreprise",
+    "Cartographier l'ensemble des métiers de l'entreprise"
+   ],
+   "reponse": 1,
+   "explication": "Le volet collectif est qualitatif et quantitatif, le volet individuel porte sur chaque parcours."
+  },
+  {
+   "question": "Comment se traite l'écart entre ressources actuelles et ressources souhaitables dans le schéma général de la GPEC ?",
+   "choix": [
+    "Par le recours exclusif à des contrats courts, adaptés aux besoins ponctuels de l'entreprise",
+    "Par la suppression des postes les moins rentables, sans passer par la formation",
+    "Par la formation et les recrutements, en tenant compte des retraites et des démissions",
+    "Par la seule formation des salariés en poste, sans recours au recrutement externe"
+   ],
+   "reponse": 2,
+   "explication": "Le schéma compare les ressources actuelles (emplois, effectifs, compétences) aux ressources souhaitables."
+  },
+  {
+   "question": "Quelle est la première étape du schéma directeur de la GEPP ?",
+   "choix": [
+    "Déployer les outils GEPP",
+    "Partager le diagnostic compétences",
+    "Définir le plan d'actions GEPP",
+    "Élaborer le dispositif et les outils"
+   ],
+   "reponse": 1,
+   "explication": "Ordre : 1. diagnostic compétences, 2. plan d'actions, 3. dispositif et outils, 4. déploiement."
+  },
+  {
+   "question": "Que comprend l'étape « Élaborer le dispositif et les outils appropriés » ?",
+   "choix": [
+    "La présentation des outils au management et aux salariés",
+    "L'analyse de l'environnement et la synthèse des points d'appui et de vigilance",
+    "L'identification des priorités et la validation du plan par la direction",
+    "Un cahier des charges de chaque outil, son élaboration, son test et sa validation par la direction"
+   ],
+   "reponse": 3,
+   "explication": "Étape 3 du schéma directeur. L'analyse correspond à l'étape 1, la présentation à l'étape 4, les priorités à l'étape 2."
+  },
+  {
+   "question": "Que comprend l'étape 1, « Partager le diagnostic compétences » ?",
+   "choix": [
+    "La validation du plan d'action par la direction",
+    "L'analyse de l'environnement, la prise de connaissance des outils et pratiques RH et la synthèse du diagnostic (points d'appui et points de vigilance)",
+    "La présentation des outils aux salariés et l'accompagnement opérationnel",
+    "L'élaboration des cahiers des charges et le test de chaque outil"
+   ],
+   "reponse": 1,
+   "explication": "Le diagnostic est partagé avec les acteurs de l'entreprise."
+  },
+  {
+   "question": "Quelles rubriques figurent dans le contenu d'un accord de GEPP ?",
+   "choix": [
+    "Métiers fragilisés à moyen terme",
+    "Impacts sur les emplois",
+    "Liste nominative des salariés concernés par un départ",
+    "Situation économique actuelle de la société",
+    "Perspectives de l'activité à moyen terme et stratégie",
+    "Barème des primes de fin d'année"
+   ],
+   "reponse": [
+    "Métiers fragilisés à moyen terme",
+    "Impacts sur les emplois",
+    "Situation économique actuelle de la société",
+    "Perspectives de l'activité à moyen terme et stratégie"
+   ],
+   "explication": "Quatre rubriques : situation économique, impacts sur les emplois, perspectives et stratégie, métiers fragilisés."
+  },
+  {
+   "question": "Parmi ces avantages, lesquels la GEPP apporte-t-elle à l'employeur ?",
+   "choix": [
+    "Éviter toute consultation du CSE",
+    "Limiter les risques psychosociaux, l'absentéisme et le turnover",
+    "Améliorer la QVCT",
+    "Développer la marque employeur",
+    "Diagnostiquer l'ensemble des métiers et compétences",
+    "Supprimer le besoin de dialogue social"
+   ],
+   "reponse": [
+    "Limiter les risques psychosociaux, l'absentéisme et le turnover",
+    "Améliorer la QVCT",
+    "Développer la marque employeur",
+    "Diagnostiquer l'ensemble des métiers et compétences"
+   ],
+   "explication": "La GEPP permet aussi de définir une stratégie de performance et de compétitivité."
+  },
+  {
+   "question": "Parmi ces bénéfices, lesquels la GEPP apporte-t-elle aux salariés ?",
+   "choix": [
+    "Une mobilité interne qui répond aux besoins de compétences",
+    "Un parcours professionnel durable dans l'organisation",
+    "Une garantie contractuelle de ne jamais changer de poste",
+    "Une meilleure employabilité et de meilleures perspectives d'évolution",
+    "Une augmentation de salaire automatique à chaque entretien"
+   ],
+   "reponse": [
+    "Une mobilité interne qui répond aux besoins de compétences",
+    "Un parcours professionnel durable dans l'organisation",
+    "Une meilleure employabilité et de meilleures perspectives d'évolution"
+   ],
+   "explication": "Le risque de chômage diminue fortement avec une meilleure employabilité."
+  },
+  {
+   "question": "Quelle est la différence entre la cartographie des métiers et le répertoire des métiers et des compétences ?",
+   "choix": [
+    "La cartographie est un outil juridique de l'accord GEPP, le répertoire un outil budgétaire du CSE",
+    "La cartographie présente les métiers de demain, tandis que le répertoire recense les métiers disparus",
+    "La cartographie donne une vue visuelle des métiers existants, le répertoire les présente de façon développée (fiches)",
+    "La cartographie liste les salariés par métier, tandis que le répertoire liste les formations disponibles"
+   ],
+   "reponse": 2,
+   "explication": "La cartographie peut aussi présenter les passerelles entre métiers."
+  },
+  {
+   "question": "Quels sont les trois objectifs d'un observatoire des métiers ?",
+   "choix": [
+    "Mieux connaître les métiers",
+    "Fixer les salaires de chaque métier",
+    "Apprécier l'impact des changements technologiques ou organisationnels sur les compétences",
+    "Remplacer les entretiens annuels",
+    "Se doter d'une méthodologie et d'un langage commun"
+   ],
+   "reponse": [
+    "Mieux connaître les métiers",
+    "Apprécier l'impact des changements technologiques ou organisationnels sur les compétences",
+    "Se doter d'une méthodologie et d'un langage commun"
+   ],
+   "explication": "Un observatoire analyse les situations de travail réellement exercées et enrichit le répertoire."
+  },
+  {
+   "question": "Qu'est-ce que la prospective des métiers ?",
+   "choix": [
+    "Un inventaire des métiers existants dans l'entreprise à une date donnée, sous forme de fiches",
+    "Une démarche d'anticipation des futurs possibles d'un métier (compétences, activités, responsabilités), co-construite par les acteurs",
+    "Une procédure d'évaluation des salariés sur leur poste actuel, réalisée une fois par an",
+    "Une analyse des départs en retraite prévus dans l'entreprise sur les cinq prochaines années"
+   ],
+   "reponse": 1,
+   "explication": "La prospective décrit le métier aujourd'hui et demain via une fiche métier « dynamique »."
+  },
+  {
+   "question": "Parmi ces métiers, lesquels sont cités comme métiers émergents en GRH ?",
+   "choix": [
+    "Gestionnaire de paie manuelle",
+    "Opérateur de saisie de congés",
+    "Data Analyst RH",
+    "Responsable développement des talents",
+    "Chief Happiness Officer",
+    "Data Privacy Officer"
+   ],
+   "reponse": [
+    "Data Analyst RH",
+    "Responsable développement des talents",
+    "Chief Happiness Officer",
+    "Data Privacy Officer"
+   ],
+   "explication": "Autres exemples : marketing RH, responsable diversité, DRH 4.0."
+  },
+  {
+   "question": "Dans la typologie de Dietrich et Parlier (2007), quelle problématique de gestion correspond aux métiers spécifiques / avantages distinctifs ?",
+   "choix": [
+    "À pérenniser, à transmettre",
+    "À externaliser rapidement",
+    "À identifier, développer, capter",
+    "À suivre de près, faire évoluer, reconvertir"
+   ],
+   "reponse": 0,
+   "explication": "Compétences clés, savoir-faire spécifiques → à pérenniser, à transmettre."
+  },
+  {
+   "question": "Dans la typologie de Dietrich et Parlier, comment sont qualifiées les compétences des métiers émergents ?",
+   "choix": [
+    "Banalisées et interchangeables, à suivre de près",
+    "Obsolètes, à abandonner progressivement",
+    "Rares dans l'entreprise et sur le marché, à identifier, développer, capter",
+    "Clés et spécifiques, à pérenniser et à transmettre"
+   ],
+   "reponse": 2,
+   "explication": "Les compétences banalisées et interchangeables correspondent aux métiers sensibles, menacés."
+  },
+  {
+   "question": "Quelle problématique de gestion correspond aux métiers sensibles, menacés dans la typologie de Dietrich et Parlier ?",
+   "choix": [
+    "À identifier, développer, capter",
+    "À pérenniser, à transmettre",
+    "À maintenir sans investissement de formation",
+    "À suivre de près, faire évoluer, reconvertir"
+   ],
+   "reponse": 3,
+   "explication": "Ces métiers ont des compétences banalisées et interchangeables."
+  },
+  {
+   "question": "Que montre l'exemple de l'accord Solocal ?",
+   "choix": [
+    "Un plan de départs volontaires négocié avec les syndicats pour réduire les effectifs",
+    "Un classement des emplois en stables, émergents, en évolution, en décroissance ou en croissance",
+    "Un accord de télétravail généralisé à l'ensemble des salariés du groupe",
+    "Un modèle de rupture conventionnelle collective négocié avec les organisations syndicales"
+   ],
+   "reponse": 1,
+   "explication": "Objectif : anticiper les dispositifs collectifs et individuels (plan de formation, mobilité, projets professionnels)."
+  },
+  {
+   "question": "Parmi ces formes, lesquelles sont des formes de mobilité citées dans le cours ?",
+   "choix": [
+    "Disciplinaire",
+    "Ascensionnelle",
+    "Externe",
+    "Interne",
+    "Latérale ou transversale",
+    "Géographique"
+   ],
+   "reponse": [
+    "Ascensionnelle",
+    "Externe",
+    "Interne",
+    "Latérale ou transversale",
+    "Géographique"
+   ],
+   "explication": "La mobilité latérale/transversale se fait sans changement de niveau hiérarchique."
+  },
+  {
+   "question": "Qu'est-ce que la MVES ?",
+   "choix": [
+    "La mobilité imposée par l'employeur lors d'une restructuration de l'organisation",
+    "Un détachement obligatoire dans une filiale étrangère du groupe pour deux ans",
+    "Un congé sabbatique financé par le CPF pour réaliser un projet personnel",
+    "La mobilité volontaire externe sécurisée : une activité dans une autre entreprise avec retour possible, sans rupture du contrat"
+   ],
+   "reponse": 3,
+   "explication": "Uniquement à l'initiative du salarié (jamais imposée), pour les salariés avec 24 mois d'ancienneté."
+  },
+  {
+   "question": "Quelle condition d'ancienneté pour bénéficier de la MVES ?",
+   "choix": [
+    "6 mois",
+    "24 mois",
+    "12 mois",
+    "36 mois"
+   ],
+   "reponse": 1,
+   "explication": "La MVES n'est jamais imposée et ne rompt pas le contrat de travail. Acteurs : RH, manager, salarié."
+  },
+  {
+   "question": "Qu'est-ce que la revue de personnel (exemple de La Poste) ?",
+   "choix": [
+    "Un audit externe des comptes sociaux de l'entreprise réalisé tous les six mois",
+    "Un entretien individuel annuel d'évaluation de chaque salarié réalisé par son manager",
+    "Un processus continu avec un bilan tous les 6 mois, pour organiser les mobilités avec une vision prospective des ressources",
+    "Une procédure de consultation du CSE sur le plan de développement des compétences"
+   ],
+   "reponse": 2,
+   "explication": "Enjeux : informations fiables sur les sureffectifs, vivier sur les fonctions clés, actions de développement."
+  },
+  {
+   "question": "À quoi sert le dispositif Transco ?",
+   "choix": [
+    "Permettre un détachement de salariés dans une entreprise étrangère du même groupe",
+    "Financer des départs anticipés à la retraite pour les salariés seniors en fin de carrière",
+    "Protéger les salariés dont l'emploi est fragilisé par une formation certifiante vers un métier porteur du bassin d'emploi",
+    "Aider les entreprises à recruter des apprentis grâce à des aides financières majorées"
+   ],
+   "reponse": 2,
+   "explication": "Transitions collectives, créé en janvier 2021."
+  },
+  {
+   "question": "Que doit faire une entreprise de plus de 300 salariés pour recourir à Transco ?",
+   "choix": [
+    "Conclure un accord de branche étendu avec les organisations professionnelles",
+    "Établir la liste des emplois fragilisés dans le cadre d'un accord GEPP",
+    "Déposer une demande d'agrément auprès de France compétences avant toute démarche",
+    "Informer simplement le CSE sans consigner la liste des emplois fragilisés"
+   ],
+   "reponse": 1,
+   "explication": "Moins de 300 salariés : l'accord peut se limiter à la formalisation de la liste. PME : une simple décision de l'employeur après information-consultation du CSE."
+  },
+  {
+   "question": "Comment une PME peut-elle lister ses emplois fragilisés pour Transco ?",
+   "choix": [
+    "Par une décision de l'OPCO",
+    "Par un accord de branche étendu",
+    "Par une simple décision de l'employeur, après information-consultation du CSE s'il existe",
+    "Par un accord GEPP obligatoire avec les organisations syndicales"
+   ],
+   "reponse": 2,
+   "explication": "Allègement pour les petites structures."
+  },
+  {
+   "question": "Qu'est-ce que le contrat psychologique avec l'employeur dans les notes de cours ?",
+   "choix": [
+    "Un accord collectif sur le télétravail",
+    "Une clause du contrat de travail précisant les objectifs du salarié",
+    "Un engagement de non-concurrence signé à l'embauche",
+    "La projection des attentes qu'un employé renvoie vers l'employeur, en dehors de tout contrat écrit"
+   ],
+   "reponse": 3,
+   "explication": "Conséquence : attention à ne pas trop mentir sur un CV et pendant les entretiens, sous peine de rupture du contrat psychologique."
+  },
+  {
+   "question": "Depuis quand la formation continue est-elle une obligation légale en France, et par quelle loi ?",
+   "choix": [
+    "Depuis 1971, par la loi Delors",
+    "Depuis 2018, par la loi pour la liberté de choisir son avenir professionnel",
+    "Depuis 2004, par la loi sur la formation tout au long de la vie",
+    "Depuis 1984, par la loi Rigout"
+   ],
+   "reponse": 0,
+   "explication": "Loi Delors du 16 juillet 1971 : entrée de la formation professionnelle dans le droit du travail."
+  },
+  {
+   "question": "Que dit l'article L6111-1 du code du travail sur la formation professionnelle ?",
+   "choix": [
+    "Elle oblige l'employeur à former chaque salarié au moins une fois par an dans l'entreprise",
+    "Elle impose le financement de la formation par la seule branche professionnelle de l'entreprise",
+    "Elle permet à chacun d'acquérir et d'actualiser ses compétences et de progresser d'au moins un niveau de qualification",
+    "Elle réserve l'accès à la formation aux salariés en CDI qui ont deux ans d'ancienneté"
+   ],
+   "reponse": 2,
+   "explication": "C'est un élément déterminant de sécurisation des parcours professionnels et de promotion des salariés."
+  },
+  {
+   "question": "Que dit le cours des disparités d'accès à la formation ?",
+   "choix": [
+    "Elle profite en priorité aux salariés les moins diplômés, qui y accèdent plus souvent que les autres",
+    "Elle est également répartie entre toutes les catégories de salariés, quel que soit leur niveau",
+    "Elle est quasi inexistante chez les salariés qualifiés, qui se forment peu en cours de carrière",
+    "Elle devrait être une « deuxième chance » pour les moins qualifiés mais profite surtout aux mieux préparés"
+   ],
+   "reponse": 3,
+   "explication": "Le cours cite l'effet des diplômes sur l'accès à la formation."
+  },
+  {
+   "question": "Qu'est-ce qu'une formation diplômante ?",
+   "choix": [
+    "Une formation obligatoire pour l'exercice d'un métier réglementé",
+    "Une formation qui débouche sur un diplôme d'État reconnu (BP, CAP, Bac, BTS, Licence, Master…)",
+    "Une formation de perfectionnement reconnue par les seules branches",
+    "Une formation de courte durée qui se termine par une simple attestation de stage"
+   ],
+   "reponse": 1,
+   "explication": "Le diplôme facilite l'évaluation du niveau par un recruteur."
+  },
+  {
+   "question": "Qu'est-ce qu'une formation qualifiante ?",
+   "choix": [
+    "Un cursus court qui se solde par une certification reconnue par les branches professionnelles",
+    "La première formation obtenue au terme d'un cycle d'études ininterrompu après le baccalauréat",
+    "Une formation à visée professionnelle immédiate, ni certifiante ni diplômante, validée par une attestation de stage",
+    "Une formation qui débouche sur un diplôme d'État reconnu, comme un BTS ou une licence"
+   ],
+   "reponse": 2,
+   "explication": "Elle vise à apprendre, se perfectionner, accroître ses compétences."
+  },
+  {
+   "question": "Qu'est-ce qu'une formation certifiante ?",
+   "choix": [
+    "Une formation sans reconnaissance officielle, validée par une attestation de stage",
+    "Un cursus court à visée professionnelle qui se solde par une certification reconnue par les branches, avec des compétences sur un métier précis",
+    "Une formation initiale suivie sans interruption après le baccalauréat",
+    "Une formation qui conduit à un diplôme d'État"
+   ],
+   "reponse": 1,
+   "explication": "Exemples : titres professionnels (RNCP) et CQP (spécifiques à une branche)."
+  },
+  {
+   "question": "Quelle est la différence entre un titre professionnel et un CQP ?",
+   "choix": [
+    "Le titre professionnel est délivré par le ministère de l'emploi et enregistré au RNCP, le CQP est spécifique à une branche et reconnu par les entreprises du secteur",
+    "Le CQP est un titre national, le titre professionnel est propre à une entreprise",
+    "Le titre professionnel est propre à une branche, le CQP est délivré par le ministère de l'emploi",
+    "Les deux sont des diplômes d'État délivrés par l'éducation nationale"
+   ],
+   "reponse": 0,
+   "explication": "Deux exemples de certifications du cours."
+  },
+  {
+   "question": "Par quoi le plan de développement des compétences remplace-t-il le plan de formation, et depuis quand ?",
+   "choix": [
+    "Il le remplace depuis 2022 et s'adresse uniquement aux demandeurs d'emploi",
+    "Il le remplace depuis 2014 et finance exclusivement le compte personnel de formation",
+    "Il le remplace depuis le 1er janvier 2019 et permet des formations à l'initiative de l'employeur",
+    "Il le remplace depuis 1971 et couvre uniquement les formations demandées par les salariés eux-mêmes"
+   ],
+   "reponse": 2,
+   "explication": "Par opposition aux formations suivies à l'initiative du salarié grâce au CPF."
+  },
+  {
+   "question": "Associe chaque loi à ce qu'elle a apporté. Lesquelles de ces associations sont exactes ?",
+   "choix": [
+    "Loi de 2004 : création du DIF et du contrat de professionnalisation",
+    "Loi Rigout (1984) : création du congé individuel de formation (CIF)",
+    "Loi de mars 2014 : le CPF remplace le DIF, création du CEP et de l'entretien professionnel",
+    "Loi de 2018 : création du DIF",
+    "Loi Delors (1971) : création du CPF"
+   ],
+   "reponse": [
+    "Loi de 2004 : création du DIF et du contrat de professionnalisation",
+    "Loi Rigout (1984) : création du congé individuel de formation (CIF)",
+    "Loi de mars 2014 : le CPF remplace le DIF, création du CEP et de l'entretien professionnel"
+   ],
+   "explication": "Loi de 2018 : CPF alimenté en euros, nouveaux opérateurs, nouveau régime de contribution."
+  },
+  {
+   "question": "Que prévoit la loi du 4 mai 2004 sur le DIF ?",
+   "choix": [
+    "40 heures par an, non cumulables",
+    "20 heures par an, cumulables sur 6 ans",
+    "24 heures par an, cumulables sur 3 ans",
+    "500 euros par an, plafonnés à 5000 euros"
+   ],
+   "reponse": 1,
+   "explication": "La loi de 2004 consacre le droit à la formation tout au long de la vie."
+  },
+  {
+   "question": "Quelle réforme de 1993 a modifié le financement de la formation ?",
+   "choix": [
+    "Les OPCA sont transformés en OPCO et la collecte confiée à l'URSSAF",
+    "La collecte est confiée à l'URSSAF et à la MSA pour toutes les entreprises",
+    "Les fonds d'assurance formation deviennent des OPCA",
+    "Les entreprises sont dispensées de contribuer à la formation de leurs salariés"
+   ],
+   "reponse": 2,
+   "explication": "Loi du 20 décembre 1993. Les OPCA seront remplacés par les OPCO en 2019."
+  },
+  {
+   "question": "Que prévoit la loi du 31 décembre 1991 ?",
+   "choix": [
+    "L'ouverture de la VAE à tous les actifs sans condition de durée",
+    "La suppression du plan de formation au profit du seul CPF",
+    "Un droit à la formation pour les titulaires d'un CDD",
+    "La création du congé individuel de formation pour les salariés en CDI"
+   ],
+   "reponse": 2,
+   "explication": "Elle précède la loi de 1993 sur le financement."
+  },
+  {
+   "question": "Que crée la loi pour la liberté de choisir son avenir professionnel (5 septembre 2018) ?",
+   "choix": [
+    "Le DIF avec un crédit de 20 heures par an, cumulables sur 6 ans maximum",
+    "Un CPF alimenté en euros, de nouveaux opérateurs et un nouveau régime de contribution",
+    "Le congé individuel de formation, financé par les fonds d'assurance formation",
+    "La disparition du CPF au profit du seul plan de développement des compétences"
+   ],
+   "reponse": 1,
+   "explication": "Elle précède le passage du CPF en euros au 1er janvier 2019."
+  },
+  {
+   "question": "Comment le CPF est-il alimenté depuis le 1er janvier 2019 ?",
+   "choix": [
+    "En heures : 20 heures par an, cumulables sur 6 ans",
+    "En euros : 1000 € par an sans plafond",
+    "En heures : 24 heures par an dans la limite de 120 heures",
+    "En euros : 500 € par an dans la limite de 5000 € pour les salariés au moins à mi-temps"
+   ],
+   "reponse": 3,
+   "explication": "Avec une majoration pour les salariés peu qualifiés."
+  },
+  {
+   "question": "Dans quel cas l'accord de l'employeur est-il nécessaire pour mobiliser le CPF ?",
+   "choix": [
+    "Dans tous les cas, quelle que soit la période de la formation et son financement",
+    "Jamais, le CPF étant un droit individuel absolu qui ne dépend pas de l'employeur",
+    "Uniquement pour les formations de plus de 100 heures suivies hors temps de travail",
+    "Quand la formation se déroule en tout ou partie sur le temps de travail"
+   ],
+   "reponse": 3,
+   "explication": "Hors temps de travail, pas besoin d'accord. Le titulaire du compte garde l'initiative."
+  },
+  {
+   "question": "Quels comptes le compte personnel d'activité (CPA) regroupe-t-il ?",
+   "choix": [
+    "Le compte d'engagement citoyen (CEC)",
+    "Le compte personnel de formation (CPF)",
+    "Le compte épargne temps (CET)",
+    "Le compte de transition professionnelle (CTP)",
+    "Le compte prévention pénibilité (C2P)"
+   ],
+   "reponse": [
+    "Le compte d'engagement citoyen (CEC)",
+    "Le compte personnel de formation (CPF)",
+    "Le compte prévention pénibilité (C2P)"
+   ],
+   "explication": "Le CPA est entré en vigueur en janvier 2017 (loi travail 2016)."
+  },
+  {
+   "question": "À quoi sert le compte prévention pénibilité (C2P) ?",
+   "choix": [
+    "Il permet de convertir des jours de congé non pris en épargne retraite",
+    "Il finance les arrêts maladie de longue durée des salariés exposés à des risques professionnels",
+    "Il recense les activités de bénévolat qui ouvrent droit à des heures de formation",
+    "Les actifs exposés à la pénibilité cumulent des points convertibles en formation, temps partiel ou retraite anticipée"
+   ],
+   "reponse": 3,
+   "explication": "La deuxième proposition correspond au compte d'engagement citoyen (CEC)."
+  },
+  {
+   "question": "Que recense le compte d'engagement citoyen (CEC) ?",
+   "choix": [
+    "Les heures de formation acquises chaque année par les salariés",
+    "Les points acquis par les salariés exposés à des facteurs de pénibilité",
+    "Les engagements de l'employeur en matière de RSE",
+    "Les activités de bénévolat ou de volontariat, dont certaines ouvrent un droit à la formation"
+   ],
+   "reponse": 3,
+   "explication": "Le CEC fait partie du CPA avec le CPF et le C2P."
+  },
+  {
+   "question": "Qu'est-ce que le conseil en évolution professionnelle (CEP) ?",
+   "choix": [
+    "Un entretien d'évaluation annuel réalisé par le manager et centré sur les objectifs de l'année écoulée",
+    "Un accompagnement gratuit et confidentiel pour faire le point sur sa situation, définir son projet, étudier sa faisabilité et le réaliser",
+    "Un congé de formation financé par l'OPCO et accordé après consultation du CSE",
+    "Un dispositif payant proposé par les organismes de formation privés et agréés par l'État"
+   ],
+   "reponse": 1,
+   "explication": "Prestataires : France Travail, Apec, Mission Locale, etc. Tout salarié peut en bénéficier."
+  },
+  {
+   "question": "Parmi ces prestataires, lesquels peuvent fournir le CEP ?",
+   "choix": [
+    "France Travail",
+    "Apec",
+    "Le conseil de prud'hommes",
+    "L'inspection du travail",
+    "Mission Locale"
+   ],
+   "reponse": [
+    "France Travail",
+    "Apec",
+    "Mission Locale"
+   ],
+   "explication": "Le CEP est gratuit et confidentiel."
+  },
+  {
+   "question": "Quelle loi a créé l'entretien de parcours professionnel (EPP) ?",
+   "choix": [
+    "La loi n° 2025-989 du 24 octobre 2025",
+    "La loi du 18 janvier 2005 de cohésion sociale",
+    "La loi du 5 mars 2014 sur la formation professionnelle",
+    "La loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel"
+   ],
+   "reponse": 0,
+   "explication": "La réforme est entrée en vigueur en octobre 2025, avec une date limite fixée au 1er octobre 2026 pour adapter les anciens accords collectifs."
+  },
+  {
+   "question": "Quelle est la périodicité de l'EPP ?",
+   "choix": [
+    "Chaque année, en même temps que l'entretien annuel d'évaluation de chaque salarié",
+    "À l'embauche, l'année suivante, puis tous les 4 ans",
+    "Tous les 6 ans, en même temps que l'état des lieux récapitulatif du parcours",
+    "Tous les 2 ans, comme avant la réforme, avec un état des lieux tous les 6 ans"
+   ],
+   "reponse": 1,
+   "explication": "Avant la réforme : information à l'embauche puis entretien tous les 2 ans."
+  },
+  {
+   "question": "Quelle est la périodicité de l'état des lieux récapitulatif avant et après la réforme ?",
+   "choix": [
+    "Tous les 2 ans avant, tous les 4 ans après",
+    "Tous les 4 ans avant, tous les 6 ans après",
+    "Tous les 6 ans avant, tous les 8 ans après",
+    "Tous les 8 ans avant, tous les 6 ans après"
+   ],
+   "reponse": 2,
+   "explication": "Même logique que la périodicité de l'entretien, passée de 2 à 4 ans."
+  },
+  {
+   "question": "Que prévoit l'EPP pour les salariés de mi-carrière ?",
+   "choix": [
+    "Un entretien facultatif à 50 ans, à la demande du salarié uniquement",
+    "Un entretien dans les 2 mois suivant la visite médicale de mi-carrière (année des 45 ans)",
+    "Un entretien obligatoire à 35 ans pour préparer la deuxième partie de carrière du salarié",
+    "Un bilan de compétences obligatoire réalisé dans l'année des 45 ans"
+   ],
+   "reponse": 1,
+   "explication": "Avant la réforme, ce n'était pas obligatoire pour toutes les entreprises."
+  },
+  {
+   "question": "Que prévoit l'EPP pour les salariés expérimentés ?",
+   "choix": [
+    "Un entretien à 65 ans consacré à la préparation du départ et à la transmission des savoirs",
+    "Un entretien dans les 2 années précédant le 60e anniversaire, centré sur le maintien dans l'emploi et la fin de carrière",
+    "Aucun entretien spécifique, ces salariés relevant de l'entretien annuel d'évaluation comme les autres",
+    "Un entretien à 55 ans consacré au calcul des droits à la retraite du salarié"
+   ],
+   "reponse": 1,
+   "explication": "Avant la réforme, ce n'était pas obligatoire pour toutes les entreprises."
+  },
+  {
+   "question": "Dans quel cas l'entretien est-il obligatoire après une absence selon l'EPP ?",
+   "choix": [
+    "Sauf si le salarié a déjà bénéficié d'un entretien dans les 12 mois précédant sa reprise",
+    "Uniquement après un congé maternité, mais pas après un arrêt maladie du salarié",
+    "Après toute absence de plus de 3 jours, quelle que soit la cause de l'absence du salarié",
+    "Uniquement après un arrêt de plus de 6 mois, et jamais après un congé parental d'éducation"
+   ],
+   "reponse": 0,
+   "explication": "Avant : obligatoire après certaines absences (congé maternité, etc.)."
+  },
+  {
+   "question": "Quelles sont les 5 thématiques obligatoires de l'EPP (article L6315-1) ?",
+   "choix": [
+    "Souhaits d'évolution",
+    "Compte personnel de formation",
+    "Évaluation des objectifs individuels",
+    "Besoins de formation",
+    "Situation et parcours professionnels",
+    "Compétences et emploi actuel"
+   ],
+   "reponse": [
+    "Souhaits d'évolution",
+    "Compte personnel de formation",
+    "Besoins de formation",
+    "Situation et parcours professionnels",
+    "Compétences et emploi actuel"
+   ],
+   "explication": "L'absence d'un bloc est un manquement sanctionnable. L'EPP ne porte pas sur l'évaluation du travail du salarié."
+  },
+  {
+   "question": "Quelle est la différence entre l'EPP et l'entretien annuel d'évaluation ?",
+   "choix": [
+    "Les deux entretiens sont identiques et peuvent être fusionnés sans précaution",
+    "L'EPP ne porte pas sur l'évaluation du travail : il est tourné vers l'avenir (compétences, parcours, formation, évolution)",
+    "L'EPP est réservé aux managers, l'entretien annuel à tous les salariés",
+    "L'EPP évalue la performance de l'année écoulée, l'entretien annuel prépare la formation"
+   ],
+   "reponse": 1,
+   "explication": "L'EPP reste distinct de l'entretien annuel d'évaluation."
+  },
+  {
+   "question": "Quelle sanction pour une entreprise de plus de 50 salariés qui ne respecte pas les obligations de l'EPP ?",
+   "choix": [
+    "Aucune sanction, l'entretien étant facultatif pour les entreprises de cette taille",
+    "La fermeture administrative de l'entreprise jusqu'à régularisation de la situation",
+    "Une amende de 500 € par salarié, versée à l'URSSAF, sans abondement correctif",
+    "Des sanctions financières, dont un abondement correctif de 3000 € par salarié"
+   ],
+   "reponse": 3,
+   "explication": "Le cours précise « 50 salariés et plus » pour les sanctions financières et « plus de 50 » pour l'abondement correctif."
+  },
+  {
+   "question": "Quel taux de contribution à la formation pour une entreprise de moins de 11 salariés ?",
+   "choix": [
+    "0,25 % de la masse salariale",
+    "0,55 % de la masse salariale",
+    "2 % de la masse salariale",
+    "1 % de la masse salariale"
+   ],
+   "reponse": 1,
+   "explication": "11 salariés et plus : 1 %. Employeurs de personnels intermittents du spectacle : 2 %."
+  },
+  {
+   "question": "Quel taux de contribution à la formation pour une entreprise de 11 salariés et plus ?",
+   "choix": [
+    "1 % de la masse salariale",
+    "1,6 % de la masse salariale",
+    "2 % de la masse salariale",
+    "0,55 % de la masse salariale"
+   ],
+   "reponse": 0,
+   "explication": "Taux de 0,55 % en dessous de 11 salariés."
+  },
+  {
+   "question": "Quel employeur est soumis à un taux de contribution de 2 % ?",
+   "choix": [
+    "Les employeurs de personnels intermittents du spectacle",
+    "Les entreprises de moins de 11 salariés",
+    "Les entreprises de plus de 250 salariés",
+    "Les associations de plus de 50 salariés"
+   ],
+   "reponse": 0,
+   "explication": "Les autres taux : 0,55 % (moins de 11 salariés), 1 % (11 et plus)."
+  },
+  {
+   "question": "Qui collecte les contributions à la formation depuis le 1er janvier 2022 ?",
+   "choix": [
+    "L'URSSAF (ou la MSA)",
+    "France compétences",
+    "Les branches professionnelles",
+    "Les OPCO"
+   ],
+   "reponse": 0,
+   "explication": "Les versements sont mutualisés, avec une partie pour France compétences et le reste pour les OPCO."
+  },
+  {
+   "question": "Qu'est-ce que France compétences ?",
+   "choix": [
+    "Un organisme de formation public agréé par l'État",
+    "Un opérateur qui finance directement les formations des salariés de chaque entreprise",
+    "Une branche professionnelle chargée de négocier les accords de formation",
+    "La seule instance de gouvernance nationale de la formation professionnelle et de l'apprentissage, créée le 1er janvier 2019"
+   ],
+   "reponse": 3,
+   "explication": "Sa gouvernance est quadripartite. Elle assure le financement, la régulation et l'amélioration du système, et finance aussi la formation des demandeurs d'emploi et le CEP."
+  },
+  {
+   "question": "Quel est le rôle des OPCO ?",
+   "choix": [
+    "Négocier les accords de GEPP entre l'employeur et les organisations syndicales de l'entreprise",
+    "Délivrer les certifications professionnelles enregistrées au RNCP à l'issue des formations",
+    "Collecter directement les contributions de formation auprès de toutes les entreprises du territoire",
+    "Financer l'apprentissage et la professionnalisation, appuyer les branches et accompagner les TPE et PME"
+   ],
+   "reponse": 3,
+   "explication": "Onze OPCO agréés au 1er avril 2019, ils remplacent les OPCA."
+  },
+  {
+   "question": "Quelles conditions d'ancienneté pour le projet de transition professionnelle (PTP) ?",
+   "choix": [
+    "12 mois d'ancienneté dans l'entreprise uniquement",
+    "24 mois d'ancienneté (consécutifs ou non), dont 12 mois dans l'entreprise",
+    "36 mois dont 24 dans l'entreprise",
+    "6 mois d'ancienneté consécutifs"
+   ],
+   "reponse": 1,
+   "explication": "Le PTP finance des projets de reconversion par une formation certifiante éligible au CPF."
+  },
+  {
+   "question": "Que peut faire l'employeur face à une demande de PTP ?",
+   "choix": [
+    "Le reporter jusqu'à 9 mois si le congé a des conséquences préjudiciables à la production",
+    "Le reporter sans limite de durée tant que le salarié reste en poste",
+    "Le refuser librement sans avoir à motiver sa décision auprès du salarié",
+    "Le reporter de 6 mois seulement, comme pour le bilan de compétences"
+   ],
+   "reponse": 0,
+   "explication": "Il consulte le CSE. Le contrat est suspendu, pas rompu. À l'issue : retour au poste ou à un poste équivalent."
+  },
+  {
+   "question": "Comment est financé le PTP ?",
+   "choix": [
+    "Par l'employeur seul, qui maintient la rémunération pendant toute la durée du congé",
+    "Par l'URSSAF directement, sur les fonds collectés auprès des entreprises",
+    "Par la région, au titre de sa compétence en matière de formation professionnelle",
+    "Par les CPIR (commissions paritaires interprofessionnelles régionales)"
+   ],
+   "reponse": 3,
+   "explication": "Le bilan de compétences peut aussi être pris en charge par l'OPCO ou les CPIR."
+  },
+  {
+   "question": "Quelle est la durée maximale du congé de bilan de compétences ?",
+   "choix": [
+    "48 heures",
+    "12 heures",
+    "72 heures",
+    "24 heures"
+   ],
+   "reponse": 3,
+   "explication": "Demande écrite 60 jours avant, réponse de l'employeur sous 30 jours, report possible jusqu'à 6 mois."
+  },
+  {
+   "question": "Quelles sont les trois phases d'un bilan de compétences ?",
+   "choix": [
+    "Déploiement",
+    "Investigation",
+    "Diagnostic",
+    "Préliminaire",
+    "Conclusion"
+   ],
+   "reponse": [
+    "Investigation",
+    "Préliminaire",
+    "Conclusion"
+   ],
+   "explication": "Il analyse les compétences acquises et les souhaits d'évolution pour développer le projet professionnel."
+  },
+  {
+   "question": "Qu'est-ce que la VAE ?",
+   "choix": [
+    "Un dispositif officiel qui transforme l'expérience (professionnelle, bénévole ou syndicale) en certification",
+    "Un examen national qui permet d'obtenir un diplôme sans justifier d'aucune expérience",
+    "Une formation en alternance financée par l'OPCO et suivie en entreprise",
+    "Un congé payé qui permet de suivre une formation diplômante à temps plein"
+   ],
+   "reponse": 0,
+   "explication": "Ce n'est pas une conversion automatique : le parcours dure de 6 à 12 mois."
+  },
+  {
+   "question": "Qu'a changé la réforme de la VAE de décembre 2022 (loi Marché du travail) ?",
+   "choix": [
+    "Elle a été supprimée pour les salariés en CDD",
+    "Elle est désormais réservée aux salariés ayant au moins 5 ans d'expérience",
+    "Elle est ouverte à tous sans condition de durée (3 ans exigés avant), avec des démarches allégées et un architecte-accompagnateur",
+    "Elle est devenue automatique après 3 ans d'ancienneté"
+   ],
+   "reponse": 2,
+   "explication": "Déploiement progressif depuis 2023."
+  },
+  {
+   "question": "Quelles expériences la VAE prend-elle en compte ?",
+   "choix": [
+    "Congés payés pris dans l'année",
+    "Mandat électoral local",
+    "Bénévolat ou volontariat",
+    "Activité salariée ou non",
+    "Responsabilités syndicales",
+    "Heures supplémentaires effectuées"
+   ],
+   "reponse": [
+    "Mandat électoral local",
+    "Bénévolat ou volontariat",
+    "Activité salariée ou non",
+    "Responsabilités syndicales"
+   ],
+   "explication": "Sont aussi pris en compte : sportifs de haut niveau, économie solidaire, périodes de formation ou de stage (POE, PMSMP)."
+  },
+  {
+   "question": "Quelle est la durée du congé VAE et le délai de réponse de l'employeur ?",
+   "choix": [
+    "12 heures, avec une demande 90 jours avant et une réponse en 60 jours",
+    "24 heures, avec une demande 60 jours avant et une réponse en 30 jours",
+    "24 heures, avec une demande 15 jours avant et une réponse en 7 jours",
+    "48 heures, avec une demande 30 jours avant et une réponse en 15 jours"
+   ],
+   "reponse": 1,
+   "explication": "Report possible jusqu'à 6 mois, un congé VAE espacé d'un an."
+  },
+  {
+   "question": "Quel est l'âge limite d'entrée en apprentissage après la réforme ?",
+   "choix": [
+    "25 ans révolus (29 avant)",
+    "30 ans révolus (25 avant)",
+    "29 ans révolus (25 avant)",
+    "35 ans révolus (29 avant)"
+   ],
+   "reponse": 2,
+   "explication": "Durée minimale du contrat réduite à 6 mois (1 an avant), entrée possible à tout moment de l'année."
+  },
+  {
+   "question": "Quelle somme l'entreprise verse-t-elle par contrat d'apprentissage pour un diplôme au moins Bac+3 ?",
+   "choix": [
+    "500 euros",
+    "3000 euros",
+    "750 euros",
+    "1000 euros"
+   ],
+   "reponse": 2,
+   "explication": "Contrats financés par l'OPCO, dépôt auprès de l'OPCO depuis le 1er janvier 2020."
+  },
+  {
+   "question": "Selon le cours, que représente le plan de développement des compétences pour l'employeur ?",
+   "choix": [
+    "Un document réservé aux salariés cadres et signé en début d'année avec leur manager",
+    "Un budget de formation fixé par la branche et imposé à toutes les entreprises du secteur",
+    "La liste des formations demandées par les salariés au titre de leur compte personnel de formation",
+    "Les actions de formation retenues par l'employeur, obligatoires ou nécessaires d'un côté, non obligatoires de l'autre"
+   ],
+   "reponse": 3,
+   "explication": "Il peut prévoir un bilan de compétences, une VAE ou la lutte contre l'illettrisme."
+  },
+  {
+   "question": "Qu'est-ce qu'un besoin en formation ?",
+   "choix": [
+    "Un écart de rémunération entre deux salariés qui occupent le même poste dans l'entreprise",
+    "Une demande de formation formulée par un salarié lors de son entretien annuel d'évaluation",
+    "Un écart entre les compétences existantes et celles nécessaires au développement de l'entreprise",
+    "Un manque de moyens financiers pour organiser les formations prévues dans l'année"
+   ],
+   "reponse": 2,
+   "explication": "Le but de la formation est de combler le manque une fois le besoin identifié."
+  },
+  {
+   "question": "Quels sont les trois éléments pour fixer les priorités du plan ?",
+   "choix": [
+    "Hiérarchiser les besoins en les classant par catégorie",
+    "Privilégier les actions liées à l'évolution d'une fonction, aux métiers et aux orientations stratégiques",
+    "Réorienter, voire refuser, des souhaits de formation de logique plus personnelle pour lesquels des dispositifs existent",
+    "Satisfaire toutes les demandes dans l'ordre d'arrivée",
+    "Choisir les formations les moins coûteuses"
+   ],
+   "reponse": [
+    "Hiérarchiser les besoins en les classant par catégorie",
+    "Privilégier les actions liées à l'évolution d'une fonction, aux métiers et aux orientations stratégiques",
+    "Réorienter, voire refuser, des souhaits de formation de logique plus personnelle pour lesquels des dispositifs existent"
+   ],
+   "explication": "Exemple de souhait personnel : un projet qui relève du CPF."
+  },
+  {
+   "question": "À quels moments recueillir les besoins en formation ?",
+   "choix": [
+    "Uniquement après la consultation du CSE",
+    "Au fur et à mesure des difficultés ou de nouveaux projets",
+    "Uniquement lors du recrutement",
+    "En fin d'année, avant la consultation du CSE sur le plan de l'année suivante",
+    "Lors des entretiens annuels ou professionnels, avant l'élaboration du plan"
+   ],
+   "reponse": [
+    "Au fur et à mesure des difficultés ou de nouveaux projets",
+    "En fin d'année, avant la consultation du CSE sur le plan de l'année suivante",
+    "Lors des entretiens annuels ou professionnels, avant l'élaboration du plan"
+   ],
+   "explication": "Moments privilégiés du cours."
+  },
+  {
+   "question": "Que doit faire l'employeur avant de mettre en œuvre son plan de développement des compétences ?",
+   "choix": [
+    "Obtenir l'accord de chaque salarié concerné",
+    "Déposer le plan auprès de France compétences",
+    "Consulter le CSE",
+    "Obtenir l'accord de l'OPCO"
+   ],
+   "reponse": 2,
+   "explication": "Contrainte légale. Le CSE est obligatoire dans les entreprises d'au moins 11 salariés."
+  },
+  {
+   "question": "À partir de quel effectif le CSE est-il obligatoire ?",
+   "choix": [
+    "11 salariés",
+    "20 salariés",
+    "5 salariés",
+    "50 salariés"
+   ],
+   "reponse": 0,
+   "explication": "Ordonnance du 22 septembre 2017 : le CSE fusionne DP, CE et CHSCT."
+  },
+  {
+   "question": "Que vaut l'accord de l'employeur pour une formation inscrite au plan de développement des compétences ?",
+   "choix": [
+    "Il est libre d'accepter ou non, mais en pratique il refuse rarement",
+    "Il peut refuser seulement si le CSE le demande",
+    "Il n'a pas à se prononcer",
+    "Il est tenu d'accepter dans tous les cas"
+   ],
+   "reponse": 0,
+   "explication": "Autres cas : CPF (accord sur le contenu et la période, hors temps de travail pas d'accord), PTP (tenu d'accepter si ancienneté suffisante)."
+  },
+  {
+   "question": "Quel est le nouveau nom de la Pro-A depuis le 1er janvier 2026 ?",
+   "choix": [
+    "La période de reconversion",
+    "Le congé de reconversion professionnelle",
+    "La mobilité volontaire sécurisée",
+    "Le contrat de transition"
+   ],
+   "reponse": 0,
+   "explication": "Pro-A = reconversion ou promotion par l'alternance. L'employeur peut refuser si le pourcentage de salariés absents est dépassé."
+  },
+  {
+   "question": "Quel est le statut de l'accord de l'employeur pour le congé de formation des conseillers prud'homaux ?",
+   "choix": [
+    "Il peut refuser librement",
+    "Il peut le reporter de 9 mois",
+    "Il peut refuser pour nécessité de service",
+    "Il est tenu d'accepter"
+   ],
+   "reponse": 3,
+   "explication": "Pour les représentants du personnel, il peut refuser pour nécessité de service ou d'effectifs."
+  },
+  {
+   "question": "Que dit la loi du 24 novembre 2009 sur l'évaluation de la formation ?",
+   "choix": [
+    "L'employeur doit mesurer le retour sur investissement de chaque formation suivie par ses salariés",
+    "Le CSE valide chaque évaluation de formation avant sa transmission à l'organisme financeur",
+    "Les organismes de formation sont dispensés d'évaluer les acquis des stagiaires",
+    "Tout dispensateur de formation remet au stagiaire une attestation (objectifs, nature, durée, résultats de l'évaluation des acquis)"
+   ],
+   "reponse": 3,
+   "explication": "Obligation légale à la charge du dispensateur de formation."
+  },
+  {
+   "question": "En quoi consiste l'évaluation d'une formation selon le cours ?",
+   "choix": [
+    "Formuler des conclusions et recommandations",
+    "Mesurer l'écart entre le résultat désiré et le résultat obtenu",
+    "Remplacer la consultation du CSE",
+    "Identifier les raisons de cet écart",
+    "Mesurer le retour sur investissement",
+    "Sanctionner les formateurs dont les résultats sont faibles"
+   ],
+   "reponse": [
+    "Formuler des conclusions et recommandations",
+    "Mesurer l'écart entre le résultat désiré et le résultat obtenu",
+    "Identifier les raisons de cet écart",
+    "Mesurer le retour sur investissement"
+   ],
+   "explication": "Intérêt : régulation et adaptation des actions, base pour les prochains plans."
+  },
+  {
+   "question": "Que mesure le niveau 1 de Kirkpatrick ?",
+   "choix": [
+    "La satisfaction immédiate (à chaud), par questionnaire ou baromètre, en fin de formation",
+    "L'acquisition de nouveaux savoirs, savoir-faire et savoir-être",
+    "L'application sur le terrain des nouveaux acquis",
+    "L'impact du changement sur la performance de l'entreprise"
+   ],
+   "reponse": 0,
+   "explication": "Par les participants, coût négligeable."
+  },
+  {
+   "question": "Que mesure le niveau 2 de Kirkpatrick ?",
+   "choix": [
+    "L'apprentissage : les nouveaux acquis (savoir, savoir-faire, savoir-être), vérifiés par tests, quiz ou jeux de rôles",
+    "La réaction immédiate des participants à la formation, mesurée par un questionnaire à chaud",
+    "La mise en œuvre des acquis sur le poste de travail, mesurée six mois plus tard",
+    "Le gain financier de la formation pour le service concerné, mesuré par une analyse chiffrée"
+   ],
+   "reponse": 0,
+   "explication": "Évalué par le formateur, fin de formation ou pendant, coût plus élevé si session spéciale."
+  },
+  {
+   "question": "Que mesure le niveau 3 de Kirkpatrick ?",
+   "choix": [
+    "Les connaissances acquises par les stagiaires, vérifiées par un test en fin de session",
+    "Le retour sur investissement de l'entreprise, mesuré par une analyse chiffrée globale",
+    "Le transfert : l'application des nouveaux acquis, environ 6 mois après la formation",
+    "La satisfaction immédiate des participants, recueillie à chaud en fin de formation"
+   ],
+   "reponse": 2,
+   "explication": "Formes : questionnaire, interview, suivi sur le terrain, tableau des compétences. Coût de faible à très élevé."
+  },
+  {
+   "question": "Que mesure le niveau 4 de Kirkpatrick ?",
+   "choix": [
+    "L'application des acquis par les participants sur le terrain, six mois après la formation",
+    "Le retour sur investissement : l'impact du changement, par une analyse chiffrée globale",
+    "L'apprentissage des savoir-faire par les stagiaires, mesuré en fin de formation par un test",
+    "La satisfaction immédiate des participants, mesurée à chaud en fin de formation"
+   ],
+   "reponse": 1,
+   "explication": "Plus-value, évaluée par la direction du service ou une société spécialisée, coût qui peut être très élevé."
+  },
+  {
+   "question": "Quelle est la piste de réflexion du cours sur l'évaluation de la formation ?",
+   "choix": [
+    "Supprimer le niveau 4 de Kirkpatrick",
+    "Passer du ROI au ROE",
+    "Passer du ROE au ROI",
+    "Évaluer uniquement la satisfaction"
+   ],
+   "reponse": 1,
+   "explication": "Article Focus RH à discuter en cours."
+  },
+  {
+   "question": "Cas Wooclap : Moika est une PME de 56 salariés avec une masse salariale de 4 000 000 € en 2022. À quel montant doit-elle contribuer à la formation professionnelle ?",
+   "choix": [
+    "4 000 € : 0,1 % de la masse salariale",
+    "80 000 € : 2 % de la masse salariale",
+    "40 000 € : 1 % de la masse salariale, collectés par l'URSSAF",
+    "22 000 € : 0,55 % de la masse salariale"
+   ],
+   "reponse": 2,
+   "explication": "Entreprise de 11 salariés et plus : 1 %. 1 % de 4 000 000 = 40 000."
+  },
+  {
+   "question": "Cas Wooclap : une entreprise de 1000 personnes consacre 2 % de sa masse salariale (25 millions), soit 500 000 €, à la formation. Le DG demande ce que cet investissement a rapporté. Que faites-vous ?",
+   "choix": [
+    "Proposer au DG de baisser le budget pour revenir au taux légal de 1 % de la masse salariale",
+    "Passer par l'évaluation de la formation, en particulier le niveau 4 (retour sur investissement), avec les trois autres niveaux",
+    "Se contenter des questionnaires de satisfaction à chaud, qui suffisent à justifier la dépense auprès du DG",
+    "Comparer le budget aux taux de contribution légaux de 0,55 % et de 1 % pour justifier le niveau de dépense"
+   ],
+   "reponse": 1,
+   "explication": "Le support ne donne pas de formule chiffrée. Analyse chiffrée globale par la direction du service concerné ou une société spécialisée."
+  },
+  {
+   "question": "Exam. Vous animez une journée d'atelier pour des chefs d'équipe terrain sceptiques sur l'apport de la RH. Par quoi commencez-vous ?",
+   "choix": [
+    "Par la présentation de l'organigramme de la DRH et de ses missions administratives",
+    "Par un exposé de 45 minutes sur les obligations légales de l'employeur en matière de formation",
+    "Par un message de la direction qui rappelle que tous les managers doivent appliquer les procédures RH",
+    "Par un diagnostic de leurs attentes et difficultés de terrain (turnover, absentéisme, charge), recueillies par un quiz ou un sondage en direct"
+   ],
+   "reponse": 3,
+   "explication": "Idée directrice : partir de leurs problèmes de terrain, montrer que la RH est un partenaire et non un service administratif. Les managers sont les premiers RH : on les associe, on ne les convainc pas par un discours."
+  },
+  {
+   "question": "Exam. Dans cette journée, quels contenus du cours mobilisez-vous pour montrer l'utilité de la RH aux chefs d'équipe ?",
+   "choix": [
+    "Les rôles de la DRH (modèle d'Ulrich) : business partner, human partner, développeur de capital humain, leader",
+    "Ce que l'IA peut faire et ce qui ne sera pas délégué : écoute, soutien, gestion de conflits",
+    "Une liste des sanctions disciplinaires applicables aux équipes",
+    "Les grands enjeux RH : IA (50 à 70 % des métiers transformés d'ici 2030), upskilling et reskilling",
+    "Des ateliers de cas concrets : GEPP et mobilité, analyse des besoins de formation, entretien de parcours en jeu de rôles",
+    "Un rappel détaillé des procédures de paie et de gestion administrative"
+   ],
+   "reponse": [
+    "Les rôles de la DRH (modèle d'Ulrich) : business partner, human partner, développeur de capital humain, leader",
+    "Ce que l'IA peut faire et ce qui ne sera pas délégué : écoute, soutien, gestion de conflits",
+    "Les grands enjeux RH : IA (50 à 70 % des métiers transformés d'ici 2030), upskilling et reskilling",
+    "Des ateliers de cas concrets : GEPP et mobilité, analyse des besoins de formation, entretien de parcours en jeu de rôles"
+   ],
+   "explication": "Le corrigé suit un déroulé en 7 temps : accueil et diagnostic, pourquoi changer, ce que fait la RH, ateliers, IA, plan d'action, évaluation."
+  },
+  {
+   "question": "Exam. À la fin de l'atelier pour chefs d'équipe, quelle conclusion de journée est la plus cohérente avec le cours ?",
+   "choix": [
+    "Un questionnaire de satisfaction suffit pour clore la journée et en mesurer l'efficacité",
+    "Un discours de conclusion de la DRH qui résume l'ensemble des arguments pour convaincre",
+    "Une signature collective d'une charte des bonnes pratiques RH que la direction fera appliquer ensuite",
+    "Chacun formule 2 ou 3 actions, avec un interlocuteur RH identifié et des indicateurs de suivi"
+   ],
+   "reponse": 3,
+   "explication": "Plan d'action et engagement en fin de journée. Les managers s'approprient la démarche."
+  },
+  {
+   "question": "Exam. Comment évaluer cette journée d'atelier ?",
+   "choix": [
+    "Un questionnaire à chaud, puis un suivi à 6 mois du transfert sur le terrain (niveaux 1 et 3 de Kirkpatrick)",
+    "Un calcul du retour sur investissement immédiat (niveau 4) dès le lendemain",
+    "Aucune évaluation n'est nécessaire pour une action de sensibilisation",
+    "Un test de connaissances en fin de journée uniquement (niveau 2)"
+   ],
+   "reponse": 0,
+   "explication": "Le niveau 3 (transfert) se mesure avec un délai d'environ 6 mois."
+  },
+  {
+   "question": "Exam. Un chef d'équipe dit : « La RH ne sert qu'à faire de l'administratif ». Quel argument est le plus pertinent ?",
+   "choix": [
+    "La RH est imposée par la loi, donc il faut l'accepter",
+    "La RH s'occupe des licenciements pour que les managers n'aient pas à le faire",
+    "La RH garantit que la paie et les contrats sont conformes, ce qui est son rôle principal",
+    "La RH est un partenaire qui coache les managers, anticipe les compétences (GEPP), forme les équipes et améliore la QVCT et la fidélisation"
+   ],
+   "reponse": 3,
+   "explication": "Dans le modèle d'Ulrich, l'expert administratif n'est qu'un des rôles. Business partner, human partner, développeur de capital humain et leader complètent la fonction."
+  },
+  {
+   "question": "Exam. Des dirigeants de PME de 250 à 350 salariés jugent la GEPP lourde, coûteuse et théorique. Quelle est la première étape de votre argumentation ?",
+   "choix": [
+    "Cadrer : la GEPP est une démarche proactive qui anticipe l'évolution des métiers et des compétences, et une obligation légale (L6321-1 : employabilité)",
+    "Annoncer qu'elle est obligatoire pour toutes les entreprises, ce qui met fin à la discussion",
+    "Proposer d'externaliser entièrement la démarche à un cabinet de conseil",
+    "Présenter un modèle d'accord signé par une grande entreprise comme exemple"
+   ],
+   "reponse": 0,
+   "explication": "Pour leur fourchette (250 à 350), certaines sont soumises à la négociation triennale (300 et plus), d'autres non : dans les deux cas, c'est un outil utile."
+  },
+  {
+   "question": "Exam. Comment relier la GEPP aux trois problèmes de ces PME (recrutement, compétences, turnover) ?",
+   "choix": [
+    "Turnover sur postes clés : sécuriser les parcours, fidéliser, limiter les risques psychosociaux et l'absentéisme, améliorer la QVCT",
+    "Recruter systématiquement à l'externe des profils déjà formés",
+    "Augmenter les salaires pour tous les postes clés sans autre démarche",
+    "Difficultés de recrutement : la mobilité interne répond à la pénurie de talents et les parcours visibles renforcent la marque employeur",
+    "Évolution des compétences : cartographie des métiers, observatoire et prospective, typologie des métiers, plan de développement des compétences"
+   ],
+   "reponse": [
+    "Turnover sur postes clés : sécuriser les parcours, fidéliser, limiter les risques psychosociaux et l'absentéisme, améliorer la QVCT",
+    "Difficultés de recrutement : la mobilité interne répond à la pénurie de talents et les parcours visibles renforcent la marque employeur",
+    "Évolution des compétences : cartographie des métiers, observatoire et prospective, typologie des métiers, plan de développement des compétences"
+   ],
+   "explication": "Chaque argument est relié à l'un de leurs trois problèmes."
+  },
+  {
+   "question": "Exam. Quels éléments de réponse permettent de lever l'objection « la GEPP est coûteuse » ?",
+   "choix": [
+    "Le coût du turnover et des recrutements ratés est un argument de comparaison",
+    "La GEPP est gratuite car elle ne nécessite aucune action de formation",
+    "La GEPP est entièrement financée par l'État sans aucun effort de l'entreprise",
+    "Les entreprises versent déjà la contribution formation",
+    "Les OPCO appuient les PME",
+    "Transco ou le CPF peuvent financer des reconversions"
+   ],
+   "reponse": [
+    "Le coût du turnover et des recrutements ratés est un argument de comparaison",
+    "Les entreprises versent déjà la contribution formation",
+    "Les OPCO appuient les PME",
+    "Transco ou le CPF peuvent financer des reconversions"
+   ],
+   "explication": "Transco est accessible aux PME sur simple décision de l'employeur listant les emplois fragilisés, après information du CSE."
+  },
+  {
+   "question": "Exam. Comment répondre à l'objection « la GEPP est trop lourde » ?",
+   "choix": [
+    "Proposer de limiter la GEPP à la seule formation des cadres",
+    "Proposer de déployer d'un coup tous les outils de la GEPP dans toute l'entreprise",
+    "Rappeler que la loi impose la GEPP et qu'il faut s'y conformer sans discuter",
+    "Montrer une démarche progressive en 4 étapes (diagnostic partagé, plan d'actions, outils, déploiement) qui peut commencer par les postes clés"
+   ],
+   "reponse": 3,
+   "explication": "Les 4 étapes du schéma directeur permettent de procéder par pilote."
+  },
+  {
+   "question": "Exam. Comment répondre à l'objection « la GEPP est trop théorique » ?",
+   "choix": [
+    "Expliquer l'histoire de la GPEC depuis 2005 pour montrer son ancienneté dans les entreprises",
+    "Présenter uniquement la typologie de Dietrich et Parlier comme cadre théorique de référence",
+    "Présenter des outils concrets (répertoire des métiers, entretiens de parcours, revues de personnel, MVES) et des exemples d'accords",
+    "Citer l'article L6321-1 et la loi Borloo comme preuve de l'utilité de la démarche"
+   ],
+   "reponse": 2,
+   "explication": "Les outils concrets répondent à l'objection de théorie."
+  },
+  {
+   "question": "Exam. Quelle proposition de conclusion est la plus adaptée pour clore la réunion avec les dirigeants de PME ?",
+   "choix": [
+    "Une étude de marché confiée à un cabinet externe pour évaluer la nécessité d'une GEPP",
+    "Un report de la décision à la prochaine négociation triennale",
+    "Un accord de GEPP global signé dès la première réunion pour toutes les PME du groupement",
+    "Un pilote sur 2 ou 3 métiers sensibles, avec les managers associés, le dialogue avec le CSE et des indicateurs de suivi"
+   ],
+   "reponse": 3,
+   "explication": "Conclusion du corrigé : la GEPP est un investissement qui sécurise l'emploi et la performance, pas un exercice théorique."
+  },
+  {
+   "question": "Exam. Un dirigeant de PME vous dit que les entretiens professionnels ne servent à rien. Quelle est la bonne attitude de départ ?",
+   "choix": [
+    "Lui présenter la réforme de l'EPP comme une obligation qui s'impose sans discussion",
+    "Écouter son objection pour comprendre pourquoi il pense cela (évaluation, sans suite, sans temps)",
+    "Lui proposer de supprimer l'entretien annuel d'évaluation à la place de l'entretien professionnel",
+    "Lui rappeler immédiatement les sanctions légales qu'il encourt en cas de non-respect"
+   ],
+   "reponse": 1,
+   "explication": "Idée directrice : écouter, puis montrer que l'entretien n'est pas une formalité mais un outil de gestion des compétences et de fidélisation."
+  },
+  {
+   "question": "Exam. Quelle distinction faut-il faire pour répondre à ce dirigeant ?",
+   "choix": [
+    "L'entretien professionnel sert à fixer les objectifs de l'année suivante et la prime variable",
+    "L'entretien professionnel et l'entretien annuel sont identiques et peuvent être regroupés sans risque",
+    "L'EPP ne porte pas sur l'évaluation du travail mais sur l'avenir : compétences, parcours, formation, évolution, CPF",
+    "L'entretien professionnel est réservé aux cadres et aux salariés identifiés à haut potentiel"
+   ],
+   "reponse": 2,
+   "explication": "L'EPP reste distinct de l'entretien annuel d'évaluation."
+  },
+  {
+   "question": "Exam. Quels arguments mobilisez-vous pour convaincre ce dirigeant de l'intérêt des entretiens professionnels ?",
+   "choix": [
+    "Ils permettent de revoir les salaires chaque année sans négociation",
+    "Anticipation : cela nourrit le volet individuel de la GEPP (employabilité, mobilité interne, compétences transférables)",
+    "Ils remplacent l'entretien annuel d'évaluation",
+    "Légal : c'est une obligation, avec abondement correctif de 3000 € par salarié en cas de carence (entreprises de plus de 50 salariés)",
+    "Opérationnel : moment idéal pour recueillir les besoins de formation et prioriser le plan de développement des compétences",
+    "Fidélisation : le salarié se projette, l'engagement augmente, le risque de départ diminue"
+   ],
+   "reponse": [
+    "Anticipation : cela nourrit le volet individuel de la GEPP (employabilité, mobilité interne, compétences transférables)",
+    "Légal : c'est une obligation, avec abondement correctif de 3000 € par salarié en cas de carence (entreprises de plus de 50 salariés)",
+    "Opérationnel : moment idéal pour recueillir les besoins de formation et prioriser le plan de développement des compétences",
+    "Fidélisation : le salarié se projette, l'engagement augmente, le risque de départ diminue"
+   ],
+   "explication": "Cinquième argument du corrigé : la réforme (l'EPP rythme le parcours : année après l'embauche, tous les 4 ans, mi-carrière, seniors, retour d'absence)."
+  },
+  {
+   "question": "Exam. Quelle méthode simple proposer à ce dirigeant pour que les entretiens deviennent utiles ?",
+   "choix": [
+    "Une trame d'entretien, la formation des managers, un calendrier et le suivi des suites données avec des indicateurs",
+    "Un questionnaire anonyme envoyé aux salariés pour remplacer les entretiens individuels",
+    "Un entretien unique tous les quatre ans, mené par un cabinet externe sans lien avec les managers",
+    "Un outil d'IA qui rédige automatiquement les comptes rendus sans échange avec le salarié"
+   ],
+   "reponse": 0,
+   "explication": "Conclusion du corrigé : bien mené, l'entretien professionnel coûte peu et sert la performance et la fidélisation."
+  },
+  {
+   "question": "Exam. Ce dirigeant ajoute : « Je n'ai que 40 salariés, les sanctions ne me concernent pas ». Que répondez-vous ?",
+   "choix": [
+    "Les sanctions s'appliquent dès 11 salariés avec le même montant d'abondement",
+    "Les sanctions financières visent les entreprises de plus de 50 salariés, mais l'entretien reste utile pour les besoins de formation",
+    "Les sanctions s'appliquent à toutes les entreprises sans exception, quel que soit leur effectif",
+    "Vous avez raison, l'EPP n'est obligatoire que dans les entreprises de plus de 50 salariés"
+   ],
+   "reponse": 1,
+   "explication": "Attention : ne pas confondre l'obligation de l'entretien (valable quel que soit l'effectif) et les sanctions financières du cours (50 salariés et plus)."
+  },
+  {
+   "question": "Exam. DRH d'une entreprise de 280 salariés, vous amorcez la GEPP. Comment cadrer juridiquement ?",
+   "choix": [
+    "Une négociation annuelle s'impose à toutes les entreprises de plus de 50 salariés",
+    "Elle est soumise à la négociation triennale car elle dépasse le seuil de 250 salariés",
+    "La GEPP est interdite en dessous de 300 salariés pour les entreprises qui n'ont pas de CSE",
+    "Elle est sous le seuil de 300 de la loi Borloo : pas d'obligation de négocier, mais elle reste tenue de veiller à l'employabilité"
+   ],
+   "reponse": 3,
+   "explication": "La démarche reste utile même sans obligation de négociation (L6321-1)."
+  },
+  {
+   "question": "Exam. Quelles sont les 4 étapes de la méthode à proposer au DRH de l'entreprise de 280 salariés ?",
+   "choix": [
+    "Déployer, avec présentation aux managers et aux salariés",
+    "Partager le diagnostic compétences avec les managers",
+    "Élaborer les outils (cartographie, répertoire, revues de personnel, entretiens de parcours)",
+    "Définir le plan d'actions et les priorités, validé par la direction",
+    "Imposer un plan de départs volontaires",
+    "Confier l'ensemble de la démarche à un prestataire externe"
+   ],
+   "reponse": [
+    "Déployer, avec présentation aux managers et aux salariés",
+    "Partager le diagnostic compétences avec les managers",
+    "Élaborer les outils (cartographie, répertoire, revues de personnel, entretiens de parcours)",
+    "Définir le plan d'actions et les priorités, validé par la direction"
+   ],
+   "explication": "Les 4 étapes du schéma directeur appliquées au cas."
+  },
+  {
+   "question": "Exam. Comment outiller les managers pour qu'ils portent la GEPP ?",
+   "choix": [
+    "Une formation des managers à la démarche",
+    "Une offre de formation",
+    "Des supports d'entretien",
+    "Un référentiel emploi et un dictionnaire de compétences",
+    "Un règlement intérieur renforcé",
+    "Des sanctions en cas de non-participation"
+   ],
+   "reponse": [
+    "Une formation des managers à la démarche",
+    "Une offre de formation",
+    "Des supports d'entretien",
+    "Un référentiel emploi et un dictionnaire de compétences"
+   ],
+   "explication": "Les managers sont les premiers RH."
+  },
+  {
+   "question": "Exam. Quels acteurs impliquer dans la démarche GEPP de l'entreprise de 280 salariés ?",
+   "choix": [
+    "Les managers",
+    "Uniquement les cadres dirigeants",
+    "Uniquement les syndicats de branche",
+    "Un RRH de proximité",
+    "La direction",
+    "Le CSE et les représentants du personnel"
+   ],
+   "reponse": [
+    "Les managers",
+    "Un RRH de proximité",
+    "La direction",
+    "Le CSE et les représentants du personnel"
+   ],
+   "explication": "La GEPP est participative : elle implique toute la ligne hiérarchique."
+  },
+  {
+   "question": "Exam. Quels arguments donner aux managers pour qu'ils s'impliquent dans la GEPP ?",
+   "choix": [
+    "Des compétences anticipées face à la digitalisation et à l'IA",
+    "Une dispense de tout entretien avec leurs équipes",
+    "Une mobilité interne qui répond à leurs besoins de recrutement",
+    "Moins de turnover et d'absentéisme dans leurs équipes",
+    "Une reconnaissance de leur rôle de premier RH",
+    "De meilleures conditions de travail et un dialogue avec leurs équipes (QVCT)"
+   ],
+   "reponse": [
+    "Des compétences anticipées face à la digitalisation et à l'IA",
+    "Une mobilité interne qui répond à leurs besoins de recrutement",
+    "Moins de turnover et d'absentéisme dans leurs équipes",
+    "Une reconnaissance de leur rôle de premier RH",
+    "De meilleures conditions de travail et un dialogue avec leurs équipes (QVCT)"
+   ],
+   "explication": "Il faut les rendre acteurs en partant de ce qui leur est utile."
+  },
+  {
+   "question": "Exam. Comment mesurer les résultats de la GEPP auprès des managers ?",
+   "choix": [
+    "Par des indicateurs de suivi : turnover, absentéisme, mobilités, formations",
+    "Par le montant de la masse salariale uniquement",
+    "Par le nombre d'accords signés",
+    "Par le nombre de salariés qui quittent l'entreprise"
+   ],
+   "reponse": 0,
+   "explication": "Les indicateurs montrent les résultats et soutiennent l'adhésion."
+  },
+  {
+   "question": "Mini-cas. Une entreprise de 120 salariés ne réalise aucun entretien de parcours depuis 6 ans. Que risque-t-elle ?",
+   "choix": [
+    "Une amende fixée par l'OPCO",
+    "La suspension du CPF des salariés",
+    "Rien, l'EPP étant facultatif en dessous de 250 salariés",
+    "Des sanctions financières, avec un abondement correctif de 3000 € par salarié"
+   ],
+   "reponse": 3,
+   "explication": "Le cours précise que cet abondement correctif est maintenu pour les entreprises de plus de 50 salariés (article R. 6323-3)."
+  },
+  {
+   "question": "Mini-cas. Un salarié de 44 ans va passer sa visite médicale de mi-carrière. Quelle suite prévoit l'EPP ?",
+   "choix": [
+    "Un entretien dans les 6 mois précédant son 50e anniversaire",
+    "Aucun entretien spécifique, le cycle de 4 ans s'applique seul",
+    "Un bilan de compétences obligatoire dans les 12 mois",
+    "Un entretien dans les 2 mois suivant la visite médicale de mi-carrière (année des 45 ans)"
+   ],
+   "reponse": 3,
+   "explication": "Visite médicale à l'année des 45 ans : l'EPP doit suivre dans les 2 mois."
+  },
+  {
+   "question": "Mini-cas. Une salariée revient de congé maternité. Elle a eu un entretien il y a 8 mois. L'employeur doit-il lui proposer un entretien ?",
+   "choix": [
+    "Oui, mais seulement après six mois de présence effective dans l'entreprise",
+    "Non, car elle a déjà bénéficié d'un entretien dans les 12 mois précédant sa reprise",
+    "Oui, l'entretien est obligatoire après toute absence longue, sans aucune exception possible",
+    "Non, l'EPP ne concerne pas les salariés qui reviennent d'un congé maternité"
+   ],
+   "reponse": 1,
+   "explication": "Après la réforme : obligatoire sauf si le salarié a déjà bénéficié d'un entretien dans les 12 mois précédant sa reprise."
+  },
+  {
+   "question": "Mini-cas. Un salarié souhaite changer de métier et demande un congé pour suivre une formation certifiante. Il a 30 mois d'ancienneté dont 8 dans l'entreprise. Peut-il bénéficier du PTP ?",
+   "choix": [
+    "Oui, 24 mois d'ancienneté suffisent",
+    "Non, car le PTP est réservé aux salariés de plus de 45 ans",
+    "Non : il justifie de 24 mois d'ancienneté mais pas de 12 mois dans l'entreprise",
+    "Oui, car il a plus de 24 mois d'ancienneté totale"
+   ],
+   "reponse": 2,
+   "explication": "PTP : 24 mois d'ancienneté (consécutifs ou non), dont 12 mois dans l'entreprise."
+  },
+  {
+   "question": "Mini-cas. Une PME de 80 salariés doit déterminer son taux de contribution à la formation. Quel est-il ?",
+   "choix": [
+    "1 % de la masse salariale",
+    "1,5 % de la masse salariale",
+    "2 % de la masse salariale",
+    "0,55 % de la masse salariale"
+   ],
+   "reponse": 0,
+   "explication": "11 salariés et plus : 1 %."
+  },
+  {
+   "question": "Mini-cas. Un salarié veut suivre une formation CPF en partie sur son temps de travail. Que doit-il faire ?",
+   "choix": [
+    "Obtenir l'accord de l'OPCO",
+    "Obtenir l'accord de l'employeur sur le contenu et sur la période demandée",
+    "Rien, le CPF est un droit absolu qui ne dépend pas de l'employeur",
+    "Obtenir l'avis du CSE"
+   ],
+   "reponse": 1,
+   "explication": "Hors temps de travail, pas besoin d'accord."
+  },
+  {
+   "question": "Mini-cas. Un employeur doit décider de l'accord pour un congé de formation d'un représentant du personnel. Quelle est sa marge de manœuvre ?",
+   "choix": [
+    "Il peut refuser pour nécessité de service ou d'effectifs (nombre de congés déjà accordés atteint)",
+    "Il est tenu d'accepter dans tous les cas, comme pour les conseillers prud'homaux",
+    "Il peut refuser librement, sans avoir à justifier sa décision auprès du représentant",
+    "Il doit obtenir préalablement l'accord du CSE avant de se prononcer sur la demande"
+   ],
+   "reponse": 0,
+   "explication": "Seul le congé des conseillers prud'homaux oblige l'employeur à accepter sans condition, avec le PTP si ancienneté suffisante."
+  },
+  {
+   "question": "Mini-cas. Un salarié demande un bilan de compétences de 24 heures. À quel délai l'employeur doit-il répondre ?",
+   "choix": [
+    "15 jours, avec une demande faite 30 jours avant le début du bilan de compétences",
+    "7 jours, avec une demande orale faite 15 jours avant le début du congé",
+    "60 jours, avec une demande écrite faite 30 jours avant le début du congé",
+    "30 jours, avec une demande écrite faite 60 jours avant"
+   ],
+   "reponse": 3,
+   "explication": "L'employeur peut accepter ou reporter (6 mois maximum)."
+  },
+  {
+   "question": "Mini-cas. Une entreprise veut aider un salarié à valoriser son engagement associatif de 5 ans pour obtenir un diplôme. Quel dispositif ?",
+   "choix": [
+    "Le CPA, qui convertit chaque année de bénévolat en une partie du diplôme visé",
+    "Le bilan de compétences, qui délivre une certification à l'issue des trois phases",
+    "Le CEP, qui finance le diplôme visé et accompagne la démarche du salarié",
+    "La VAE, qui prend en compte l'activité bénévole ou volontaire"
+   ],
+   "reponse": 3,
+   "explication": "La VAE transforme l'expérience (professionnelle, bénévole ou syndicale) en certification, sans conversion automatique."
+  },
+  {
+   "question": "Mini-cas. Une entreprise de 40 salariés vient d'embaucher un apprenti de 27 ans pour une durée de 6 mois, en cours d'année. Cette situation est-elle possible ?",
+   "choix": [
+    "Oui : âge limite de 29 ans révolus, durée minimale de 6 mois, entrée à tout moment de l'année",
+    "Non, car l'entrée en apprentissage n'est possible qu'à la rentrée de septembre",
+    "Non, car l'âge limite d'entrée en apprentissage est resté fixé à 25 ans",
+    "Non, car la durée minimale d'un contrat d'apprentissage est de 1 an"
+   ],
+   "reponse": 0,
+   "explication": "Réforme de l'apprentissage : âge limite 29 ans (25 avant), durée minimale 6 mois (1 an avant), entrée à tout moment."
+  },
+  {
+   "question": "Mini-cas. Un DRH souhaite connaître l'efficacité d'une formation de management sur le terrain six mois après. Quel niveau d'évaluation ?",
+   "choix": [
+    "Le niveau 2 (apprentissage), mesuré par des tests, quiz ou études de cas",
+    "Le niveau 4 (retour sur investissement), mesuré par une analyse chiffrée globale",
+    "Le niveau 3 (transfert), par questionnaire, interview ou suivi sur le terrain",
+    "Le niveau 1 (satisfaction), mesuré à chaud par un questionnaire ou un baromètre"
+   ],
+   "reponse": 2,
+   "explication": "Niveau 3 : application des nouveaux acquis, délai de 6 mois, par le formateur, la hiérarchie, les participants ou un institut externe."
+  },
+  {
+   "question": "Mini-cas. Un manager hésite à laisser partir un collaborateur en mobilité interne. Quel argument GEPP lui présenter ?",
+   "choix": [
+    "Elle est réservée aux salariés en difficulté dans leur poste actuel et à ceux qui le demandent",
+    "Elle remplace le recrutement externe et permet de supprimer des postes dans les équipes",
+    "Elle constitue une obligation individuelle qui s'impose au manager en cas de demande du salarié",
+    "Elle répond à la pénurie de talents, fidélise, sécurise les parcours et valorise la marque employeur"
+   ],
+   "reponse": 3,
+   "explication": "La mobilité est l'instrument de la politique d'employabilité et de sécurisation des parcours : polyvalence, adaptabilité, connaissance de l'organisation, prévention de la déqualification."
+  },
+  {
+   "question": "Mini-cas. Un directeur dit : « La formation coûte cher et on ne voit pas ce qu'elle rapporte ». Quelle réponse est cohérente avec le cours ?",
+   "choix": [
+    "Supprimer le budget formation et ne garder que les formations obligatoires pour réduire les coûts",
+    "Demander aux organismes de formation de fournir un taux de retour fixe garanti par contrat",
+    "Ne mesurer que la satisfaction à chaud, la plus simple et la moins coûteuse à mettre en œuvre",
+    "Mettre en place une évaluation à plusieurs niveaux, dont le niveau 4 (retour sur investissement)"
+   ],
+   "reponse": 3,
+   "explication": "Le niveau 4 est une analyse chiffrée globale, au coût potentiellement très élevé, d'où l'intérêt de combiner les niveaux."
+  },
+  {
+   "question": "Mini-cas. Une entreprise veut recruter des candidats sans toutes les compétences du poste et les former. De quoi s'agit-il ?",
+   "choix": [
+    "Du reskilling",
+    "Du cross-skilling",
+    "De l'upskilling",
+    "Du deskilling"
+   ],
+   "reponse": 0,
+   "explication": "Reskilling : former pour combler l'écart de compétences."
+  },
+  {
+   "question": "Mini-cas. Une entreprise automatise le tri de CV et la gestion des plannings. Quel risque identifier du côté des métiers RH ?",
+   "choix": [
+    "Un risque de deskilling, mais l'écoute, le soutien et la gestion de conflits ne seront pas délégués",
+    "La disparition complète de la fonction RH, remplacée par des agents conversationnels",
+    "Aucun risque, l'IA ne touchant pas aux métiers RH mais seulement aux métiers techniques",
+    "Un transfert obligatoire de toutes ces tâches aux managers de proximité de l'entreprise"
+   ],
+   "reponse": 0,
+   "explication": "L'IA transforme les métiers RH (outils et métiers) sans remplacer l'intelligence émotionnelle."
+  },
+  {
+   "question": "Quelle est la naissance de la RSE selon le cours ?",
+   "choix": [
+    "1987, avec le rapport Brundtland (ONU)",
+    "1992, avec le sommet de la Terre de Rio",
+    "2001, avec le livre vert de la Commission européenne",
+    "1953, avec Howard Bowen, Social responsibilities of the businessman (États-Unis)"
+   ],
+   "reponse": 3,
+   "explication": "Le développement durable naît en 1987 avec le rapport Brundtland « Notre avenir commun »."
+  },
+  {
+   "question": "Quelle est la naissance du développement durable (DD) selon le cours ?",
+   "choix": [
+    "1984, avec la théorie des parties prenantes de Freeman",
+    "1953, avec l'ouvrage de Howard Bowen sur les responsabilités sociales des hommes d'affaires",
+    "1987, rapport Brundtland « Notre avenir commun » (ONU)",
+    "1962, avec la thèse de Friedman sur les profits de l'entreprise"
+   ],
+   "reponse": 2,
+   "explication": "Succès immédiat : sommet de la Terre à Rio en 1992 (Agenda 21)."
+  },
+  {
+   "question": "Quel contexte d'origine différencie la RSE du développement durable ?",
+   "choix": [
+    "Les deux naissent de la loi NRE de 2001 qui encadre la publication d'informations sociales",
+    "Les deux naissent d'une initiative des organisations syndicales dans les années 1970",
+    "La RSE naît d'une instance internationale et laïque, le DD d'un contexte religieux et philanthropique",
+    "La RSE naît d'un contexte religieux et philanthropique, le DD d'une instance internationale et laïque"
+   ],
+   "reponse": 3,
+   "explication": "La RSE a eu un succès difficile au début et revient dans les années 70-80 sous la pression des contestations."
+  },
+  {
+   "question": "Comment est défini le développement durable ?",
+   "choix": [
+    "Un développement piloté par les seuls gouvernements et sans implication des entreprises",
+    "Un développement qui maximise les profits de l'entreprise à long terme pour ses actionnaires",
+    "Un développement qui limite toute croissance économique pour préserver l'environnement",
+    "Un développement qui répond aux besoins du présent sans compromettre la capacité des générations futures à répondre aux leurs"
+   ],
+   "reponse": 3,
+   "explication": "Définition du rapport Brundtland."
+  },
+  {
+   "question": "Quel piège de traduction le cours signale-t-il à propos de « social responsibility » ?",
+   "choix": [
+    "Il n'y a aucun piège de traduction",
+    "Il est traduit par « responsabilité sociale » mais renvoie plutôt à la responsabilité sociétale, vis-à-vis de la société civile",
+    "Il est traduit par « responsabilité sociétale » alors qu'il faudrait « responsabilité sociale »",
+    "Il est traduit par « responsabilité financière »"
+   ],
+   "reponse": 1,
+   "explication": "La RSE concerne la société civile et pas seulement les salariés."
+  },
+  {
+   "question": "Quels sont les 3 piliers du développement durable et de la RSE ?",
+   "choix": [
+    "Financier, juridique et philanthropique, selon les trois responsabilités de l'entreprise",
+    "Social, culturel et environnemental, avec les 3P Planète, Peuple, Prospérité",
+    "Économique, social, environnemental (parfois la gouvernance), ou 3P : Profit, People, Planet",
+    "Économique, légal et éthique, de la base au sommet de la pyramide de Carroll"
+   ],
+   "reponse": 2,
+   "explication": "La RSE est le volet « entreprise » du développement durable."
+  },
+  {
+   "question": "Que fait la loi NRE (art. 116) ?",
+   "choix": [
+    "Les grandes entreprises cotées doivent rendre compte des conséquences sociales et environnementales de leur activité",
+    "Elle crée le CSE",
+    "Elle rend la RSE obligatoire pour toutes les entreprises",
+    "Elle crée le plan de vigilance pour les entreprises de plus de 5000 salariés"
+   ],
+   "reponse": 0,
+   "explication": "La France est la première à légiférer. Approche proche du bilan social."
+  },
+  {
+   "question": "À quoi sert l'évaluation non financière par les agences de notation (ex. Vigeo) ?",
+   "choix": [
+    "Mesurer la satisfaction des clients de l'entreprise sur les produits vendus",
+    "Calculer la rentabilité financière de l'entreprise pour informer les actionnaires du retour attendu",
+    "Noter les entreprises sur la GRH, l'environnement, les fournisseurs ou la gouvernance, pour composer des portefeuilles « socialement responsables »",
+    "Certifier la conformité de l'entreprise aux règles de paie et de temps de travail"
+   ],
+   "reponse": 2,
+   "explication": "Les investisseurs s'en servent pour composer des portefeuilles socialement responsables."
+  },
+  {
+   "question": "Qu'est-ce que le GRI (Global Reporting Initiative) ?",
+   "choix": [
+    "Un indicateur du bilan social français qui mesure la durée du travail et les absences",
+    "Une norme ISO sur la gouvernance, qui définit les règles de fonctionnement du conseil d'administration",
+    "Un label de l'Union européenne attribué aux produits qui respectent des critères écologiques",
+    "Un cadre international standardisé pour mesurer et communiquer les impacts économiques, environnementaux et sociaux (ESG)"
+   ],
+   "reponse": 3,
+   "explication": "GRI = reporting standardisé."
+  },
+  {
+   "question": "Quelle est la thèse de Friedman (1962) ?",
+   "choix": [
+    "La seule responsabilité de l'entreprise est d'augmenter ses profits (vision actionnariale)",
+    "L'entreprise doit prioriser la philanthropie",
+    "L'entreprise doit être pilotée par l'État",
+    "L'entreprise doit créer de la valeur pour toutes ses parties prenantes"
+   ],
+   "reponse": 0,
+   "explication": "On gère surtout les conflits actionnaires/dirigeants. Les marchés financiers régulent."
+  },
+  {
+   "question": "Quelle est la thèse de Freeman (1984) ?",
+   "choix": [
+    "La seule responsabilité de l'entreprise est d'augmenter ses profits",
+    "L'entreprise doit laisser aux actionnaires seuls le soin de décider",
+    "L'entreprise doit créer de la valeur pour toutes ses parties prenantes, sur le long terme (vision partenariale)",
+    "L'entreprise ne doit pas être responsable envers la société"
+   ],
+   "reponse": 2,
+   "explication": "La gouvernance définit des règles pour éviter ou limiter les conflits d'intérêts entre parties prenantes."
+  },
+  {
+   "question": "Comment Freeman définit-il une partie prenante ?",
+   "choix": [
+    "Tout groupe qui bénéficie financièrement de l'activité de l'entreprise sur le long terme",
+    "Toute personne liée à l'entreprise par un contrat écrit de travail ou de fourniture",
+    "Tout actionnaire détenant une part significative du capital et un droit de vote en assemblée",
+    "Tout groupe ou individu qui peut affecter ou être affecté par la réalisation des objectifs de l'entreprise"
+   ],
+   "reponse": 3,
+   "explication": "Salariés, clients, fournisseurs, syndicats, ONG, riverains, générations futures… La liste varie selon la taille et le contexte."
+  },
+  {
+   "question": "Dans la typologie de Carroll (1989), qu'est-ce qu'une partie prenante primaire ?",
+   "choix": [
+    "Une partie prenante qui possède pouvoir, légitimité et urgence",
+    "Une partie prenante liée à l'entreprise par un contrat direct et cruciale pour sa survie",
+    "Une partie prenante qui subit l'interaction sans y consentir",
+    "Une partie prenante qui interagit volontairement avec l'entreprise"
+   ],
+   "reponse": 1,
+   "explication": "Les secondaires (voisinage, société civile, pouvoirs publics) ont des relations plus implicites."
+  },
+  {
+   "question": "Dans la typologie de Clarkson (1995), qu'est-ce qu'une partie prenante involontaire ?",
+   "choix": [
+    "Une partie prenante qui subit l'interaction, par exemple le voisinage",
+    "Une partie prenante liée à l'entreprise par un contrat de travail ou de fourniture",
+    "Une partie prenante qui interagit volontairement avec l'entreprise, par exemple un client",
+    "Une partie prenante qui possède à la fois du pouvoir et de la légitimité"
+   ],
+   "reponse": 0,
+   "explication": "Volontaires = interagissent volontairement, involontaires = subissent."
+  },
+  {
+   "question": "Dans la typologie de Mitchell, Agle et Wood (1997), quels sont les 3 attributs d'une partie prenante ?",
+   "choix": [
+    "Pouvoir, richesse, proximité",
+    "Contrat, pouvoir, influence",
+    "Pouvoir, légitimité, urgence",
+    "Légitimité, volontariat, propriété"
+   ],
+   "reponse": 2,
+   "explication": "La partie prenante possède au moins un de ces attributs."
+  },
+  {
+   "question": "Quelle catégorie de Mitchell, Agle et Wood cumule pouvoir, légitimité et urgence ?",
+   "choix": [
+    "Les dormants, qui possèdent le pouvoir sans légitimité ni urgence",
+    "Les dangereux, qui cumulent le pouvoir et l'urgence sans légitimité",
+    "Les dominants, qui cumulent le pouvoir et la légitimité sans urgence",
+    "Les incontournables, dont font partie les salariés"
+   ],
+   "reponse": 3,
+   "explication": "Deux attributs : dominants (pouvoir + légitimité), dépendants (légitimité + urgence), dangereux (pouvoir + urgence). Un seul : dormants (pouvoir), discrétionnaires (légitimité), demandeurs (urgence)."
+  },
+  {
+   "question": "Dans la typologie de Mitchell, Agle et Wood, quelle catégorie cumule pouvoir et urgence ?",
+   "choix": [
+    "Les dominants",
+    "Les dépendants",
+    "Les dangereux",
+    "Les discrétionnaires"
+   ],
+   "reponse": 2,
+   "explication": "Dominants = pouvoir + légitimité. Dépendants = légitimité + urgence."
+  },
+  {
+   "question": "Dans la typologie de Mitchell, Agle et Wood, quelle catégorie ne possède que la légitimité ?",
+   "choix": [
+    "Les dominants, qui cumulent le pouvoir et la légitimité des parties prenantes",
+    "Les demandeurs, qui ne possèdent que l'urgence de leurs demandes",
+    "Les dormants, qui ne possèdent que le pouvoir sans l'exercer",
+    "Les discrétionnaires"
+   ],
+   "reponse": 3,
+   "explication": "Dormants = pouvoir seul. Demandeurs = urgence seule."
+  },
+  {
+   "question": "Comment est organisée la pyramide des responsabilités de Carroll (1979), de la base au sommet ?",
+   "choix": [
+    "Économiques, éthiques, légales, philanthropiques",
+    "Économiques, légales, éthiques, philanthropiques",
+    "Philanthropiques, éthiques, légales, économiques",
+    "Légales, économiques, philanthropiques, éthiques"
+   ],
+   "reponse": 1,
+   "explication": "La base est économique, le sommet philanthropique."
+  },
+  {
+   "question": "Quand une entreprise a-t-elle une vraie stratégie « parties prenantes » selon le cours ?",
+   "choix": [
+    "Quand elle donne un siège au conseil d'administration à chaque partie prenante identifiée",
+    "Quand elle cartographie ses parties prenantes et a un processus pour intégrer leurs intérêts",
+    "Quand elle publie chaque année un rapport RSE conforme aux standards internationaux du GRI",
+    "Quand elle consulte ses principaux clients une fois par an sur ses pratiques sociales"
+   ],
+   "reponse": 1,
+   "explication": "La cartographie seule ne suffit pas."
+  },
+  {
+   "question": "Quelles critiques adresse-t-on à la théorie des parties prenantes ?",
+   "choix": [
+    "Elle impose aux entreprises une seule logique actionnariale",
+    "Où s'arrêtent les parties prenantes ? N'importe qui pourrait se revendiquer partie prenante",
+    "Avec plusieurs objectifs, les dirigeants peuvent tout justifier (Tirole)",
+    "Elle ne reconnaît pas les salariés comme partie prenante",
+    "Pour Tirole, seuls les gouvernements peuvent arbitrer entre les intérêts des parties prenantes"
+   ],
+   "reponse": [
+    "Où s'arrêtent les parties prenantes ? N'importe qui pourrait se revendiquer partie prenante",
+    "Avec plusieurs objectifs, les dirigeants peuvent tout justifier (Tirole)",
+    "Pour Tirole, seuls les gouvernements peuvent arbitrer entre les intérêts des parties prenantes"
+   ],
+   "explication": "Critique de Tirole : les dirigeants peuvent justifier même l'absence de résultats financiers."
+  },
+  {
+   "question": "Quelles conventions fondamentales de l'OIT forment la base de la dimension sociale de la RSE ?",
+   "choix": [
+    "Sécurité et santé au travail",
+    "Abolition du travail forcé",
+    "Durée du travail fixée à 35 heures",
+    "Obligation de verser un 13e mois",
+    "Liberté syndicale et négociation collective",
+    "Égalité de rémunération et non-discrimination"
+   ],
+   "reponse": [
+    "Sécurité et santé au travail",
+    "Abolition du travail forcé",
+    "Liberté syndicale et négociation collective",
+    "Égalité de rémunération et non-discrimination"
+   ],
+   "explication": "Aussi : âge minimum et pires formes de travail des enfants."
+  },
+  {
+   "question": "Que signifie l'avertissement « Ne pas confondre bonne GRH et RSE » ?",
+   "choix": [
+    "La GRH est un sous-ensemble de la RSE réservé aux grandes entreprises cotées",
+    "La RSE se limite à la gestion de la paie et des obligations légales envers les salariés",
+    "Une bonne GRH n'est pas forcément de la RSE : celle-ci élargit le social aux droits de l'homme et à l'environnement",
+    "La RSE et la GRH sont strictement identiques et peuvent être confondues sans conséquence"
+   ],
+   "reponse": 2,
+   "explication": "La RSE apporte à la GRH un élargissement du social, un comportement éthique, l'extension aux fournisseurs, etc."
+  },
+  {
+   "question": "Que la RSE apporte-t-elle à la GRH selon le cours ?",
+   "choix": [
+    "La suppression de la négociation collective",
+    "La reconnaissance de l'intérêt des parties prenantes autres que les salariés",
+    "Un élargissement du social avec le respect des droits de l'homme",
+    "L'extension de l'entreprise aux fournisseurs et sous-traitants (devoir de vigilance)",
+    "De nouveaux thèmes : diversité, inclusion, travail décent",
+    "L'élargissement de la mission du CSE et du dialogue social à l'environnement"
+   ],
+   "reponse": [
+    "La reconnaissance de l'intérêt des parties prenantes autres que les salariés",
+    "Un élargissement du social avec le respect des droits de l'homme",
+    "L'extension de l'entreprise aux fournisseurs et sous-traitants (devoir de vigilance)",
+    "De nouveaux thèmes : diversité, inclusion, travail décent",
+    "L'élargissement de la mission du CSE et du dialogue social à l'environnement"
+   ],
+   "explication": "Aussi : un comportement éthique (valeurs, réflexion élargie dans le temps, l'espace, l'impact)."
+  },
+  {
+   "question": "Dans la relation RH et RSE, que signifie « la RSE au service de la GRH » pour le recrutement ?",
+   "choix": [
+    "Mettre en place des systèmes de rémunération à long terme alignés sur les objectifs RSE",
+    "Vérifier la sensibilité RSE des candidats et choisir selon l'adéquation de valeurs",
+    "Attirer les meilleurs talents (les candidats y sont sensibles) et éclairer la sélection sur la diversité et l'égalité des chances",
+    "Sensibiliser et éduquer les employés à la RSE"
+   ],
+   "reponse": 2,
+   "explication": "La GRH au service de la RSE : vérifier la sensibilité RSE des candidats, choisir selon l'adéquation de valeurs."
+  },
+  {
+   "question": "Que dit l'article L. 2312-8 du code du travail sur le CSE et la RSE ?",
+   "choix": [
+    "Le CSE est chargé de contrôler les pratiques environnementales des fournisseurs",
+    "Le CSE exprime les intérêts des salariés dans les décisions de gestion, notamment au regard de leurs conséquences environnementales",
+    "Le CSE doit publier chaque année un rapport RSE destiné aux parties prenantes externes",
+    "Le CSE doit négocier la politique environnementale de l'entreprise avec les actionnaires en assemblée"
+   ],
+   "reponse": 1,
+   "explication": "Le CSE est informé et consulté sur ces conséquences. À comprendre, pas à réciter."
+  },
+  {
+   "question": "Que devient la BDES avec la RSE ?",
+   "choix": [
+    "Elle devient un outil du seul service RH, sans accès pour les élus du CSE",
+    "Elle devient une base de données financière réservée aux seuls actionnaires de l'entreprise",
+    "Elle est supprimée au profit du bilan social établi par le service RH",
+    "Elle devient la BDESE : base de données économique, sociale et environnementale"
+   ],
+   "reponse": 3,
+   "explication": "La formation des élus inclut aussi désormais les conséquences environnementales de l'activité."
+  },
+  {
+   "question": "Qu'est-ce qu'un parachute doré ?",
+   "choix": [
+    "Une prime exceptionnelle versée à tous les salariés lors d'une restructuration du groupe",
+    "Une indemnité très élevée versée à un dirigeant à son départ, en plus de son très gros salaire",
+    "Un mécanisme d'épargne retraite supplémentaire réservé aux cadres de l'entreprise",
+    "Un plan de départs volontaires négocié avec les syndicats pour limiter les licenciements"
+   ],
+   "reponse": 1,
+   "explication": "Très contesté : il choque les salariés à qui l'on refuse des augmentations."
+  },
+  {
+   "question": "Que désigne le greenwashing / social washing ?",
+   "choix": [
+    "Appliquer strictement la loi sans aller au-delà",
+    "Communiquer sur la RSE sans que la réalité suive",
+    "Mettre en place une politique de RSE sans la communiquer",
+    "Refuser toute démarche RSE par principe"
+   ],
+   "reponse": 1,
+   "explication": "Le fil rouge du cours : la cohérence interne / externe."
+  },
+  {
+   "question": "Cas pratique. Un vendeur promet une « garantie à vie » alors que le contrat prévoit 2 ans, et la marque employeur promet « des possibilités infinies de carrière » sans parcours de mobilité. Quelle est l'incohérence ?",
+   "choix": [
+    "Les deux promesses sont cohérentes mais mal communiquées",
+    "Seule la promesse commerciale pose problème",
+    "On promet plus qu'on ne tient, côté client comme côté salarié",
+    "On promet moins que ce qu'on tient, ce qui nuit à l'attractivité"
+   ],
+   "reponse": 2,
+   "explication": "Risques : juridique (publicité trompeuse), réputationnel, rupture du contrat psychologique. Pistes : parcours de mobilité, aligner promesses et contrats, suivre le turn-over."
+  },
+  {
+   "question": "Cas pratique. Une PME communique sur la lutte contre la pauvreté chez les producteurs, mais ses bas salaires sont proches du SMIC, sans augmentation depuis des années, et le PDG gagne 20 k€ nets. Quelle piste d'action RH-RSE ?",
+   "choix": [
+    "Négocier les écarts de rémunération avec le CSE, revoir la politique salariale et publier l'échelle des salaires",
+    "Réduire le nombre de salariés pour augmenter les salaires restants",
+    "Augmenter le budget publicitaire pour mieux expliquer l'engagement",
+    "Supprimer toute communication sur la lutte contre la pauvreté"
+   ],
+   "reponse": 0,
+   "explication": "Incohérence : on lutte contre la pauvreté à l'étranger mais pas en interne. Risques : réputationnel, éthique (équité), tensions sociales."
+  },
+  {
+   "question": "Cas pratique. Une entreprise vante la diversité dans ses publicités mais ses recrutements ne sont pas anonymisés, aucun diagnostic des discriminations n'a été fait et les managers ne sont pas formés aux biais. Quel risque principal ?",
+   "choix": [
+    "Juridique (discrimination) et réputationnel (diversity washing)",
+    "Un risque limité au service marketing qui a conçu la campagne",
+    "Un risque purement financier lié à la masse salariale de l'entreprise",
+    "Aucun risque tant qu'il n'y a pas eu de plainte formelle d'un candidat"
+   ],
+   "reponse": 0,
+   "explication": "Pistes : CV anonymisés, diagnostic des discriminations, formation des managers aux biais."
+  },
+  {
+   "question": "Cas pratique. Une marque met en avant son programme « pour le climat » mais impose de nombreux vols court-courriers, n'encourage pas la visioconférence et n'a aucun plan de mobilité durable. Quelle piste d'action ?",
+   "choix": [
+    "Augmenter les budgets de communication autour du programme pour renforcer l'image climat",
+    "Revoir la politique de déplacement, créer un plan de mobilité durable et associer le CSE",
+    "Interdire tout déplacement professionnel sans exception, quelle que soit la situation",
+    "Attendre qu'une obligation légale précise impose de changer les pratiques de déplacement"
+   ],
+   "reponse": 1,
+   "explication": "Risques : réputationnel (greenwashing), RSE."
+  },
+  {
+   "question": "Pour l'examen, que doit-on surtout retenir sur la partie RSE ?",
+   "choix": [
+    "La théorie des parties prenantes ; les articles de loi sont à comprendre, pas à réciter",
+    "Uniquement les dates de naissance de la RSE et du développement durable",
+    "Tous les articles du code du travail cités en cours, appris par cœur avec leur numéro",
+    "Uniquement la pyramide de Carroll et ses quatre niveaux de responsabilités de l'entreprise"
+   ],
+   "reponse": 0,
+   "explication": "Selon la fiche : QCM mélangé avec les autres matières RH."
+  }
+ ]
+}

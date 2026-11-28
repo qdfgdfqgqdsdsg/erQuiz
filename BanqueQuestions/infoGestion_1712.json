@@ -1,0 +1,1050 @@
+{
+ "titre": "Informatique de gestion (tableur et BDD) : QCM et mises en situation type examen",
+ "questions": [
+  {
+   "question": "Dans quel format faut-il obligatoirement enregistrer un classeur Excel contenant des macros ?",
+   "choix": [
+    "Le format .xlsm, sinon les macros sont effacées",
+    "Le format .xlsx, qui conserve les macros par défaut",
+    "Le format .pdf, qui fige les macros du classeur",
+    "Le format .csv, qui garde le code VBA en texte"
+   ],
+   "reponse": 0,
+   "explication": "Consigne de la séance 2 : sauvegarder en xlsm obligatoirement."
+  },
+  {
+   "question": "Que signifie VBA ?",
+   "choix": [
+    "Variable Basic Analysis",
+    "Virtual Binary Application",
+    "Visual Base Automation",
+    "Visual Basic for Applications"
+   ],
+   "reponse": 3,
+   "explication": "Langage de programmation intégré à Excel."
+  },
+  {
+   "question": "Qu'est-ce qu'une macro ?",
+   "choix": [
+    "Une formule qui calcule automatiquement un total",
+    "Un filtre qui trie les lignes d'une base de données",
+    "Un format de fichier qui compresse les classeurs",
+    "Une suite d'actions enregistrée sous forme de code VBA et rejouable"
+   ],
+   "reponse": 3,
+   "explication": "On peut l'enregistrer puis la modifier dans l'éditeur VBA."
+  },
+  {
+   "question": "Dans le TP, quelle est la première chose enregistrée dans une macro ?",
+   "choix": [
+    "L'envoi du bulletin par messagerie",
+    "Le filtre avancé sur la base de salariés",
+    "La mise en forme du bulletin de paie",
+    "Le calcul des cotisations employeurs"
+   ],
+   "reponse": 1,
+   "explication": "Étape 1 de la séance 2."
+  },
+  {
+   "question": "Que fait la formule =IF(B22>35,35,B22) du bulletin ?",
+   "choix": [
+    "Elle ajoute 35 heures à chaque semaine travaillée",
+    "Elle plafonne les heures normales à 35 h",
+    "Elle calcule les heures supplémentaires à 25 %",
+    "Elle renvoie toujours 35 quelle que soit la valeur"
+   ],
+   "reponse": 1,
+   "explication": "Si le total dépasse 35, on garde 35, sinon on garde le total."
+  },
+  {
+   "question": "Comment se calcule la ligne « heures sup. à 25 % » d'une semaine dans le TP ?",
+   "choix": [
+    "Heures totales divisées par 4 et arrondies",
+    "Heures normales multipliées par 1,25",
+    "Heures totales moins heures normales, plafonnées à 4 h",
+    "Heures totales moins 35, sans aucun plafond"
+   ],
+   "reponse": 2,
+   "explication": "Jusqu'à 39 h incluses, donc 4 h maximum."
+  },
+  {
+   "question": "À partir de quand les heures supplémentaires sont-elles payées à 50 % dans le TP ?",
+   "choix": [
+    "À partir de la 45e heure",
+    "À partir de la 40e heure",
+    "À partir de la 36e heure",
+    "À partir de la 35e heure"
+   ],
+   "reponse": 1,
+   "explication": "Heures sup. à 50 % = heures totales − normales − heures à 25 %."
+  },
+  {
+   "question": "Un salarié a un taux horaire de 20 € et fait 2 h supplémentaires à 50 % dans le mois. Quel montant ces heures représentent-elles ?",
+   "choix": [
+    "40 €",
+    "50 €",
+    "60 €",
+    "30 €"
+   ],
+   "reponse": 2,
+   "explication": "G25 = taux × 1,5 × heures = 20 × 1,5 × 2."
+  },
+  {
+   "question": "Un salarié a un taux horaire de 10 € et 4 h supplémentaires à 25 %. Quel montant ?",
+   "choix": [
+    "50 €",
+    "12,5 €",
+    "45 €",
+    "40 €"
+   ],
+   "reponse": 0,
+   "explication": "Taux × 1,25 × 4 = 10 × 1,25 × 4."
+  },
+  {
+   "question": "Une semaine à 42 h : combien d'heures normales, à 25 % et à 50 ?",
+   "choix": [
+    "39 h normales, 3 h à 25 %, 0 h à 50 %",
+    "35 h normales, 3 h à 25 %, 4 h à 50 %",
+    "35 h normales, 4 h à 25 %, 3 h à 50 %",
+    "35 h normales, 7 h à 25 %, 0 h à 50 %"
+   ],
+   "reponse": 2,
+   "explication": "42 − 35 = 7 ; les 4 premières à 25 %, les 3 autres à 50 %."
+  },
+  {
+   "question": "Pour une retenue plafonnée, quelle est la base d'imposition ?",
+   "choix": [
+    "Toujours le brut, quel que soit le salaire",
+    "Toujours le plafond, même pour un petit salaire",
+    "Le net imposable moins le plafond",
+    "Le plafond si le salaire le dépasse, sinon le brut"
+   ],
+   "reponse": 3,
+   "explication": "Formule : =IF(D28>2000,2000,D28)."
+  },
+  {
+   "question": "Quelle est la base d'imposition des retenues de tranche B dans le TP ?",
+   "choix": [
+    "Le plafond moins le brut",
+    "95 % du brut",
+    "Le brut moins le plafond",
+    "Le brut multiplié par le taux du plafond"
+   ],
+   "reponse": 2,
+   "explication": "Formule : =D28-D29."
+  },
+  {
+   "question": "Sur quelle base se calculent la CSG et la RDS du bulletin ?",
+   "choix": [
+    "100 % du brut",
+    "Le net imposable",
+    "95 % du brut",
+    "Le plafond de 2 000 €"
+   ],
+   "reponse": 2,
+   "explication": "B56 = 0,95 × D28."
+  },
+  {
+   "question": "Comment se calcule le total du brut dans le TP ?",
+   "choix": [
+    "Net imposable + CSG + RDS + CRDS",
+    "Heures normales + sup. à 25 % + sup. à 50 % + primes",
+    "Heures totales × taux horaire − retenues",
+    "Heures normales + cotisations employeurs + primes"
+   ],
+   "reponse": 1,
+   "explication": "D28 = G23 + G24 + G25 + G26."
+  },
+  {
+   "question": "Comment se calcule le montant d'une cotisation sur le bulletin ?",
+   "choix": [
+    "Base ÷ taux",
+    "Base × taux",
+    "Base + taux",
+    "Plafond × taux"
+   ],
+   "reponse": 1,
+   "explication": "Exemple : D35 = B35 × C35."
+  },
+  {
+   "question": "Comment se calcule le net imposable ?",
+   "choix": [
+    "Brut moins cotisations employeurs",
+    "Brut moins total des retenues",
+    "Brut plus total des retenues",
+    "Net à payer moins CSG"
+   ],
+   "reponse": 1,
+   "explication": "D55 = D28 − D54."
+  },
+  {
+   "question": "Comment obtient-on le net à payer dans le TP ?",
+   "choix": [
+    "Net imposable plus la somme CSG, RDS et CRDS",
+    "Net imposable moins la somme CSG, RDS et CRDS",
+    "Brut multiplié par 0,95",
+    "Brut moins cotisations employeurs"
+   ],
+   "reponse": 1,
+   "explication": "B61 = D55 − SUM(D56:D58)."
+  },
+  {
+   "question": "Qu'est-ce qu'un filtre avancé ?",
+   "choix": [
+    "Un tableau croisé dynamique de synthèse",
+    "Un filtre piloté par une zone de critères, avec copie du résultat",
+    "Un tri alphabétique des colonnes de la base",
+    "Une mise en forme conditionnelle des cellules"
+   ],
+   "reponse": 1,
+   "explication": "Zone de liste + zone de critères + zone de destination."
+  },
+  {
+   "question": "Quels champs la base de salariés du TP contient-elle ?",
+   "choix": [
+    "No Insee",
+    "Numéro de téléphone",
+    "Ville",
+    "Prénom",
+    "Code postal",
+    "Date de naissance"
+   ],
+   "reponse": [
+    "Prénom",
+    "Ville",
+    "Code postal",
+    "No Insee"
+   ],
+   "explication": "Champs : numéro, prénom, nom, ville, code postal, No Insee, emploi, taux horaire."
+  },
+  {
+   "question": "Dans la zone de critères d'un filtre avancé, que doit contenir la cellule de titre ?",
+   "choix": [
+    "Le nom exact du champ filtré et la valeur cherchée",
+    "Le nom de la feuille de destination",
+    "La formule qui recopie toute la base de données",
+    "Le numéro de la ligne à filtrer"
+   ],
+   "reponse": 0,
+   "explication": "Exemple du TP : titre « No » et valeur 1."
+  },
+  {
+   "question": "Dans le code VBA du TP, que signifie Transpose:=True lors du collage ?",
+   "choix": [
+    "Les lignes sont collées en colonnes",
+    "Le collage ignore les cellules vides",
+    "Le collage se fait sans la mise en forme",
+    "Le collage conserve seulement les formules"
+   ],
+   "reponse": 0,
+   "explication": "Le résultat du filtre est transposé dans la feuille BULLETIN."
+  },
+  {
+   "question": "Que fait l'instruction Sheets(\"Salaries\").Select dans une macro ?",
+   "choix": [
+    "Elle copie la feuille Salaries dans un nouveau classeur",
+    "Elle protège la feuille Salaries par mot de passe",
+    "Elle sélectionne la feuille Salaries, utile depuis n'importe quelle page",
+    "Elle supprime la feuille Salaries du classeur"
+   ],
+   "reponse": 2,
+   "explication": "Consigne : modifier la macro pour qu'elle puisse se lancer de n'importe quelle page."
+  },
+  {
+   "question": "Que fait Dim a As Integer ?",
+   "choix": [
+    "Elle supprime la variable a",
+    "Elle affiche la valeur de a dans une boîte de message",
+    "Elle écrit a dans la cellule active",
+    "Elle déclare une variable a de type entier"
+   ],
+   "reponse": 3,
+   "explication": "Dim sert à déclarer les variables."
+  },
+  {
+   "question": "Que fait a = InputBox(\"Numéro du salarié?\") ?",
+   "choix": [
+    "Elle lit la cellule du numéro du salarié",
+    "Elle affiche un message sans attendre de réponse",
+    "Elle ouvre une boîte de dialogue et stocke la réponse",
+    "Elle vérifie que a est un entier"
+   ],
+   "reponse": 2,
+   "explication": "InputBox demande une valeur à l'utilisateur."
+  },
+  {
+   "question": "Que fait Range(\"J11\") = a ?",
+   "choix": [
+    "Elle copie a dans toute la colonne J",
+    "Elle écrit a dans la cellule J11",
+    "Elle lit la cellule J11 et la stocke dans a",
+    "Elle sélectionne les cellules de J à 11"
+   ],
+   "reponse": 1,
+   "explication": "Range désigne une cellule ou une plage."
+  },
+  {
+   "question": "À quoi sert MsgBox ?",
+   "choix": [
+    "À demander une valeur à l'utilisateur",
+    "À stocker une valeur dans une variable",
+    "À afficher un message, par exemple un avertissement",
+    "À lancer une macro depuis un bouton"
+   ],
+   "reponse": 2,
+   "explication": "InputBox saisit, MsgBox informe."
+  },
+  {
+   "question": "Quelle est la différence entre une boucle While–Wend et un contrôle If–Then ?",
+   "choix": [
+    "Aucune : les deux sont strictement équivalentes",
+    "While–Wend sert aux nombres, If–Then sert aux dates",
+    "While–Wend interdit les valeurs, If–Then prévient une seule fois",
+    "While–Wend prévient une seule fois, If–Then interdit les valeurs"
+   ],
+   "reponse": 2,
+   "explication": "Avec While, impossible de sortir tant que la condition n'est pas respectée."
+  },
+  {
+   "question": "Quel contrôle choisir pour un salaire de prime inférieur à 50 € ou supérieur à 500 € que l'on veut tout de même autoriser ?",
+   "choix": [
+    "If–Then, car il ne fait qu'un avertissement",
+    "Aucun contrôle, car la prime est libre",
+    "While–Wend, car il bloque jusqu'à une valeur valide",
+    "Une formule SI dans la cellule de la prime"
+   ],
+   "reponse": 0,
+   "explication": "Consigne : la prime est juste une mise en garde."
+  },
+  {
+   "question": "Quel contrôle faut-il appliquer à la semaine 1 (plus de 60 h ou heures négatives) ?",
+   "choix": [
+    "Un contrôle sur le total des 4 semaines",
+    "While–Wend, avec interdiction hors de 0 à 60",
+    "If–Then, avec simple avertissement",
+    "Aucun contrôle car 60 h reste possible"
+   ],
+   "reponse": 1,
+   "explication": "Valeurs interdites, donc boucle infinie jusqu'à saisie correcte."
+  },
+  {
+   "question": "Quel contrôle faut-il appliquer à la semaine 2 ?",
+   "choix": [
+    "Aucun contrôle sur la semaine 2",
+    "If–Then : prévenir au-delà de 60 h",
+    "While–Wend : interdire plus de 60 h",
+    "While–Wend : interdire plus de 200 h"
+   ],
+   "reponse": 1,
+   "explication": "Simple mise en garde pour la semaine 2."
+  },
+  {
+   "question": "Quelle condition While traduit le contrôle de la semaine 4 ?",
+   "choix": [
+    "hSem4 > 60",
+    "hSem4 > 200",
+    "hSem1 + hSem2 + hSem3 + hSem4 > 200",
+    "hSem1 + hSem2 > 200"
+   ],
+   "reponse": 2,
+   "explication": "Il faut interdire un total de plus de 200 h sur les 4 semaines."
+  },
+  {
+   "question": "Comment interdire une date postérieure à celle du jour dans la boucle ?",
+   "choix": [
+    "While dateValue > Date",
+    "While dateValue < Date",
+    "If dateValue > Date Then",
+    "While dateValue = Today"
+   ],
+   "reponse": 0,
+   "explication": "Date renvoie la date du jour en VBA."
+  },
+  {
+   "question": "Que fait la boucle ci-dessous ?\nWhile (h > 60 Or h < 0)\n  MsgBox(\"Erreur\")\n  h = InputBox(\"Nouvelle valeur\")\nWend",
+   "choix": [
+    "Elle redemande h tant qu'il est hors de 0 à 60",
+    "Elle accepte toute valeur supérieure à 60",
+    "Elle ferme la macro dès la première erreur",
+    "Elle redemande h une seule fois puis continue"
+   ],
+   "reponse": 0,
+   "explication": "Le test est vrai tant que h est hors de l'intervalle."
+  },
+  {
+   "question": "Que se passe-t-il avec If hSem2 > 60 Then ... InputBox ... End If si l'utilisateur saisit de nouveau 70 ?",
+   "choix": [
+    "La valeur est remplacée par 60",
+    "La macro s'arrête avec une erreur",
+    "Le message d'erreur s'affiche de nouveau",
+    "La valeur 70 est acceptée : le contrôle ne boucle pas"
+   ],
+   "reponse": 3,
+   "explication": "If–Then n'est qu'une mise en garde."
+  },
+  {
+   "question": "Quel est l'intérêt d'une liste déroulante pour choisir le salarié ?",
+   "choix": [
+    "Elle empêche de modifier la base de salariés",
+    "Elle calcule les heures supplémentaires",
+    "Il choisit dans une liste, sans saisir le numéro",
+    "Elle sauvegarde automatiquement le classeur en xlsm"
+   ],
+   "reponse": 2,
+   "explication": "Zone de liste modifiable (contrôle de formulaire)."
+  },
+  {
+   "question": "À quoi sert un bouton placé sur la feuille ?",
+   "choix": [
+    "À lancer une macro d'un clic",
+    "À convertir le classeur en xlsm",
+    "À trier automatiquement la base de données",
+    "À protéger la feuille contre les modifications"
+   ],
+   "reponse": 0,
+   "explication": "Le code est dans une procédure du type CommandButton1_Click()."
+  },
+  {
+   "question": "Dans le code CommandButton1_Click(), que représente _Click ?",
+   "choix": [
+    "Le nom de la macro appelée dans un module",
+    "Le type de la variable du bouton",
+    "L'événement qui la lance : le clic sur le bouton",
+    "Le format du classeur contenant le bouton"
+   ],
+   "reponse": 2,
+   "explication": "Procédure événementielle."
+  },
+  {
+   "question": "Pourquoi une macro n'est-elle pas conservée dans un fichier .xlsx ?",
+   "choix": [
+    "Parce que les macros ne marchent que sur Mac",
+    "Parce que le format xlsx est trop lourd",
+    "Parce que Excel supprime les macros inutilisées",
+    "Parce que ce format ne stocke pas de VBA"
+   ],
+   "reponse": 3,
+   "explication": "Seuls les formats avec macros (xlsm) conservent le code."
+  },
+  {
+   "question": "Que fait Range(\"A1:H10\").AdvancedFilter Action:=xlFilterCopy ... ?",
+   "choix": [
+    "Elle supprime les doublons de A1:H10",
+    "Elle trie la plage A1:H10 par ordre croissant",
+    "Elle protège la plage A1:H10",
+    "Elle filtre A1:H10 et copie le résultat ailleurs"
+   ],
+   "reponse": 3,
+   "explication": "CriteriaRange = zone de critères, CopyToRange = zone de destination."
+  },
+  {
+   "question": "Cas : un utilisateur saisit −5 heures pour la semaine 1. Que se passe-t-il avec le code du TP ?",
+   "choix": [
+    "Un message d'erreur s'affiche et la valeur est redemandée",
+    "La macro se ferme sans rien afficher",
+    "La valeur est acceptée et enregistrée telle quelle",
+    "La valeur est convertie en 5 automatiquement"
+   ],
+   "reponse": 0,
+   "explication": "Le test hSem1 < 0 est vrai, la boucle continue."
+  },
+  {
+   "question": "Cas : l'utilisateur saisit 190 h au total sur 3 semaines puis 20 h en semaine 4. Que fait le contrôle ?",
+   "choix": [
+    "Il remplace 20 par 10 automatiquement",
+    "Il avertit une fois puis accepte",
+    "Il refuse, car le total dépasse 200 h",
+    "Il accepte, car chaque semaine est sous 60 h"
+   ],
+   "reponse": 2,
+   "explication": "190 + 20 = 210 > 200."
+  },
+  {
+   "question": "Cas : l'utilisateur saisit une prime de 600 €. Que se passe-t-il ?",
+   "choix": [
+    "La prime est ramenée à 500 € automatiquement",
+    "Un avertissement s'affiche, mais 600 € reste saisissable",
+    "La valeur est refusée définitivement",
+    "Aucun message ne s'affiche"
+   ],
+   "reponse": 1,
+   "explication": "Contrôle If–Then sur la prime."
+  },
+  {
+   "question": "Cas : la formule du bulletin dans Excel en français s'écrit avec quel mot et quel séparateur ?",
+   "choix": [
+    "IF et le point-virgule",
+    "SI et le point-virgule",
+    "SI et la virgule",
+    "IF et la virgule"
+   ],
+   "reponse": 1,
+   "explication": "Le fichier du TP montre la syntaxe anglaise, Excel français utilise SI et le point-virgule."
+  },
+  {
+   "question": "Que se passe-t-il si une macro modifie un classeur enregistré en .xlsx ?",
+   "choix": [
+    "Le code est sauvegardé dans un fichier caché",
+    "Excel convertit automatiquement en xlsm",
+    "Le code n'est pas sauvegardé et la macro disparaît à la fermeture",
+    "La macro est conservée sur le serveur"
+   ],
+   "reponse": 2,
+   "explication": "Rappel de la consigne séance 2."
+  },
+  {
+   "question": "Quels éléments un contrôle de saisie While–Wend contient-il ?",
+   "choix": [
+    "Une nouvelle saisie",
+    "Une condition",
+    "Un message d'erreur",
+    "Un format de fichier"
+   ],
+   "reponse": [
+    "Une condition",
+    "Un message d'erreur",
+    "Une nouvelle saisie"
+   ],
+   "explication": "La boucle continue tant que la condition d'erreur est vraie."
+  },
+  {
+   "question": "Qu'est-ce qu'une base de données selon le cours ?",
+   "choix": [
+    "Un langage qui interroge les tables d'un serveur",
+    "Un logiciel qui crée des sites web administrables",
+    "Un tableau unique contenant toutes les données d'une entreprise",
+    "Un regroupement de tables hébergé sur un serveur avec SGBD"
+   ],
+   "reponse": 3,
+   "explication": "Le SGBD permet de créer, modifier ou supprimer des tables et des lignes."
+  },
+  {
+   "question": "Que signifie SGBD ?",
+   "choix": [
+    "Service global de bases de données",
+    "Système de gestion de base de données",
+    "Standard de gestion binaire des données",
+    "Système général de bases distribuées"
+   ],
+   "reponse": 1,
+   "explication": "Exemples : MySQL, Oracle, PostgreSQL, SQL Server."
+  },
+  {
+   "question": "Que signifie SQL ?",
+   "choix": [
+    "Structured Query Language, ou langage de requête structuré",
+    "Standard Query Library, ou bibliothèque de requêtes",
+    "Simple Query Logic, ou logique de requête simple",
+    "Structured Quality Language, ou langage de qualité"
+   ],
+   "reponse": 0,
+   "explication": "Tous les SGBD parlent ce même langage."
+  },
+  {
+   "question": "Quel est le problème d'un tableau unique de films à la main ?",
+   "choix": [
+    "On risque des doublons et il faut relire toutes les lignes",
+    "Il ne permet pas de classer les films par année",
+    "Il est impossible d'y mettre le nom du réalisateur",
+    "Il occupe moins de place qu'une base de données"
+   ],
+   "reponse": 0,
+   "explication": "Redondances et recherche lente : d'où les bases de données."
+  },
+  {
+   "question": "Quand le concept de base de données est-il né, et quand le premier SGBD apparaît-il ?",
+   "choix": [
+    "Le concept date des années 50, le premier SGBD des années 60",
+    "Concept des années 70, premier SGBD des années 80 avec IBM",
+    "Le concept date des années 90, le premier SGBD des années 2000",
+    "Le concept et le premier SGBD datent tous deux des années 2000"
+   ],
+   "reponse": 1,
+   "explication": "Selon le cours : concept des années 70, repris par IBM dans les années 80."
+  },
+  {
+   "question": "Parmi ces SGBD, lequel est payant et surtout utilisé en entreprise ?",
+   "choix": [
+    "PostgreSQL",
+    "phpMyAdmin",
+    "MySQL",
+    "Microsoft SQL Server"
+   ],
+   "reponse": 3,
+   "explication": "MySQL et PostgreSQL sont gratuits. phpMyAdmin n'est pas un SGBD."
+  },
+  {
+   "question": "Qu'est-ce que phpMyAdmin ?",
+   "choix": [
+    "Un langage de requête commun à tous les SGBD",
+    "Un outil d'administration pour consulter ou modifier la base",
+    "Un SGBD payant utilisé surtout en entreprise",
+    "Un algorithme de chiffrement des mots de passe"
+   ],
+   "reponse": 1,
+   "explication": "Très sécurisé mais peu pratique pour les requêtes."
+  },
+  {
+   "question": "Que renvoie SELECT * FROM films ?",
+   "choix": [
+    "Le nombre de lignes de la table films",
+    "Le nom de la base contenant la table films",
+    "Seulement la première ligne de la table films",
+    "Toutes les colonnes de la table films"
+   ],
+   "reponse": 3,
+   "explication": "L'étoile désigne toutes les colonnes."
+  },
+  {
+   "question": "Dans une requête SQL, que précise le mot-clé FROM ?",
+   "choix": [
+    "L'ordre de tri des résultats",
+    "Ce que l'on cherche à afficher",
+    "Les tables où se trouve l'information",
+    "La condition à respecter par les lignes"
+   ],
+   "reponse": 2,
+   "explication": "SELECT = quoi, FROM = où, WHERE = condition, ORDER BY = tri."
+  },
+  {
+   "question": "Dans une requête SQL, que précise le mot-clé SELECT ?",
+   "choix": [
+    "La condition de jointure",
+    "Le tri à appliquer aux résultats",
+    "La table dans laquelle chercher",
+    "Ce que l'on cherche à afficher"
+   ],
+   "reponse": 3,
+   "explication": "SELECT = quoi, FROM = où."
+  },
+  {
+   "question": "Quel mot-clé trie les résultats d'une requête ?",
+   "choix": [
+    "ORDER BY",
+    "SELECT",
+    "WHERE",
+    "GROUP"
+   ],
+   "reponse": 0,
+   "explication": "Il est facultatif."
+  },
+  {
+   "question": "Quelle partie d'une requête est facultative parmi SELECT, FROM, WHERE et ORDER BY ?",
+   "choix": [
+    "WHERE seulement, car le tri est obligatoire",
+    "ORDER BY, car le tri n'est pas obligatoire",
+    "SELECT, car on peut tout afficher",
+    "FROM, car la table est déduite"
+   ],
+   "reponse": 1,
+   "explication": "Le cours range ORDER BY comme facultatif."
+  },
+  {
+   "question": "Que renvoie la requête ci-dessous ?\nSELECT nom_film FROM films WHERE id_genre = 4 AND annee > 2010",
+   "choix": [
+    "Le nombre de films de genre 4",
+    "Les films de genre 4 sortis avant 2010",
+    "Tous les films de genre 4 ou sortis après 2010",
+    "Les noms des films de genre 4 sortis après 2010"
+   ],
+   "reponse": 3,
+   "explication": "AND ajoute une condition supplémentaire."
+  },
+  {
+   "question": "Pourquoi « 2013 » et « deux mille treize » donnent-ils des résultats différents dans une recherche ?",
+   "choix": [
+    "Parce que le SGBD est strict sur ces termes",
+    "Parce que le SGBD ne lit que les chiffres",
+    "Parce que le SGBD ignore les mots saisis en lettres",
+    "Parce que le SGBD convertit les mots en nombres"
+   ],
+   "reponse": 0,
+   "explication": "D'où l'importance de l'homogénéité des données."
+  },
+  {
+   "question": "Pourquoi éclater l'information dans plusieurs tables ?",
+   "choix": [
+    "Pour supprimer les redondances",
+    "Pour éviter d'utiliser le langage SQL",
+    "Pour rendre les données plus difficiles à lire",
+    "Pour supprimer la nécessité des clés"
+   ],
+   "reponse": 0,
+   "explication": "Dans les années 80, le stockage est le défi technique : 5 Mo pour un disque dur."
+  },
+  {
+   "question": "Qu'est-ce qu'une clé primaire ?",
+   "choix": [
+    "L'identifiant d'une ligne dans sa table",
+    "Un champ qui répète les données d'une autre table",
+    "Un mot de passe qui protège la table",
+    "Une colonne qui contient les noms des tables"
+   ],
+   "reponse": 0,
+   "explication": "Elle évite les doublons."
+  },
+  {
+   "question": "Qu'est-ce qu'une clé étrangère (ou « clé secondaire » dans le cours) ?",
+   "choix": [
+    "Un mot de passe partagé entre deux tables",
+    "La clé primaire d'une autre table, pour créer le lien",
+    "Un identifiant unique propre à sa table",
+    "Une colonne qui contient des valeurs chiffrées"
+   ],
+   "reponse": 1,
+   "explication": "Exemple : id_realisateur dans la table Films."
+  },
+  {
+   "question": "Que signifie MCD ?",
+   "choix": [
+    "Modèle conceptuel de données",
+    "Mémoire de contrôle des données",
+    "Modèle de conception dynamique",
+    "Méthode de codage des données"
+   ],
+   "reponse": 0,
+   "explication": "Sa bonne compréhension permet de mieux construire la base."
+  },
+  {
+   "question": "Comment est construite une relation 1 : 1 ?",
+   "choix": [
+    "On supprime la clé primaire dans une table",
+    "La même clé primaire dans les deux tables, avec fusion possible",
+    "On place la clé primaire côté N",
+    "On crée obligatoirement une table de jonction"
+   ],
+   "reponse": 1,
+   "explication": "C'est la relation la moins utilisée."
+  },
+  {
+   "question": "Comment est construite une relation 1 : N ?",
+   "choix": [
+    "La clé primaire du côté 1 devient clé étrangère côté N",
+    "On crée une table de jonction entre les deux tables",
+    "On fusionne les deux tables en une seule",
+    "La clé primaire du côté N se retrouve côté 1"
+   ],
+   "reponse": 0,
+   "explication": "Exemple : Realisateurs (1) et Films (N)."
+  },
+  {
+   "question": "Comment est construite une relation N : N ?",
+   "choix": [
+    "On ajoute une clé étrangère dans l'une des deux tables",
+    "Une table de jonction reprend les clés primaires des deux tables",
+    "On supprime les clés primaires des deux tables",
+    "On fusionne les deux tables pour éviter la redondance"
+   ],
+   "reponse": 1,
+   "explication": "Exemple : la table Casting entre Films et Acteurs."
+  },
+  {
+   "question": "Quelle table de l'exemple des films est une table de jonction ?",
+   "choix": [
+    "Genre_film",
+    "Films",
+    "Casting",
+    "Commentaires"
+   ],
+   "reponse": 2,
+   "explication": "Casting = Id_film + Id_acteur."
+  },
+  {
+   "question": "Dans une table de jonction, qu'est-ce qui ne se répète jamais ?",
+   "choix": [
+    "Le même couple de clés",
+    "Une clé prise isolément",
+    "Une clé étrangère de l'une des tables",
+    "Le nom de la table"
+   ],
+   "reponse": 0,
+   "explication": "Une clé seule peut se répéter plusieurs fois."
+  },
+  {
+   "question": "Quel est le type de relation le plus courant ?",
+   "choix": [
+    "La relation 1 : 1",
+    "La relation N : N",
+    "La relation 0 : 0",
+    "La relation 1 : N"
+   ],
+   "reponse": 3,
+   "explication": "Elle permet d'aller chercher un complément d'information dans une autre table."
+  },
+  {
+   "question": "Quel est un intérêt de la relation 1 : N ?",
+   "choix": [
+    "Supprimer automatiquement les lignes côté N",
+    "Garder l'information côté N si le côté 1 est supprimé",
+    "Éviter d'utiliser une clé primaire",
+    "Fusionner les deux tables en une seule"
+   ],
+   "reponse": 1,
+   "explication": "Selon le cours, l'information reste en cas de suppression côté 1."
+  },
+  {
+   "question": "Quelle table est la moins lisible pour l'humain ?",
+   "choix": [
+    "La table qui contient les désignations",
+    "La table de jonction d'un N : N",
+    "Une table fusionnée d'une relation 1 : 1",
+    "La table côté 1 d'une relation 1 : N"
+   ],
+   "reponse": 1,
+   "explication": "Elle ne contient que des couples de clés."
+  },
+  {
+   "question": "Qu'est-ce qu'une jointure ?",
+   "choix": [
+    "Le tri des lignes d'une table sur une colonne",
+    "La suppression des doublons dans une table",
+    "La fusion définitive de deux tables en une seule",
+    "Le rapprochement de deux tables sur un champ commun"
+   ],
+   "reponse": 3,
+   "explication": "Les noms de champs ont peu d'importance."
+  },
+  {
+   "question": "Que se passe-t-il si on oublie la condition de jointure dans un SELECT sur deux tables ?",
+   "choix": [
+    "Le SGBD joint automatiquement sur la clé primaire",
+    "Le SGBD renvoie uniquement la première table",
+    "Le SGBD renvoie toutes les combinaisons possibles",
+    "Le SGBD renvoie une erreur de syntaxe"
+   ],
+   "reponse": 2,
+   "explication": "Produit de toutes les lignes de l'une avec toutes celles de l'autre."
+  },
+  {
+   "question": "Dans la requête ci-dessous, quelle condition réalise la jointure ?\nSELECT nom_film, designation_genre FROM film, genre_film WHERE film.id_genre = genre_film.id_genre AND designation_genre = 'horreur'",
+   "choix": [
+    "FROM film, genre_film",
+    "SELECT nom_film, designation_genre",
+    "designation_genre = 'horreur'",
+    "film.id_genre = genre_film.id_genre"
+   ],
+   "reponse": 3,
+   "explication": "Égalité clé primaire / clé étrangère. La seconde condition filtre."
+  },
+  {
+   "question": "Dans cette même requête, à quoi sert designation_genre = 'horreur' ?",
+   "choix": [
+    "À joindre les tables film et genre_film",
+    "À trier les films par genre",
+    "À garder uniquement les films « horreur »",
+    "À afficher le genre de tous les films"
+   ],
+   "reponse": 2,
+   "explication": "C'est une condition de filtre ajoutée avec AND."
+  },
+  {
+   "question": "Quelle jointure faut-il pour obtenir le nom du réalisateur d'un film à partir de la table Films ?",
+   "choix": [
+    "Films.Id_realisateur = Realisateurs.Id_realisateur",
+    "Films.Id_genre = Realisateurs.Id_realisateur",
+    "Films.Id_film = Realisateurs.Id_realisateur",
+    "Films.Nom_film = Realisateurs.Nom_realisateur"
+   ],
+   "reponse": 0,
+   "explication": "Clé étrangère de Films = clé primaire de Realisateurs."
+  },
+  {
+   "question": "Pour savoir dans quels films joue un acteur, par quelle table faut-il passer ?",
+   "choix": [
+    "Par la table Genre_film, qui contient les désignations",
+    "Par la table Casting, qui relie Films et Acteurs",
+    "Par la table Commentaires, qui contient les avis",
+    "Par la table Realisateurs, qui contient les dates"
+   ],
+   "reponse": 1,
+   "explication": "Relation N : N entre Films et Acteurs."
+  },
+  {
+   "question": "Cas : un film a plusieurs acteurs et un acteur joue dans plusieurs films. Quelle relation ?",
+   "choix": [
+    "1 : N, avec clé étrangère dans Acteurs",
+    "1 : N, avec clé étrangère dans Films",
+    "N : N, avec une table de jonction",
+    "1 : 1, avec fusion des tables"
+   ],
+   "reponse": 2,
+   "explication": "Chaque côté peut avoir plusieurs correspondances."
+  },
+  {
+   "question": "Cas : un film a un seul réalisateur, mais un réalisateur peut avoir réalisé plusieurs films. Quelle relation ?",
+   "choix": [
+    "1 : N, avec l'identifiant du film dans Realisateurs",
+    "1 : 1, avec fusion des tables",
+    "N : N, avec une table de jonction",
+    "1 : N, avec l'identifiant du réalisateur dans Films"
+   ],
+   "reponse": 3,
+   "explication": "La clé étrangère se met côté N."
+  },
+  {
+   "question": "Cas : un client a un seul compte et un compte appartient à un seul client. Quelle relation ?",
+   "choix": [
+    "N : 1, avec fusion impossible",
+    "1 : 1, avec fusion possible",
+    "N : N, avec une table de jonction",
+    "1 : N, avec une clé étrangère côté 1"
+   ],
+   "reponse": 1,
+   "explication": "Même clé primaire dans les deux tables."
+  },
+  {
+   "question": "Pourquoi le champ Genre est-il rangé dans une table séparée Genre_film ?",
+   "choix": [
+    "Pour empêcher de joindre les tables entre elles",
+    "Pour que le genre ne puisse jamais être modifié",
+    "Pour ne pas répéter la désignation sur chaque film",
+    "Pour pouvoir saisir deux genres dans la même case"
+   ],
+   "reponse": 2,
+   "explication": "Films ne garde que Id_genre."
+  },
+  {
+   "question": "Comment sécurise-t-on l'accès à une base de données ?",
+   "choix": [
+    "Par l'absence de mise à jour pour éviter les bugs",
+    "Par un mot de passe simple facile à retenir",
+    "Par une adresse de base de données secrète et rien d'autre",
+    "Par login / mot de passe, mises à jour et interface sécurisée"
+   ],
+   "reponse": 3,
+   "explication": "Il faut aussi connaître l'adresse de la base."
+  },
+  {
+   "question": "Selon le cours, quelle est la cause d'intrusion la plus fréquente ?",
+   "choix": [
+    "Un virus installé sur le serveur (8 fois sur 10)",
+    "Un couple login / mot de passe trop simple",
+    "Une faille inconnue du SGBD (8 fois sur 10)",
+    "Une coupure de réseau (8 fois sur 10)"
+   ],
+   "reponse": 1,
+   "explication": "Les robots testent des dictionnaires de mots de passe."
+  },
+  {
+   "question": "Qu'est-ce qu'un mot de passe « fort » selon le cours ?",
+   "choix": [
+    "Un mot de passe avec minuscule, majuscule, chiffre, symbole",
+    "Un mot de passe identique pour tous les sites",
+    "Un mot de passe composé d'un mot du dictionnaire",
+    "Un mot de passe contenant sa date de naissance"
+   ],
+   "reponse": 0,
+   "explication": "Éviter 12345678, AZERTY, etc."
+  },
+  {
+   "question": "Que désigne le social engineering dans le cours ?",
+   "choix": [
+    "Concevoir un MCD avec les utilisateurs",
+    "Chiffrer les données personnelles d'une base",
+    "Récupérer des informations personnelles (réseaux sociaux) pour deviner un mot de passe",
+    "Programmer une interface d'administration"
+   ],
+   "reponse": 2,
+   "explication": "Date de naissance, ville, conjoint, nom du chien…"
+  },
+  {
+   "question": "Que font les robots et pirates avec les dictionnaires de données ?",
+   "choix": [
+    "Ils testent tous les mots du dictionnaire et les mots de passe connus",
+    "Ils effacent les tables pour libérer de la place",
+    "Ils chiffrent les données du serveur",
+    "Ils cherchent l'adresse de la base de données"
+   ],
+   "reponse": 0,
+   "explication": "Exemple : GODBLESSYOU, utilisé sur 1 serveur sur 10 dans les années 2000 aux États-Unis."
+  },
+  {
+   "question": "Pourquoi un outil développé en interne peut-il poser un problème de sécurité ?",
+   "choix": [
+    "Un outil interne ne peut pas accéder à la base",
+    "Un outil interne n'a pas besoin de mot de passe",
+    "Un mauvais développement peut permettre des actions non voulues, comme vider la base",
+    "Un outil interne est toujours plus sûr qu'un outil externe"
+   ],
+   "reponse": 2,
+   "explication": "Il ne faut pas pouvoir vider la base par erreur."
+  },
+  {
+   "question": "Peut-on garantir à 100 % la sécurité d'une base de données ?",
+   "choix": [
+    "Oui, avec un mot de passe fort et un antivirus",
+    "Non, aucune personne ni entreprise ne peut le garantir",
+    "Oui, si le SGBD est payant",
+    "Oui, si la base est hébergée dans une entreprise"
+   ],
+   "reponse": 1,
+   "explication": "Tout ce que l'homme fait, il peut le défaire."
+  },
+  {
+   "question": "Pourquoi la plupart des requêtes d'un site sont-elles écrites dans le code de l'outil ?",
+   "choix": [
+    "Pour éviter d'utiliser le langage SQL",
+    "Pour empêcher l'utilisateur de lire les données",
+    "Pour automatiser des saisies fastidieuses, souvent avec des arguments",
+    "Pour remplacer le SGBD par une page web"
+   ],
+   "reponse": 2,
+   "explication": "Exemple : trier selon une ville ou un moyen de paiement."
+  },
+  {
+   "question": "Pourquoi une requête simple fonctionne-t-elle sur tous les SGBD alors qu'une requête pointue peut nécessiter une adaptation ?",
+   "choix": [
+    "Parce que certaines fonctionnalités ont été développées selon le contexte de chaque SGBD",
+    "Parce que les requêtes simples sont ignorées par les SGBD",
+    "Parce que les requêtes pointues ne s'écrivent pas en SQL",
+    "Parce que chaque SGBD utilise un langage différent"
+   ],
+   "reponse": 0,
+   "explication": "Surtout au niveau de la syntaxe."
+  },
+  {
+   "question": "Pourquoi les SGBD sont-ils mis à jour en permanence ?",
+   "choix": [
+    "Pour augmenter la capacité des disques",
+    "Pour combler des failles de sécurité du code source",
+    "Pour changer le langage de requête",
+    "Pour supprimer les mots de passe"
+   ],
+   "reponse": 1,
+   "explication": "Éviter que quelqu'un profite d'un bug pour accéder aux données."
+  },
+  {
+   "question": "Cas : on veut afficher les films d'horreur avec leur genre. Quelle requête est correcte ?",
+   "choix": [
+    "SELECT nom_film, designation_genre FROM film, genre_film WHERE film.id_genre = genre_film.id_genre AND designation_genre = 'horreur'",
+    "SELECT * FROM genre_film WHERE id_genre = horreur",
+    "SELECT nom_film FROM film WHERE designation_genre = 'horreur'",
+    "SELECT nom_film, designation_genre FROM film, genre_film"
+   ],
+   "reponse": 0,
+   "explication": "Il faut la jointure et le filtre."
+  },
+  {
+   "question": "Cas : la requête SELECT nom_film, designation_genre FROM film, genre_film renvoie un très grand nombre de lignes. Pourquoi ?",
+   "choix": [
+    "La clé primaire est manquante dans film",
+    "Il n'y a pas de condition de jointure, donc toutes les combinaisons apparaissent",
+    "Le SGBD a dupliqué les films dans la base",
+    "Le SGBD n'accepte pas deux tables dans FROM"
+   ],
+   "reponse": 1,
+   "explication": "Absence de jointure."
+  },
+  {
+   "question": "Cas : on veut les films sortis après 2010 triés par nom. Quelle requête ?",
+   "choix": [
+    "SELECT nom_film FROM films WHERE annee > 2010 ORDER BY nom_film",
+    "SELECT nom_film FROM films ORDER BY annee > 2010",
+    "SELECT nom_film WHERE annee > 2010 FROM films",
+    "SELECT * FROM films ORDER BY WHERE annee > 2010"
+   ],
+   "reponse": 0,
+   "explication": "L'ordre est SELECT, FROM, WHERE, ORDER BY."
+  }
+ ]
+}

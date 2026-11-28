@@ -1,0 +1,2798 @@
+{
+  "titre": "Études et diagnostic en marketing",
+  "questions": [
+    {
+      "question": "Quel est le rôle de l'information dans l'entreprise ?",
+      "choix": [
+        "Garantir à 100 % la réussite des décisions marketing, quand l'information est bien collectée",
+        "Remplacer la décision du dirigeant par une recommandation automatique issue des études menées",
+        "Réduire les coûts de production des produits, grâce à des données plus précises sur les clients",
+        "Prendre des décisions (opportunités, problèmes, actions marketing) et évaluer les résultats des actions menées"
+      ],
+      "reponse": 3,
+      "explication": "Prendre des décisions = identifier les opportunités et les problèmes marketing, améliorer la compréhension des mécanismes marketing, générer et affiner des actions. Évaluer les résultats = évaluer les actions et contrôler la performance."
+    },
+    {
+      "question": "Que cherche-t-on à connaître par l'information ?",
+      "choix": [
+        "Les décisions que les concurrents prendront, à partir de leurs communications et de leurs prix publics",
+        "Uniquement les opinions des consommateurs, sans tenir compte de leurs comportements observables",
+        "Le réel : des faits (phénomènes, comportements) et des facteurs psychologiques (attitudes, intentions, pensées)",
+        "Uniquement des faits chiffrés (ventes, chiffre d'affaires, parts de marché) liés à l'activité de l'entreprise"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "À quoi l'information est-elle nécessaire ?",
+      "choix": [
+        "Remplacer la décision du dirigeant par celle d'un cabinet de conseil extérieur",
+        "Les décrire (ex. dénombrer des consommateurs potentiels)",
+        "Les expliquer et donc les anticiper (ex. hiérarchiser les facteurs explicatifs)",
+        "Garantir que les résultats futurs seront toujours conformes aux prévisions faites",
+        "Comprendre les phénomènes qui nous entourent (ex. ce que souhaitent les consommateurs)"
+      ],
+      "reponse": [
+        "Les décrire (ex. dénombrer des consommateurs potentiels)",
+        "Les expliquer et donc les anticiper (ex. hiérarchiser les facteurs explicatifs)",
+        "Comprendre les phénomènes qui nous entourent (ex. ce que souhaitent les consommateurs)"
+      ]
+    },
+    {
+      "question": "De quelle information a-t-on besoin ? Que doit-on faire ?",
+      "choix": [
+        "Collecter toute l'information disponible, car trop d'information n'est jamais dommageable à l'entreprise",
+        "Se limiter au minimum, car l'information supplémentaire ne coûte jamais rien à l'entreprise",
+        "Privilégier l'information la plus récente, quel que soit son coût de collecte pour l'entreprise",
+        "Un arbitrage entre l'information voulue et ce qui est possible, nécessaire et abordable en termes de coûts"
+      ],
+      "reponse": 3,
+      "explication": "Toute entreprise a des ressources limitées et doit les optimiser. Les coûts de l'information supplémentaire s'élèvent rapidement. Trop d'information peut être aussi dommageable que trop peu."
+    },
+    {
+      "question": "Comment se procure-t-on l'information selon qu'elle existe déjà ou non ?",
+      "choix": [
+        "Existante comme non connue : on la produit dans les deux cas, en menant une enquête de terrain",
+        "Existante : on achète toujours une étude ; non connue : on abandonne la recherche d'information",
+        "Existante : on la retrouve (fiable ?) ; non connue : on la produit (résultat juste ?)",
+        "Existante : on la produit soi-même (est-elle fiable ?) ; non connue : on la retrouve dans la littérature"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète du cours : Existante : on la retrouve (est-elle fiable ?) ; non connue : on la produit en étudiant le phénomène (le résultat sera-t-il juste ?)"
+    },
+    {
+      "question": "Quels sont les principes clés sur la « valeur » de l'information ?",
+      "choix": [
+        "Elle procure le pouvoir et, comme lui, ne se partage guère",
+        "Elle prend elle-même la décision à la place du dirigeant de l'entreprise",
+        "Elle alimente la décision stratégique : c'est un support à la décision",
+        "Elle accroît la probabilité de prendre la bonne décision, sans rien garantir à 100 %",
+        "Elle garantit à 100 % la réussite d'une décision, si elle est fiable et récente"
+      ],
+      "reponse": [
+        "Elle procure le pouvoir et, comme lui, ne se partage guère",
+        "Elle alimente la décision stratégique : c'est un support à la décision",
+        "Elle accroît la probabilité de prendre la bonne décision, sans rien garantir à 100 %"
+      ]
+    },
+    {
+      "question": "Peut-on prendre une décision qui ne suit pas les recommandations des études ?",
+      "choix": [
+        "Oui, mais la qualité d'une décision ne dépasse que rarement celle de l'information sur laquelle elle repose",
+        "Oui, et la qualité d'une décision dépasse souvent celle de l'information qui la fonde",
+        "Non, car c'est l'information qui prend elle-même la décision stratégique à la place du dirigeant",
+        "Non : une décision doit toujours suivre les recommandations des études, sans aucune exception"
+      ],
+      "reponse": 0,
+      "explication": "D'après tes notes : anticiper avant tout le monde des inversions de tendance, malgré ce que disent les études, peut permettre de se différencier de la masse des autres entreprises."
+    },
+    {
+      "question": "Qu'est-ce que la connaissance dans le cours ?",
+      "choix": [
+        "On peut décider sans aucune information, car une bonne décision ne dépend pas de l'information",
+        "On a besoin de toute l'information possible pour décider, et elle est toujours précise et sûre",
+        "On a besoin d'information pour décider, et elle suffit à garantir la vérité de la décision prise",
+        "Besoin d'information pour décider, mais elle n'est pas toujours précise ni sûre"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète : On a besoin d'information pour décider ; une bonne information aide à de bonnes décisions, mais elle n'est pas toujours précise ni sûre. La plupart du temps, on doit juste prendre de meilleures décisions que les autres : on a besoin d'un peu plus d'information que les autres."
+    },
+    {
+      "question": "Que se passe-t-il quand on décide en l'absence d'information ?",
+      "choix": [
+        "C'est impossible, car aucune décision ne peut être prise sans information préalable",
+        "C'est un pari, risqué par définition : la plupart du temps on décide sans savoir comment cela va tourner",
+        "C'est une certitude, puisque l'absence d'information supprime toute possibilité de se tromper",
+        "C'est une conviction, puisque la décision repose alors uniquement sur les croyances du décideur"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Qu'est-ce que la certitude ?",
+      "choix": [
+        "Ce qui a à voir avec le risque : la probabilité de se tromper quand on décide sans information",
+        "Ce qui a à voir avec la vérité : est-ce que ce que je sais est vrai ? Comment puis-je en être sûr ?",
+        "Ce qui a à voir avec la connaissance : la quantité d'information dont dispose le décideur",
+        "Ce qui a à voir avec les croyances : ma propre appréciation de ce qui est vrai ou faux"
+      ],
+      "reponse": 1,
+      "explication": "La plupart du temps on reste incertain, mais en être conscient aide."
+    },
+    {
+      "question": "Qu'est-ce que la conviction ?",
+      "choix": [
+        "Une information vérifiée et recoupée auprès de plusieurs sources indépendantes et fiables",
+        "Un pari risqué pris en l'absence d'information sur la situation à laquelle on est confronté",
+        "Ce qui a à voir avec la vérité : savoir si ce que je sais est vrai et comment en être sûr",
+        "Ce qui touche aux croyances : ma perception de ce qui est vrai, qui peut être fausse"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète : Ce qui a à voir avec les croyances : ma propre appréciation de ce qui est vrai, qui peut être très forte et très fausse. La conviction n'est pas la vérité : celle d'une chose vraie est bonne, celle d'une chose fausse est mauvaise (route vers l'erreur, voire le fascisme)."
+    },
+    {
+      "question": "Comment s'assurer de la qualité de l'information ?",
+      "choix": [
+        "S'assurer de la qualité des instruments de mesure : fiabilité et validité",
+        "Recueillir l'information selon une démarche scientifique",
+        "Interroger les bonnes personnes, étudier les bons phénomènes",
+        "Se limiter à une seule source pour éviter toute contradiction",
+        "Privilégier toujours la source la plus ancienne, jugée fondatrice",
+        "Évaluer les sources de l'information et recouper"
+      ],
+      "reponse": [
+        "S'assurer de la qualité des instruments de mesure : fiabilité et validité",
+        "Recueillir l'information selon une démarche scientifique",
+        "Interroger les bonnes personnes, étudier les bons phénomènes",
+        "Évaluer les sources de l'information et recouper"
+      ]
+    },
+    {
+      "question": "Comment définit-on les études et recherches en marketing ?",
+      "choix": [
+        "Une collecte ponctuelle d'opinions auprès de quelques clients, sans démarche scientifique particulière",
+        "Un outil réservé au contrôle de la performance, après la mise en œuvre des décisions marketing",
+        "Une méthode qui remplace la décision du dirigeant par les recommandations d'un institut d'études extérieur",
+        "Une approche systématique de collecte et d'analyse de données sur une situation marketing, pour décider et réduire le risque"
+      ],
+      "reponse": 3,
+      "explication": "Définition du cours : approche systématique de développement, de collecte, d'analyse et de remontée de données et d'informations concernant une situation marketing spécifique ; elle aide à la prise de décision et réduit le risque."
+    },
+    {
+      "question": "Quelle différence entre étude de marché et études marketing ?",
+      "choix": [
+        "Étude de marché : environnement immédiat (clients, fournisseurs) ; études marketing : questions fondamentales et environnement élargi",
+        "Étude de marché : questions fondamentales et environnement élargi ; études marketing : environnement immédiat",
+        "Étude de marché : qualitative uniquement ; études marketing : quantitative uniquement",
+        "Étude de marché : données secondaires uniquement ; études marketing : données primaires uniquement"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Pourquoi les études sont-elles utilisées ? Citez des utilités.",
+      "choix": [
+        "Outil de communication client et indicateur de performance",
+        "Conseil externe (vision, recommandation) et redécouverte de son métier avec un œil neuf",
+        "Faire des choix tactiques et nourrir les outils d'analyse stratégique",
+        "Créer un consensus autour d'un projet, ou contre les résultats",
+        "Remplacer le système d'information interne de l'entreprise"
+      ],
+      "reponse": [
+        "Outil de communication client et indicateur de performance",
+        "Conseil externe (vision, recommandation) et redécouverte de son métier avec un œil neuf",
+        "Faire des choix tactiques et nourrir les outils d'analyse stratégique",
+        "Créer un consensus autour d'un projet, ou contre les résultats"
+      ]
+    },
+    {
+      "question": "Quelle est la place des études dans la démarche marketing ?",
+      "choix": [
+        "Décider seulement : les études sont réservées au marketing opérationnel, après la mise en œuvre",
+        "Connaître seulement : les études ne servent ni à décider ni à contrôler les politiques marketing",
+        "Contrôler seulement : les études servent uniquement à mesurer la performance des actions passées",
+        "Connaître le marché, décider (stratégie), puis contrôler l'efficacité des politiques"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète : Connaître le marché, l'environnement, les consommateurs et la concurrence ; décider (marketing stratégique) ; contrôler l'efficacité des politiques. Cycle Connaître → Décider → Contrôler."
+    },
+    {
+      "question": "Quels sont les objectifs des études ?",
+      "choix": [
+        "Constituer une fin en soi pour l'équipe marketing",
+        "Déterminer des actions et les prioriser",
+        "Se substituer au plan d'action de l'entreprise",
+        "Aider à la prise de décision : comprendre, décrire, expliquer, mesurer, prévoir, vérifier",
+        "Enrichir le système d'information de l'entreprise (marché, tendances, attentes)",
+        "Éclairer les choix à effectuer (produit, prix, services, canaux, communication)"
+      ],
+      "reponse": [
+        "Déterminer des actions et les prioriser",
+        "Aider à la prise de décision : comprendre, décrire, expliquer, mesurer, prévoir, vérifier",
+        "Enrichir le système d'information de l'entreprise (marché, tendances, attentes)",
+        "Éclairer les choix à effectuer (produit, prix, services, canaux, communication)"
+      ]
+    },
+    {
+      "question": "Les études sont-elles une fin en soi ?",
+      "choix": [
+        "Non : elles doivent déboucher sur un plan d'action",
+        "Non : elles doivent déboucher sur un rapport écrit",
+        "Oui : leur but est d'enrichir la connaissance du marché",
+        "Oui : elles remplacent les décisions marketing"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Quelle est la logique de la recherche d'information (ce qu'on cherche) ?",
+      "choix": [
+        "Explorer si le phénomène est inconnu, décrire pour une idée précise et fidèle, expliquer/prévoir pour établir des liens causaux",
+        "Expliquer si le phénomène est inconnu, décrire pour établir des liens causaux, explorer pour une idée précise",
+        "Explorer pour mesurer le poids des variables, décrire pour comprendre en profondeur, expliquer pour créer des idées",
+        "Décrire si le phénomène est inconnu, explorer pour une idée précise, expliquer pour établir des liens causaux"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Quelle différence entre un problème marketing et un problème d'étude ?",
+      "choix": [
+        "Problème marketing : décisions (« Qu'est-ce que je dois faire ? ») ; problème d'étude : informations (« Qu'est-ce que je dois savoir ? »)",
+        "Il n'y a aucune différence : les deux désignent la même question posée à l'équipe marketing",
+        "Problème marketing : résultats (« Qu'est-ce que j'ai obtenu ? ») ; problème d'étude : méthodes (« Comment collecter ? »)",
+        "Problème marketing : informations (« Qu'est-ce que je dois savoir ? ») ; problème d'étude : décisions (« Qu'est-ce que je dois faire ? »)"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Mini-cas : une compagnie d'eau minérale se demande « doit-on faire évoluer nos packagings ? ». Comment traduire ce problème marketing en question d'étude ?",
+      "choix": [
+        "Calculer la taille d'échantillon d'un questionnaire sur le goût de l'eau minérale auprès des consommateurs",
+        "Mesurer la notoriété de la marque auprès des distributeurs, avec un panel de consommateurs",
+        "Réaliser une expérimentation avec groupe de contrôle sur le prix de vente des bouteilles d'eau",
+        "Regarder et analyser les concurrents en rayon qui ont changé de packaging, avec une analyse PESTEL"
+      ],
+      "reponse": 3,
+      "explication": "Problème marketing = décision (faire évoluer ou non le packaging) ; problème d'étude = information à obtenir. Réponse reprise de tes notes de cours."
+    },
+    {
+      "question": "Quelle étude correspond à un lancement de produit ?",
+      "choix": [
+        "Prix psychologique, élasticité et test de prix auprès de clients",
+        "Mesure de notoriété, suivi de publicité et tests publicitaires",
+        "Test de concept et de produit, prévisions de ventes",
+        "Analyse des attentes des clients et perception des marques concurrentes"
+      ],
+      "reponse": 2,
+      "explication": "Positionnement : analyse des attentes des clients et de la perception des marques concurrentes. Définition de prix : prix psychologique, élasticité, test de prix."
+    },
+    {
+      "question": "Quelle est l'activité d'études marketing la plus fréquente dans le top 10 (BMRA) ?",
+      "choix": [
+        "La mesure et le suivi de notoriété de marque ou de publicité",
+        "La mesure de marché, en tête du top 10 des activités d'études",
+        "Le développement de nouveau produit et le test de concept",
+        "L'étude de satisfaction, y compris le mystery shopping"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète : La mesure de marché. Ordre du top 10 : mesure de marché, nouveau produit/test de concept, notoriété, satisfaction, usages et attitudes, recherche média, tests publicitaires, études sociales pour les instances publiques, réputation de marque/image corporate, études omnibus."
+    },
+    {
+      "question": "Selon quels axes classe-t-on les études en marketing ?",
+      "choix": [
+        "Par coût (faible/élevé), par durée (courte/longue) et par taille d'échantillon (réduit/important)",
+        "Par source (interne/externe), par institut (public/privé) et par support (papier/numérique)",
+        "Par source, par objectif de connaissance et par méthodologie (quali/quanti)",
+        "Par client (B2B/B2C), par secteur (biens/services) et par zone géographique (France/international)"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète du cours : Par source (primaire/secondaire), par objectif (exploratoire, descriptif, causal) et par méthodologie (qualitative/quantitative)"
+    },
+    {
+      "question": "Quelle différence entre données secondaires et données primaires ?",
+      "choix": [
+        "Secondaires : toujours externes à l'entreprise ; primaires : toujours internes à l'entreprise",
+        "Secondaires : toujours chiffrées ; primaires : toujours qualitatives, issues d'entretiens",
+        "Secondaires : recueillies pour la situation particulière ; primaires : déjà existantes dans l'entreprise",
+        "Secondaires : déjà existantes ; primaires : recueillies pour une situation particulière"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète du cours : Secondaires : déjà existantes (internes ou externes) ; primaires : non publiées, recueillies pour répondre à une situation particulière"
+    },
+    {
+      "question": "Quelles sont les principales sources internes de la recherche documentaire ?",
+      "choix": [
+        "Études sectorielles d'un institut d'études économiques privé",
+        "Équipes de vente et de service à la clientèle, service comptabilité",
+        "Articles scientifiques publiés avec comité de lecture",
+        "Budgets marketing, développement et amélioration des 4P",
+        "Profil de la clientèle, bases de données clients, habitudes de consommation",
+        "Indicateurs de performance (ventes, inventaires), recherches antérieures"
+      ],
+      "reponse": [
+        "Équipes de vente et de service à la clientèle, service comptabilité",
+        "Budgets marketing, développement et amélioration des 4P",
+        "Profil de la clientèle, bases de données clients, habitudes de consommation",
+        "Indicateurs de performance (ventes, inventaires), recherches antérieures"
+      ]
+    },
+    {
+      "question": "Mini-cas : vous voulez connaître le nombre d'hypermarchés en France. Quelles sont les sources secondaires et primaires ?",
+      "choix": [
+        "Secondaires : Wikipedia, LSA, panel Nielsen ; primaires : vous les comptez ou interrogez les centrales",
+        "Secondaires comme primaires : Wikipedia, LSA, panel Nielsen et centrales d'achat",
+        "Secondaires : vous interrogez les centrales ; primaires : Wikipedia et LSA",
+        "Secondaires : vous les comptez ; primaires : Wikipedia, LSA, panel Nielsen"
+      ],
+      "reponse": 0,
+      "explication": "Réponse complète du cours : Secondaires : Wikipedia, LSA, panel Nielsen ; primaires : vous les comptez ou vous interrogez les centrales"
+    },
+    {
+      "question": "Quels sont les avantages et inconvénients des données secondaires ?",
+      "choix": [
+        "Avantages : disponibles, rapides, peu coûteuses ; inconvénients : pas adaptées pile au besoin, souvent générales",
+        "Avantages : très précises et sur mesure ; inconvénients : longues à obtenir et très coûteuses",
+        "Avantages : toujours récentes et fiables ; inconvénients : disponibles seulement en interne",
+        "Avantages : objectives et exhaustives ; inconvénients : limitées aux comportements d'achat"
+      ],
+      "reponse": 0,
+      "explication": "Réponse complète du cours : Avantages : disponibles, rapides, peu coûteuses ; inconvénients : ne correspondent pas au besoin, souvent générales, pas toujours récentes"
+    },
+    {
+      "question": "Comment évaluer les informations secondaires ?",
+      "choix": [
+        "Prix d'achat du document",
+        "Qualité de la méthodologie employée (collecte et analyses)",
+        "Qualité des sources",
+        "Nombre de pages du rapport",
+        "Consensus, qui renforce la reconnaissance de la qualité de l'information",
+        "Récence (attention à la dimension fondatrice de certaines sources anciennes)"
+      ],
+      "reponse": [
+        "Qualité de la méthodologie employée (collecte et analyses)",
+        "Qualité des sources",
+        "Consensus, qui renforce la reconnaissance de la qualité de l'information",
+        "Récence (attention à la dimension fondatrice de certaines sources anciennes)"
+      ]
+    },
+    {
+      "question": "Qu'est-ce qui garantit la qualité d'un article scientifique comme source ?",
+      "choix": [
+        "Sa publication dans une revue scientifique avec comité de lecture, et la réputation de la revue",
+        "Sa publication sur un blog d'expert, avec de nombreux commentaires de lecteurs spécialisés",
+        "Sa citation dans la presse, avec de nombreuses reprises sur les réseaux sociaux",
+        "Sa rédaction par un consommateur directement concerné par le sujet de l'étude"
+      ],
+      "reponse": 0,
+      "explication": "Autres sources : individus (tweets, réseaux sociaux, récits de vie), parole d'experts (blogs), articles de presse (contextualisation), études descriptives (panels, enquêtes), livres, monographies."
+    },
+    {
+      "question": "Que doit-on faire face à des informations secondaires, souvent générales ou anciennes ?",
+      "choix": [
+        "Les utiliser telles quelles, car elles sont toujours fiables et correspondent au besoin",
+        "Les compléter par une seule source récente, sans vérifier la convergence des résultats",
+        "Évaluer leur qualité et recouper : utiliser plusieurs sources et vérifier leur convergence",
+        "Les ignorer et produire systématiquement des données primaires, plus rapides à obtenir"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Quelles sont les méthodes de collecte des informations primaires ?",
+      "choix": [
+        "Recherche documentaire, panels existants et achat d'études sectorielles auprès d'instituts privés",
+        "Observation uniquement, car elle est objective et s'applique à tous types de phénomènes",
+        "Observation, méthodes non directives (entretiens, tables rondes, analyses textuelles) et enquêtes par questionnaire",
+        "Questionnaires uniquement, car les méthodes non directives ne produisent pas de données primaires"
+      ],
+      "reponse": 2,
+      "explication": "L'observation est objective mais limitée aux comportements et complexe à mettre en œuvre. Les comportements déclarés ne sont pas des comportements réels."
+    },
+    {
+      "question": "Que distinguent les trois types d'études selon l'objectif ?",
+      "choix": [
+        "Exploratoire : décrire une réalité sur échantillon ; descriptive : valider des liens causaux ; explicative : comprendre",
+        "Exploratoire : valider des liens causaux ; descriptive : comprendre ; explicative : décrire sur échantillon",
+        "Exploratoire, descriptive et explicative : les trois visent à mesurer des relations entre variables",
+        "Exploratoire : comprendre un phénomène mal connu ; descriptive : décrire une réalité sur échantillon ; explicative : valider des liens causaux"
+      ],
+      "reponse": 3,
+      "explication": "De l'objectif dépendent la méthodologie, la nature des données et le type d'analyse."
+    },
+    {
+      "question": "Quel type d'étude pour un niveau de connaissance nul ou faible ?",
+      "choix": [
+        "Une étude descriptive : décrire et mesurer",
+        "Une étude exploratoire : explorer, découvrir, identifier",
+        "Une étude causale : expliquer et établir des liens",
+        "Une étude de contrôle : évaluer la performance"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Que fournit une étude exploratoire ?",
+      "choix": [
+        "Des données qualitatives, par méthodes semi-structurées ; elle prépare une recherche descriptive",
+        "Des données chiffrées sur un échantillon représentatif ; elle mesure la taille des segments de marché",
+        "Des données quantitatives, avec des méthodes structurées ; elle valide des liens de cause à effet",
+        "Des données secondaires uniquement ; elle remplace la collecte de données primaires par l'entreprise"
+      ],
+      "reponse": 0,
+      "explication": "Réponse complète du cours : Des données qualitatives, avec des méthodes semi-structurées ; elle prépare une recherche descriptive et aide à définir un problème"
+    },
+    {
+      "question": "Que fournit une étude descriptive ?",
+      "choix": [
+        "Des données qualitatives, avec des méthodes semi-structurées ; elle prépare une recherche exploratoire",
+        "Des données quantitatives, avec des méthodes de collecte structurées ; elle fait appel à la notion d'échantillon",
+        "Des idées nouvelles, obtenues par discussion de groupe sans recours à un échantillon",
+        "Des liens de cause à effet, établis par expérimentation avec contrôle des variables externes"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Que caractérise une recherche causale ?",
+      "choix": [
+        "Elle crée des idées nouvelles : très souple, elle repose uniquement sur des méthodes qualitatives",
+        "Elle débroussaille un phénomène émergent : plus souple, elle suppose une connaissance nulle de la situation",
+        "Elle décrit une réalité sur échantillon : moins spécialisée, elle suppose un niveau de connaissance moyen",
+        "Elle explique des relations entre variables : rigide, spécialisée, et suppose une bonne connaissance préalable"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète du cours : Elle explique des relations entre variables : plus rigide et spécialisée, elle suppose une bonne connaissance préalable de la situation"
+    },
+    {
+      "question": "Quelles sont les trois grandes familles d'études par méthodologie ?",
+      "choix": [
+        "Exploratoires (qualitatives), descriptives (panels) et prédictives (modèles économétriques)",
+        "Documentaires (secondaires), observationnelles (comportements) et déclaratives (questionnaires)",
+        "Qualitatives (exploratoire), quantitatives descriptives et quantitatives causales (expérimentation)",
+        "Internes (système d'information), externes (instituts) et mixtes (partenariats)"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Quelle différence entre études ad hoc et études longitudinales ?",
+      "choix": [
+        "Les études ad hoc sont toujours qualitatives ; les longitudinales sont toujours exploratoires",
+        "Les études ad hoc sont des panels suivis dans le temps ; les longitudinales répondent à un problème précis",
+        "Les études ad hoc (quali ou quanti) répondent à un problème précis ; les études longitudinales sont des panels suivis dans le temps",
+        "Il n'y a aucune différence : les deux désignent des études menées une seule fois par l'entreprise"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Quelles sont les étapes de la logique d'une étude ?",
+      "choix": [
+        "Rapport d'étude, puis étude quantitative, puis étude qualitative, puis définition du problème",
+        "Étude quantitative, puis étude qualitative, puis recherche documentaire, puis définition du problème",
+        "Étude qualitative, puis définition du problème, puis étude quantitative, puis recherche documentaire",
+        "Définir le problème, pré-enquête documentaire, étude qualitative, étude quantitative, rapport d'étude avec recommandations"
+      ],
+      "reponse": 3,
+      "explication": "Logique : S'informer → Comprendre → Mesurer → Décrire/expliquer → Agir/décider."
+    },
+    {
+      "question": "Mini-cas : le responsable d'un magasin de cosmétiques n'atteint pas ses objectifs un an après l'ouverture, alors que son environnement n'a pas changé. Quelle démarche lui proposer ?",
+      "choix": [
+        "Baisser les prix sans étude, car l'environnement n'a pas changé depuis l'ouverture du magasin",
+        "Définir le problème, pré-enquête documentaire, étude qualitative puis quantitative",
+        "Réaliser uniquement une étude de satisfaction auprès des clients présents en magasin",
+        "Lancer d'emblée un questionnaire quantitatif auprès de 1000 clients, sans étude préalable"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète : Définir le problème, faire une pré-enquête documentaire, une étude qualitative pour comprendre, puis une quantitative pour mesurer. Application de la logique d'une étude (S'interroger → S'informer → Comprendre → Mesurer → Agir). Le cours pose la question sans corrigé : réponse reconstruite à partir de cette logique."
+    },
+    {
+      "question": "Comment se déroule une étude ad hoc ?",
+      "choix": [
+        "Proposition, brief, terrain, conception, rapport, traitement des données, top lines, présentation",
+        "Brief, proposition, conception, terrain, traitement, top lines, rapport, présentation",
+        "Terrain, brief, conception, proposition, présentation, traitement des données, rapport, top lines",
+        "Conception, brief, proposition, traitement des données, terrain, rapport, top lines, présentation"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète du cours : Brief, proposition, conception (questionnaire ou guide d'entretien), terrain, traitement des données, top lines, rapport, présentation"
+    },
+    {
+      "question": "Que doit présenter le brief d'une étude ?",
+      "choix": [
+        "Éventuellement les timings et budgets",
+        "Le contexte de l'étude",
+        "Le questionnaire complet à administrer",
+        "La grille d'analyse thématique des entretiens",
+        "Les objectifs de l'étude (cibles)",
+        "Les objectifs marketing"
+      ],
+      "reponse": [
+        "Éventuellement les timings et budgets",
+        "Le contexte de l'étude",
+        "Les objectifs de l'étude (cibles)",
+        "Les objectifs marketing"
+      ]
+    },
+    {
+      "question": "Pourquoi le coût des études ad hoc varie-t-il autant ?",
+      "choix": [
+        "Il dépend uniquement de la durée du rapport remis à l'entreprise commanditaire",
+        "Il dépend du type d'étude et de la méthodologie : taille de l'échantillon, mode de collecte, nombre de pays",
+        "Il est identique pour toutes les études, car il est fixé par une grille tarifaire des instituts",
+        "Il dépend uniquement de la notoriété de l'institut d'études choisi par l'entreprise"
+      ],
+      "reponse": 1,
+      "explication": "Exemples du cours : enquête en ligne (3 échantillons de 100 adultes) 11 000 € ; test de produit international (14 réunions de groupe) 93 000 € ; enquête b-to-b téléphonique (500 entreprises × 5 pays) 123 000 €."
+    },
+    {
+      "question": "Mini-cas : vous voulez explorer et mieux comprendre les usages et attentes des consommateurs de vins bio. Quelle démarche choisir ?",
+      "choix": [
+        "Exploratoire, qualitative, questionnaire, échantillon important (400 individus)",
+        "Causale, quantitative, questionnaire, échantillon important (400 individus)",
+        "Descriptive, quantitative, questionnaire, échantillon important (400 individus)",
+        "Exploratoire, qualitative, guide d'entretien, échantillon plutôt réduit (20 individus)"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Qu'est-ce que la population, l'unité statistique et l'échantillon ?",
+      "choix": [
+        "Population : trait particulier des unités ; unité statistique : liste de toutes les unités ; échantillon : modalités",
+        "Population : liste des unités statistiques ; unité statistique : groupe restreint ; échantillon : tous les individus",
+        "Population : ensemble des individus sur lesquels on veut informer ; unité statistique : chaque élément ; échantillon : groupe restreint prélevé",
+        "Population : groupe restreint prélevé ; unité statistique : ensemble des individus ; échantillon : chaque élément"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Qu'est-ce que la base de sondage, le caractère (variable), les modalités et une donnée ?",
+      "choix": [
+        "Base : groupe restreint prélevé ; caractère : ensemble des individus ; modalités : liste des unités ; donnée : trait",
+        "Base : trait étudié ; caractère : liste des unités ; modalités : informations recueillies ; donnée : valeurs possibles",
+        "Base : échantillon tiré au sort ; caractère : valeur possible ; modalités : liste des unités ; donnée : population",
+        "Base : liste des unités de la population ; caractère : trait étudié ; modalités : valeurs possibles ; donnée : information recueillie"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Mini-cas : on choisit au hasard 230 étudiants de l'Université de Montpellier pour étudier leurs habitudes de travail liées aux technologies de l'information. Identifiez population, échantillon, caractère et base de sondage.",
+      "choix": [
+        "Population : les 230 étudiants ; échantillon : étudiants inscrits à l'UM ; caractère : fichier des inscriptions ; base : habitudes",
+        "Population : fichier des inscriptions ; échantillon : étudiants inscrits à l'UM ; caractère : 230 étudiants ; base : habitudes",
+        "Population : habitudes de travail ; échantillon : fichier des inscriptions ; caractère : les 230 étudiants ; base : UM",
+        "Population : étudiants inscrits à l'UM ; échantillon : les 230 étudiants ; caractère : habitudes de travail ; base : fichier des inscriptions"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Dans l'exemple des étudiants, quelles variables sont quantitatives continues ?",
+      "choix": [
+        "Langues suivies (variable qualitative)",
+        "Moyenne finale",
+        "Temps passé sur le Net",
+        "Composante d'enseignement (variable qualitative)",
+        "Prix des ordinateurs"
+      ],
+      "reponse": [
+        "Moyenne finale",
+        "Temps passé sur le Net",
+        "Prix des ordinateurs"
+      ],
+      "explication": "Quantitatives discrètes : note à l'examen, nombre d'heures de cours suivies."
+    },
+    {
+      "question": "Le fait que les modalités d'une variable soient numériques implique-t-il qu'elle soit quantitative ?",
+      "choix": [
+        "Non, pas nécessairement : des modalités numériques peuvent désigner une variable qualitative",
+        "Oui : dès que les modalités sont numériques, la variable est quantitative continue",
+        "Non : une variable quantitative a toujours des modalités exprimées en lettres ou en mots",
+        "Oui : une variable numérique est toujours quantitative discrète, quelle que soit l'échelle"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Qu'est-ce qu'un article « managérial » par rapport à un article académique ?",
+      "choix": [
+        "Un document interne à l'entreprise, à la différence d'un article externe publié par un institut privé",
+        "Un document non scientifique (presse, interview, blog d'expert), à la différence d'un article de revue",
+        "Un document rédigé par un manager de l'entreprise, à la différence d'un article rédigé par un étudiant",
+        "Un document publié en revue à comité de lecture, à la différence d'un article de presse ou d'un blog"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète du cours : Un document non scientifique (article de presse, interview ou blog d'expert, enquête), à la différence d'un article publié en revue scientifique"
+    },
+    {
+      "question": "Mini-cas (TD changement climatique) : à l'étape 1 de la problématique d'étude, que fait-on ?",
+      "choix": [
+        "Recherche d'information existante (sources secondaires) : contextualisation et revue de la littérature",
+        "Une expérimentation avec groupe de contrôle pour mesurer l'effet des vagues de chaleur",
+        "Un entretien en profondeur auprès de consommateurs (sources primaires), enregistré et retranscrit",
+        "Un questionnaire administré à un échantillon représentatif de la population de consommateurs"
+      ],
+      "reponse": 0,
+      "explication": "Étape 2 : résoudre la question d'étude avec des sources primaires (que va-t-il falloir étudier ? auprès de qui ? comment ?)."
+    },
+    {
+      "question": "Qu'est-ce qu'une étude qualitative et à quelles questions répond-elle ?",
+      "choix": [
+        "Aller chercher l'information auprès des gens pour comprendre finement un phénomène émergent ou mal connu : Pourquoi ? Comment ?",
+        "Mesurer le poids de chaque cause d'un comportement sur un large échantillon représentatif de la population",
+        "Prouver statistiquement une relation de cause à effet entre deux variables identifiées au préalable",
+        "Décrire et chiffrer la taille de chaque segment de marché, à partir d'un questionnaire standardisé"
+      ],
+      "reponse": 0,
+      "explication": "On ne cherche pas à mesurer mais à comprendre. On va en profondeur : on sonde les processus psychologiques conscients ou inconscients à l'origine d'un comportement."
+    },
+    {
+      "question": "Que signifie « aller en profondeur » dans une étude qualitative ?",
+      "choix": [
+        "Interroger un très grand nombre de personnes pour couvrir toute la diversité de la population",
+        "Multiplier les questions fermées pour obtenir des réponses précises et comparables entre individus",
+        "Observer uniquement les comportements réels, sans tenir compte de ce que les personnes déclarent",
+        "Sonder les processus psychologiques, conscients ou inconscients, à l'origine d'un comportement"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Quelle différence entre opinion, attitude et motivation ?",
+      "choix": [
+        "Opinion : prédisposition à se comporter ; attitude : force psychologique qui pousse à agir ; motivation : avis déclaré",
+        "Opinion, attitude et motivation sont trois mots pour désigner un même comportement observable",
+        "Opinion : force psychologique qui pousse à agir ; attitude : avis déclaré, instable ; motivation : prédisposition à se comporter",
+        "Opinion : avis déclaré, instable ; attitude : prédisposition à se comporter ; motivation : force psychologique qui pousse à agir"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "À quoi sert une étude qualitative ?",
+      "choix": [
+        "Favoriser la créativité (noms de marque, slogans)",
+        "Rechercher les raisons d'un comportement et expliquer une attitude",
+        "Proposer des hypothèses explicatives et identifier des variables, ce qui prépare le quanti",
+        "Identifier les freins et les motivations",
+        "Prouver statistiquement les hypothèses formulées",
+        "Mesurer le poids relatif de chaque raison d'achat"
+      ],
+      "reponse": [
+        "Favoriser la créativité (noms de marque, slogans)",
+        "Rechercher les raisons d'un comportement et expliquer une attitude",
+        "Proposer des hypothèses explicatives et identifier des variables, ce qui prépare le quanti",
+        "Identifier les freins et les motivations"
+      ]
+    },
+    {
+      "question": "Quelles sont les limites des études qualitatives ?",
+      "choix": [
+        "Les répondants ont du mal à être conscients de leurs motivations, à les verbaliser et à les hiérarchiser",
+        "Elles exigent un échantillon représentatif tiré au hasard, donc très coûteux",
+        "Risque de s'en tenir à ce qui est socialement acceptable",
+        "Elles ne permettent pas de formuler d'hypothèses pour la suite",
+        "Elles ne permettent ni de prouver, ni de connaître le poids relatif de chaque raison"
+      ],
+      "reponse": [
+        "Les répondants ont du mal à être conscients de leurs motivations, à les verbaliser et à les hiérarchiser",
+        "Risque de s'en tenir à ce qui est socialement acceptable",
+        "Elles ne permettent ni de prouver, ni de connaître le poids relatif de chaque raison"
+      ]
+    },
+    {
+      "question": "Pourquoi le qualitatif ne suffit-il pas pour prouver ou hiérarchiser les facteurs d'un comportement ?",
+      "choix": [
+        "Il n'utilise que des données secondaires, donc non adaptées au problème précis de l'entreprise",
+        "Il repose sur un échantillon tiré au hasard, donc sujet aux erreurs d'échantillonnage statistique",
+        "Il explique les facteurs mais sans leur poids relatif : c'est le rôle du quanti",
+        "Il compte trop de répondants, ce qui brouille la lecture des facteurs explicatifs du comportement"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète du cours : Il comprend les facteurs explicatifs mais n'en donne pas le poids relatif : c'est le rôle du quanti, qui valide les hypothèses"
+    },
+    {
+      "question": "Quelles sont les principales méthodes de collecte du qualitatif ?",
+      "choix": [
+        "Enquête par questionnaire auto-administré en ligne",
+        "Panel de consommateurs interrogés plusieurs fois par an",
+        "Méthode Delphi, techniques projectives associées aux entretiens",
+        "Focus group (discussion de groupe animée autour d'un thème)",
+        "Entretiens individuels (face à face ou téléphone)",
+        "Observation (in vivo ou in vitro)"
+      ],
+      "reponse": [
+        "Méthode Delphi, techniques projectives associées aux entretiens",
+        "Focus group (discussion de groupe animée autour d'un thème)",
+        "Entretiens individuels (face à face ou téléphone)",
+        "Observation (in vivo ou in vitro)"
+      ]
+    },
+    {
+      "question": "Qu'est-ce que l'observation in vivo et in vitro ?",
+      "choix": [
+        "In vivo : sur échantillon aléatoire ; in vitro : sur échantillon constitué par la méthode des quotas",
+        "In vivo : dans le lieu de vie ou d'achat ; in vitro : en laboratoire",
+        "In vivo : par questionnaire en ligne ; in vitro : par entretien en face à face avec l'enquêteur",
+        "In vivo : en laboratoire ; in vitro : dans le lieu de vie ou d'achat"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Qu'est-ce que la méthode Delphi ? Quand l'utiliser ?",
+      "choix": [
+        "Pour mesurer des attitudes : on observe des consommateurs en magasin pendant plusieurs semaines",
+        "Pour des problèmes simples : on interroge des consommateurs une seule fois, en face à face, de façon directive",
+        "Pour des problèmes très complexes : on interroge des experts en plusieurs étapes, jusqu'à une convergence d'opinions",
+        "Pour tester un produit : on compare deux groupes de consommateurs exposés à des variantes différentes"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Quelles sont les trois grandes familles d'entretiens individuels ?",
+      "choix": [
+        "Exploratoires, descriptifs et explicatifs, selon le niveau de connaissance du phénomène étudié",
+        "Individuels, de groupe et téléphoniques, selon le nombre de personnes interrogées par l'enquêteur",
+        "Directifs (questionnaire très cadré), semi-directifs (guide d'entretien), non-directifs (le répondant parle librement)",
+        "Structurés, projectifs et protocolaires, selon la technique utilisée par l'enquêteur"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Quel entretien est le plus utilisé en marketing et comment se déroule-t-il ?",
+      "choix": [
+        "Le semi-directif : l'enquêteur pose toujours chaque question dans l'ordre du guide ; 2 h, non enregistré",
+        "Le directif : questionnaire très cadré, l'enquêteur suit l'ordre des questions ; 5 à 10 min, noté",
+        "Le non-directif : le répondant parle librement, l'enquêteur n'intervient presque pas ; 3 à 4 h",
+        "Le semi-directif : guide d'entretien avec les thèmes, de 30 min à 1 h, enregistré"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète du cours : Le semi-directif : guide d'entretien avec les thèmes ; l'enquêteur n'intervient que si un thème n'est pas venu spontanément ; 30 min à 1 h, enregistré"
+    },
+    {
+      "question": "Comment l'enquêteur intervient-il dans un entretien semi-directif ?",
+      "choix": [
+        "Il encourage, recentre et relance (relance classique, ou reformulation : résumé, déduction, écho)",
+        "Il propose des réponses types au répondant pour accélérer le déroulement de l'entretien",
+        "Il évalue les réponses, corrige les erreurs et exprime son avis sur les opinions du répondant",
+        "Il suit l'ordre exact du questionnaire et n'intervient jamais en cours d'entretien"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Quelles sont les différentes formes de reformulation lors d'un entretien ?",
+      "choix": [
+        "Écho, répétition et correction",
+        "Résumé, déduction et écho",
+        "Résumé, évaluation et conclusion",
+        "Question fermée, déduction et sondage"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Qu'est-ce qu'un guide d'entretien ?",
+      "choix": [
+        "Une grille de codage utilisée après l'entretien pour compter les mots",
+        "Un questionnaire standardisé que l'enquêteur lit à l'identique à tous les répondants",
+        "Un compte rendu rédigé après chaque entretien, reprenant les verbatims du répondant",
+        "Un document écrit reprenant thèmes, sous-thèmes, questions ouvertes et relances"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Qu'est-ce que le principe de l'entonnoir dans un guide d'entretien ?",
+      "choix": [
+        "Partir du précis pour aller au large, en commençant par les sujets les plus sensibles",
+        "Poser toutes les questions fermées en début d'entretien, puis les questions ouvertes en fin",
+        "Partir du large pour aller au précis, en commençant par une question facile pour mettre en confiance",
+        "Poser toutes les questions dans un ordre aléatoire pour éviter l'effet de contamination"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Faut-il suivre le guide d'entretien à la lettre ?",
+      "choix": [
+        "Oui : l'enquêteur ne doit jamais s'écarter du guide, sous peine d'invalider l'entretien",
+        "Non : le guide ne sert qu'après l'entretien, pour classer les réponses obtenues",
+        "Non : pas besoin de suivre l'ordre à la lettre ; on le teste avant de l'utiliser",
+        "Oui : l'ordre des thèmes doit être identique pour tous les répondants, pour assurer la comparabilité"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Quel doit être le comportement de l'enquêteur en entretien ?",
+      "choix": [
+        "Donner son avis sur le sujet, pour inciter le répondant à s'exprimer plus librement",
+        "Créer un climat de confiance, rester neutre et ne pas juger",
+        "Évaluer les réponses en direct, afin de recentrer le répondant sur le bon thème",
+        "Orienter le répondant vers les réponses attendues, pour gagner du temps"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Quels sont les principes de construction d'un bon guide d'entretien ?",
+      "choix": [
+        "Se limiter à des questions fermées, pour faciliter l'analyse de contenu",
+        "Suivre strictement l'ordre des questions, pour garantir la comparabilité des entretiens",
+        "Utiliser le principe de l'entonnoir (du large au précis)",
+        "S'appuyer sur une logique déterminée, sans enchaîner forcément les questions dans cet ordre",
+        "Poser d'abord les sujets sensibles, pour obtenir des réponses spontanées",
+        "Commencer par une question facile pour mettre en confiance, puis mêler questions sur les comportements et sur les opinions"
+      ],
+      "reponse": [
+        "Utiliser le principe de l'entonnoir (du large au précis)",
+        "S'appuyer sur une logique déterminée, sans enchaîner forcément les questions dans cet ordre",
+        "Commencer par une question facile pour mettre en confiance, puis mêler questions sur les comportements et sur les opinions"
+      ]
+    },
+    {
+      "question": "Comment l'enquêteur redit-il les propos dans les trois formes de reformulation ?",
+      "choix": [
+        "Résumé : redire les derniers mots ; déduction : synthétiser les phrases ; écho : « vous voulez dire que… »",
+        "Résumé : « vous voulez dire que… » ; déduction : redire les derniers mots ; écho : synthétiser",
+        "Résumé, déduction et écho : reformuler à l'identique la dernière question posée au répondant",
+        "Résumé : synthétiser les phrases ; déduction : « vous voulez dire que… » ; écho : redire les derniers mots"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Quels sont les avantages et limites du focus group ?",
+      "choix": [
+        "Facile à organiser, permet d'aborder des sujets très personnels ; mais enquête longue et analyse coûteuse",
+        "Individuel et confidentiel, sans effet de groupe ; mais les interactions entre participants sont absentes",
+        "Échantillon représentatif tiré au hasard, résultats chiffrés ; mais coûteux et difficile à organiser",
+        "6 à 12 personnes, rapide, peu coûteux, interactions observées ; mais conformité et leadership"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète du cours : 6 à 12 personnes, rapide et peu coûteux, on observe les interactions ; mais risque de conformité, effet de leadership, spécialiste requis"
+    },
+    {
+      "question": "Quels sont les avantages et limites de l'entretien individuel ?",
+      "choix": [
+        "Facile à organiser, permet d'aborder des sujets très personnels ; mais enquête longue et analyse coûteuse",
+        "Réponses standardisées et chiffrées, facilement comparables ; mais questions peu approfondies",
+        "Rapide et peu coûteux, on observe les interactions ; mais risque de conformité et de leadership",
+        "Interroge des experts en plusieurs vagues ; mais nécessite une convergence des opinions"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Pourquoi les participants d'un focus group ne doivent-ils pas se connaître ?",
+      "choix": [
+        "Pour réduire le coût de recrutement des participants, qui sont payés à la présence",
+        "Pour limiter les effets de conformité et de leadership et libérer la parole de chacun",
+        "Pour faciliter la retranscription, car chaque participant se présente avant de parler",
+        "Pour les rendre comparables à un échantillon tiré au hasard, donc représentatif"
+      ],
+      "reponse": 1,
+      "explication": "Le cours indique « dans un groupe, les participants ne se connaissent pas » ; la justification (conformité, leadership) est une déduction logique des limites du focus group."
+    },
+    {
+      "question": "Comment construit-on l'échantillon d'une étude qualitative ?",
+      "choix": [
+        "Fixer des quotas de répondants selon la structure de la population, pour garantir la représentativité",
+        "Définir la population, repérer les critères qui font varier les opinions et varier les profils",
+        "Prendre les premiers répondants disponibles, quel que soit leur profil, pour gagner du temps",
+        "Tirer au hasard dans la base de sondage, pour que chaque individu ait la même probabilité d'être choisi"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète du cours : Bien définir la population, identifier les critères qui font varier les opinions (sexe, âge, éducation, habitat…) et varier les profils"
+    },
+    {
+      "question": "Quelle représentativité vise un échantillon qualitatif ?",
+      "choix": [
+        "Une représentativité non statistique : reproduire la variété des opinions de la population",
+        "Aucune représentativité : seul le nombre de personnes interrogées compte pour la validité",
+        "Une représentativité statistique : reproduire la structure démographique de la population",
+        "Une représentativité probabiliste : chaque individu a la même chance d'être interrogé"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Qu'est-ce que la saturation sémantique ?",
+      "choix": [
+        "Le moment où plus aucune idée nouvelle n'apparaît : la redondance est là, on arrête de collecter",
+        "Le moment où la grille d'analyse est entièrement remplie, après la retranscription des entretiens",
+        "Le moment où l'échantillon atteint la taille fixée par la formule statistique, avant le démarrage du terrain",
+        "Le moment où le répondant refuse de répondre à une question jugée trop personnelle"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Qu'est-ce que l'échantillonnage dynamique, par vagues ?",
+      "choix": [
+        "On tire des échantillons au hasard à intervalles réguliers pour suivre l'évolution des opinions",
+        "On rappelle les mêmes répondants à intervalles réguliers, pour suivre l'évolution de leurs réponses",
+        "On interroge par vagues successives, en adaptant l'échantillon jusqu'à saturation",
+        "On fixe d'emblée le nombre exact de répondants, puis on interroge tout le monde en une seule fois"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Existe-t-il une règle stricte pour la taille d'un échantillon qualitatif ? Quels critères de décision ?",
+      "choix": [
+        "Non : un échantillon qualitatif est toujours limité à une dizaine de personnes",
+        "Oui : la formule n = t²·p(1−p)/e² s'applique, comme pour les études quantitatives",
+        "Non : cela dépend de la complexité, du budget, du temps et de la logistique ; principe de saturation",
+        "Oui : au moins 30 répondants, pour que les résultats soient exploitables"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète du cours : Non : complexité du problème, budget, temps, logistique ; le principe conducteur est la saturation des données"
+    },
+    {
+      "question": "Quelle est la taille conseillée d'un échantillon qualitatif ?",
+      "choix": [
+        "Groupes : 10 à 40 groupes de 3 à 8 personnes ; entretiens : 6 à 12 entretiens semi-directifs",
+        "Groupes : 1 groupe de 20 personnes ; entretiens : 3 à 5 entretiens semi-directifs",
+        "Groupes : 3 à 8 groupes de 6 à 12 personnes ; entretiens : 10 à 40 entretiens semi-directifs",
+        "Groupes : 3 à 8 groupes de 30 à 40 personnes ; entretiens : 100 à 200 entretiens"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Quelles sont les étapes de l'analyse des données qualitatives ?",
+      "choix": [
+        "Définition de la grille, tirage de l'échantillon, codage, calcul des moyennes, test d'hypothèses, rapport",
+        "Transcription, définition de l'unité d'analyse, construction de la grille, remplissage, analyse de la grille, synthèse et rapport",
+        "Transcription, codage numérique, calcul des pourcentages, tests statistiques, graphiques, rapport",
+        "Tri à plat, tri croisé, test du khi-deux, analyse factorielle, typologie, rapport"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Quelle est l'analyse la plus commune en marketing ? Quelles autres existent ?",
+      "choix": [
+        "L'analyse lexicale ; il existe aussi l'analyse thématique et l'analyse factorielle",
+        "L'analyse statistique ; il existe aussi l'analyse thématique et l'analyse expérimentale",
+        "L'analyse syntaxique ; il existe aussi l'analyse typologique et l'analyse de variance",
+        "L'analyse thématique ; aussi l'analyse lexicale (vocabulaire) et syntaxique (structure du discours)"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète du cours : L'analyse thématique ; il existe aussi l'analyse lexicale (richesse du vocabulaire) et syntaxique (structure du discours)"
+    },
+    {
+      "question": "Comment procède-t-on lors de l'analyse thématique ?",
+      "choix": [
+        "Codage numérique de chaque réponse, puis traitement sous SPSS pour dégager des corrélations",
+        "Comptage des mots les plus fréquents, puis calcul de pourcentages par thème",
+        "Lecture flottante pour repérer les thèmes, puis lecture approfondie entretien par entretien",
+        "Lecture approfondie d'emblée, puis constitution de la grille avant tout contact avec les entretiens"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète du cours : Lecture flottante pour repérer les premiers thèmes, puis lecture approfondie entretien par entretien ; la grille s'étoffe au fil de la lecture"
+    },
+    {
+      "question": "Pourquoi ne faut-il pas utiliser de sources externes lors de l'analyse thématique ?",
+      "choix": [
+        "Sinon l'échantillon n'est plus représentatif de la population cible de l'étude",
+        "Sinon c'est de l'interprétation abusive : l'analyse repose sur le contenu des entretiens eux-mêmes",
+        "Sinon la retranscription perd sa valeur juridique et ne peut plus être citée dans le rapport",
+        "Sinon la grille d'analyse devient trop longue et difficile à remplir dans Excel"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Qu'est-ce que la lecture verticale et horizontale de la grille ?",
+      "choix": [
+        "Verticale : lecture des variables dépendantes ; horizontale : lecture des variables indépendantes",
+        "Verticale : entretien par entretien ; horizontale : thème par thème, à travers tous les entretiens",
+        "Verticale : mot par mot pour l'analyse lexicale ; horizontale : phrase par phrase pour l'analyse syntaxique",
+        "Verticale : thème par thème ; horizontale : entretien par entretien"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Qu'est-ce qu'un verbatim et à quoi sert-il ?",
+      "choix": [
+        "Un score chiffré attribué à chaque thème évoqué, calculé à partir de la grille d'analyse",
+        "Une interprétation de l'enquêteur sur ce que le répondant a voulu dire à travers ses propos",
+        "Un résumé des propos du répondant, rédigé par l'enquêteur à partir de ses notes",
+        "Une citation exacte d'un répondant, qui sert de preuve et d'illustration à un résultat"
+      ],
+      "reponse": 3,
+      "explication": "Les verbatims sont la preuve de l'argument et la base de la validité des résultats."
+    },
+    {
+      "question": "Comment présente-t-on les verbatims dans le rapport ?",
+      "choix": [
+        "Anonymisés et corrigés de leurs hésitations, sans mention de l'entretien d'où ils proviennent",
+        "Reformulés par l'analyste, entre guillemets et en gras, sans référence à l'entretien d'origine",
+        "In extenso, entre parenthèses et en italique, avec l'entretien référencé",
+        "Résumés et regroupés en pourcentages, présentés sous forme de tableau en annexe du rapport"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Quelle est l'idée de fin d'une étude qualitative ?",
+      "choix": [
+        "Arriver à des conclusions et des hypothèses, présentées graphiquement, à valider ensuite par une étude quantitative",
+        "Arriver à la validation statistique des causes d'un comportement identifiées auprès des répondants",
+        "Arriver à une recommandation d'action ferme et chiffrée, que l'entreprise doit appliquer",
+        "Arriver à des pourcentages précis sur chaque thème, présentés en camemberts et histogrammes"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Comment peut-on présenter graphiquement les résultats d'une étude qualitative ?",
+      "choix": [
+        "Variables, catégories, continuum, modèle conceptuel, graphiques perceptuels",
+        "Distributions de fréquences, moyennes et écarts-types par modalité",
+        "Tableaux croisés avec test du khi-deux, corrélations, régressions",
+        "Camemberts, histogrammes, courbes de tendance, diagrammes en barres"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Quelles qualités doivent avoir les résultats d'une étude qualitative ?",
+      "choix": [
+        "Synthétiques, limités aux idées les plus fréquentes, sans verbatims ni détails secondaires",
+        "Précis, structurés, hiérarchisés, exhaustifs, justifiés et illustrés par des verbatims ; aucun détail n'est a priori anodin",
+        "Chiffrés, standardisés, comparables et représentatifs de la population, appuyés sur des pourcentages",
+        "Généralisables à toute la population, prouvés statistiquement et assortis d'une marge d'erreur"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Peut-on utiliser des pourcentages dans un rapport quali ?",
+      "choix": [
+        "Oui : ils permettent de hiérarchiser les thèmes et de donner le poids relatif de chaque raison",
+        "Non : sauf pour les verbatims les plus fréquents, qui peuvent être accompagnés d'un chiffre",
+        "Oui : à condition que l'échantillon dépasse trente personnes, ce qui rend les pourcentages fiables",
+        "Non : ni pourcentages, ni camemberts, ni histogrammes ; on écrit « la majorité », « plusieurs »"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète du cours : Non : pas de pourcentages (même sur trente personnes), ni camemberts ni histogrammes ; on utilise « la majorité », « plusieurs », « quelques-uns »"
+    },
+    {
+      "question": "Mini-cas : dans votre rapport quali sur 30 entretiens, vous écrivez « 73 % des répondants évoquent le prix comme frein ». Quelle erreur commettez-vous ?",
+      "choix": [
+        "Ne pas indiquer la marge d'erreur, qui doit accompagner tout pourcentage présenté dans un rapport",
+        "Utiliser un verbatim, alors qu'un rapport quali ne cite jamais les propos exacts des répondants",
+        "Ne pas redresser l'échantillon, afin de corriger la sur-représentation de certains profils",
+        "Utiliser un pourcentage : en quali, on emploie « la majorité » ou « plusieurs répondants »"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Comment doivent être formulées les recommandations d'une étude qualitative ?",
+      "choix": [
+        "Interdites : un rapport quali se limite aux résultats, sans aucune recommandation pour l'entreprise",
+        "Obligatoires et formulées avec fermeté, pour guider fortement la décision de l'entreprise",
+        "Facultatives, issues des seuls résultats, prudentes et sans empiéter sur les prérogatives de l'entreprise",
+        "Libres : elles peuvent aller au-delà des résultats, en s'appuyant sur l'expérience de l'analyste"
+      ],
+      "reponse": 2,
+      "explication": "Le cours précise : pas obligatoires, elles découlent uniquement des résultats, sont présentées avec précaution, sans ton péremptoire, et n'empiètent pas sur les prérogatives de l'entreprise."
+    },
+    {
+      "question": "Comment traite-t-on les limites d'une étude quali dans le rapport ?",
+      "choix": [
+        "On ne mentionne aucune limite, afin de ne pas affaiblir la crédibilité des résultats obtenus",
+        "On s'excuse de ne pas avoir fait de quanti, qui aurait permis de prouver les résultats",
+        "On s'excuse de la taille de l'échantillon, trop petite pour garantir la représentativité",
+        "On justifie les choix méthodologiques, mais on ne s'excuse pas d'avoir fait du quali plutôt que du quanti"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Quel est le plan du rapport d'une étude quali ?",
+      "choix": [
+        "Brief, proposition commerciale, devis, planning et résumé exécutif pour le client",
+        "Introduction, tris à plat, tris croisés, tests statistiques, conclusion et annexes",
+        "Introduction, méthodologie, résultats, discussion et recommandations, conclusion",
+        "Hypothèses, plan d'expérience, résultats chiffrés, test de significativité, conclusion"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète du cours : Introduction (contexte, objectifs), méthodologie, résultats, discussion et recommandations éventuelles, conclusion (limites, pistes futures)"
+    },
+    {
+      "question": "Que présente la partie méthodologie d'un rapport quali ?",
+      "choix": [
+        "Les verbatims illustrant chaque résultat",
+        "Le mode de construction de l'échantillon",
+        "Les tris croisés réalisés sous SPSS",
+        "Le choix de l'approche et la population étudiée",
+        "La composition de l'échantillon",
+        "Les recommandations pour l'entreprise"
+      ],
+      "reponse": [
+        "Le mode de construction de l'échantillon",
+        "Le choix de l'approche et la population étudiée",
+        "La composition de l'échantillon"
+      ]
+    },
+    {
+      "question": "Qu'est-ce que le biais du déclaratif ?",
+      "choix": [
+        "L'erreur due à un enquêteur qui oriente les réponses par sa façon de poser les questions",
+        "L'erreur due à un échantillon trop petit pour que les résultats soient statistiquement significatifs",
+        "L'erreur due à une base de sondage incomplète, qui exclut certains individus de la population cible",
+        "L'écart entre ce que le répondant dit et ce qu'il fait ou pense : désir de plaire, peur d'être jugé, acceptabilité sociale"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "À quoi servent les techniques projectives ?",
+      "choix": [
+        "Mesurer précisément le poids de chaque variable explicative, à l'aide de scores calculés",
+        "Tester un produit en situation réelle d'achat, en observant les comportements du consommateur",
+        "Remplacer l'entretien semi-directif par un questionnaire plus rapide et moins coûteux",
+        "Libérer la parole du client en contournant les biais du déclaratif, par analogies et métaphores"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète du cours : Libérer le client de ses blocages pour qu'il dise plus facilement les choses, en contournant les biais du déclaratif ; elles jouent sur analogies, métaphores, imaginaire"
+    },
+    {
+      "question": "Citez les principales techniques projectives.",
+      "choix": [
+        "Test de la troisième personne",
+        "Jeux de rôles, portrait chinois",
+        "Triades de Kelly et comparaison par paires",
+        "Association de mots, phrases à compléter",
+        "Méthode Delphi et méthode des protocoles",
+        "TAT (commenter des situations dessinées), test des bulles (Rosenzweig)"
+      ],
+      "reponse": [
+        "Test de la troisième personne",
+        "Jeux de rôles, portrait chinois",
+        "Association de mots, phrases à compléter",
+        "TAT (commenter des situations dessinées), test des bulles (Rosenzweig)"
+      ]
+    },
+    {
+      "question": "Qu'est-ce que le test de la troisième personne ? Donnez un exemple.",
+      "choix": [
+        "Faire décrire quelqu'un qui a fait tel achat ; exemple : le Nescafé de Haire",
+        "Faire répondre à la question « si c'était un animal, ce serait… » pour décrire une marque",
+        "Faire compléter des phrases dont le début est donné, avec la première idée qui vient à l'esprit",
+        "Faire commenter des situations dessinées, sans texte, dans lesquelles le répondant se projette"
+      ],
+      "reponse": 0,
+      "explication": "Réponse complète du cours : Faire décrire quelqu'un qui a fait tel achat plutôt que de parler de soi ; exemple : la liste de courses Nescafé de Haire"
+    },
+    {
+      "question": "Qu'est-ce que le portrait chinois ?",
+      "choix": [
+        "Une technique d'observation : on filme le consommateur dans son lieu de vie ou d'achat",
+        "Une technique projective : « si c'était un animal, ce serait… » pour décrire une marque ou un produit par analogie",
+        "Une technique de comparaison : le répondant classe des produits deux à deux selon leurs différences",
+        "Une technique d'analyse : on classe les mots d'un entretien selon leur fréquence d'apparition"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Qu'est-ce que le TAT et le test des bulles (Rosenzweig) ?",
+      "choix": [
+        "TAT : reconstituer le processus d'achat ; test des bulles : jouer un rôle devant le groupe",
+        "TAT : compléter des phrases ; test des bulles : décrire un acheteur à la troisième personne",
+        "TAT : associer des mots à une marque ; test des bulles : comparer des marques par paires",
+        "TAT : commenter des situations dessinées ; test des bulles : compléter la bulle d'un personnage"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète du cours : TAT : commenter des situations dessinées ; test des bulles : compléter la bulle de dialogue d'un personnage dessiné"
+    },
+    {
+      "question": "Quelles sont les techniques de comparaison ?",
+      "choix": [
+        "Association de mots, phrases à compléter, TAT",
+        "Observation in vivo, observation in vitro, méthode Delphi",
+        "Pivot, comparaison par paires, triades de Kelly",
+        "Portrait chinois, jeux de rôles, test de la troisième personne"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Qu'est-ce que la méthode des protocoles ?",
+      "choix": [
+        "Faire jouer un rôle au consommateur, pour mieux comprendre ses réactions face à un produit",
+        "Faire comparer des produits deux à deux, pour classer les marques selon leur proximité",
+        "Reconstituer le processus de pensée du consommateur lors d'un achat",
+        "Interroger des experts en plusieurs étapes jusqu'à une convergence des opinions"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Quelles précautions prendre avec les techniques projectives ?",
+      "choix": [
+        "Attention au public visé et à l'expertise nécessaire à leur mise en œuvre et à leur interprétation",
+        "Il faut les mener par téléphone, pour éviter l'influence du groupe sur les réponses",
+        "Il faut un échantillon représentatif tiré au hasard, pour pouvoir généraliser les résultats",
+        "Aucune : elles sont simples à mettre en œuvre et s'appliquent à tous les publics sans adaptation"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Mini-cas : une marque de café instantané voit ses ventes stagner. Les consommateurs interrogés disent « acheter un café de qualité » mais les enquêteurs soupçonnent une réticence à avouer l'achat d'un produit jugé « paresseux ». Quelle méthode choisir ?",
+      "choix": [
+        "Un questionnaire en ligne à grand échantillon, pour mesurer la part des consommateurs concernés",
+        "Une technique projective (troisième personne), pour contourner le biais du déclaratif et la désirabilité sociale",
+        "Une expérimentation avec groupe de contrôle, pour valider l'effet du prix sur les ventes",
+        "Une observation en laboratoire, pour mesurer les comportements d'achat réels"
+      ],
+      "reponse": 1,
+      "explication": "Mise en situation inspirée de l'étude de Haire sur le Nescafé citée dans le cours."
+    },
+    {
+      "question": "Mini-cas : une enseigne veut des idées de noms de marque pour sa nouvelle gamme. Quel type d'étude choisir ?",
+      "choix": [
+        "Une étude causale avec plan factoriel, pour mesurer l'effet de chaque nom sur les ventes",
+        "Une enquête par questionnaire à 1000 personnes, pour trancher entre les noms proposés",
+        "Une recherche documentaire exclusivement, car la créativité ne se prête pas à la collecte de données",
+        "Une étude qualitative (créativité) : un focus group avec des consommateurs, pour générer des idées"
+      ],
+      "reponse": 3,
+      "explication": "Le quali sert aussi à favoriser la créativité (noms de marque, slogans)."
+    },
+    {
+      "question": "Mini-cas : lors d'un focus group, un participant très affirmé impose son point de vue et les autres s'y rallient. De quels risques s'agit-il ?",
+      "choix": [
+        "Biais d'acquiescement et effet de halo",
+        "Erreur d'échantillonnage et biais de sélection",
+        "Saturation sémantique et biais de non-réponse",
+        "Conformité et effet de leadership"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Mini-cas : un étudiant écrit « sur 12 personnes interrogées, 8 évoquent le prix, soit 67 % ». Qu'aurait-il dû écrire dans son rapport quali ?",
+      "choix": [
+        "« 67 % des répondants », complété d'un histogramme pour illustrer le résultat",
+        "« 8 répondants sur 12 », accompagné d'un camembert montrant la répartition par thème",
+        "« La majorité des répondants évoque le prix comme frein », illustré par des verbatims",
+        "Rien : un thème évoqué par 8 répondants seulement n'est pas assez fréquent pour être cité"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Mini-cas : après 8 entretiens, les 3 derniers n'apportent plus aucune idée nouvelle. Que faire ?",
+      "choix": [
+        "On tire un nouvel échantillon au hasard, pour valider statistiquement les idées recueillies",
+        "On arrête la collecte : la saturation sémantique est atteinte (redondance)",
+        "On poursuit jusqu'à 30 entretiens, car la taille minimale d'un échantillon est de 30",
+        "On redresse l'échantillon par pondération, pour corriger la redondance des réponses"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Qu'est-ce qu'une étude quantitative ?",
+      "choix": [
+        "Comprendre finement un phénomène émergent, avec un petit échantillon, un guide d'entretien et une analyse de contenu",
+        "Collecter des informations existantes dans des sources internes, sans enquête de terrain ni échantillon",
+        "Mesurer et quantifier pour décrire, expliquer, valider, prévoir, avec un échantillon plus grand (N > 200), un questionnaire et des statistiques",
+        "Rechercher des idées nouvelles, avec des groupes de discussion, sans recours aux statistiques"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Quels types de phénomènes mesure-t-on en quanti ?",
+      "choix": [
+        "Uniquement des phénomènes passés, car le quanti ne permet pas d'anticiper les comportements à venir",
+        "Uniquement des phénomènes non observables comme les émotions, car les achats relèvent du système d'information",
+        "Uniquement des phénomènes observables comme les achats, car les attitudes ne peuvent pas être mesurées",
+        "Des phénomènes observables (achats, chiffre d'affaires) et non observables (attitude, satisfaction, émotions)"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète du cours : Des phénomènes directement observables (achats, réachats, chiffre d'affaires) et non observables (attitude, satisfaction, risque perçu, perceptions, émotions)"
+    },
+    {
+      "question": "Quels sont les deux grands types d'objectifs d'une étude quantitative ?",
+      "choix": [
+        "Descriptif (relation causale entre deux variables) et explicatif (poids des variables dans une population)",
+        "Qualitatif (comprendre le phénomène) et statistique (mesurer le phénomène)",
+        "Descriptif (poids des variables dans une population) et explicatif (relation causale entre deux variables)",
+        "Exploratoire (comprendre un phénomène mal connu) et descriptif (poids des variables dans une population)"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète du cours : Descriptif (poids et hiérarchie des variables dans une population) et explicatif (présence et importance d'une relation causale entre deux variables)"
+    },
+    {
+      "question": "Quelle démarche pour une étude descriptive et pour une étude explicative ?",
+      "choix": [
+        "Descriptive et explicative : l'enquête, car l'expérience est réservée au qualitatif",
+        "Descriptive : l'enquête (on observe) ; explicative : l'expérience (on provoque en maîtrisant)",
+        "Descriptive : l'entretien individuel ; explicative : le focus group, qui capte les interactions",
+        "Descriptive : l'expérience (on provoque le phénomène) ; explicative : l'enquête (on observe sans influencer)"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète du cours : Descriptive : l'enquête (on observe sans influencer) ; explicative : l'expérience (on provoque le phénomène en maîtrisant des facteurs)"
+    },
+    {
+      "question": "Mini-cas : « Quelle part de consommateurs responsables dans la population ? » et « Les consommateurs responsables achètent-ils réellement moins ? » Quel objectif pour chacune ?",
+      "choix": [
+        "La première : descriptif (enquête, poids dans la population) ; la seconde : explicatif (relation causale, expérience)",
+        "Les deux : exploratoire, car elles portent sur un phénomène encore mal connu",
+        "Les deux : descriptif, car elles mesurent toutes deux un comportement de consommation",
+        "La première : explicatif (expérience) ; la seconde : descriptif (enquête, poids dans la population)"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Qu'est-ce que l'enquête ?",
+      "choix": [
+        "Une méthode de recueil de données secondaires auprès de sources internes, sans échantillon",
+        "Un recueil de données primaires par questionnaire, auprès d'un échantillon d'une population cible",
+        "Une méthode qualitative reposant sur des entretiens semi-directifs menés auprès d'experts",
+        "Une méthode d'observation en laboratoire, dans laquelle on manipule des variables"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète : Une méthode de recueil de données primaires par questionnaire, administré à un échantillon issu d'une population cible, avec une approche statistique. Exemples du cours : sondage politique, panels, études d'opinions."
+    },
+    {
+      "question": "Que permettent les tris à plat, l'ACP et les typologies dans la démarche descriptive ?",
+      "choix": [
+        "Tris à plat : regrouper des individus semblables ; ACP : mesure directe des variables ; typologie : tester une causalité",
+        "Tris à plat : regrouper des variables en facteurs ; ACP : classer des individus ; typologie : valider une échelle",
+        "Tris à plat : mesure directe des variables ; ACP : regrouper des variables corrélées en facteurs ; typologie : regrouper des individus semblables",
+        "Tris à plat : tester une causalité ; ACP : mesurer l'effet d'un traitement ; typologie : calculer la taille d'échantillon"
+      ],
+      "reponse": 2,
+      "explication": "Exemple de typologie : regrouper des consommateurs par style de vie."
+    },
+    {
+      "question": "À quoi sert l'analyse en composantes principales (ACP) ?",
+      "choix": [
+        "Comparer les moyennes de deux groupes d'individus, pour valider l'effet d'un traitement",
+        "Regrouper des individus semblables en segments de consommateurs, par style de vie",
+        "Regrouper des variables fortement corrélées en facteurs, pour mesurer des variables non observables",
+        "Tester l'indépendance de deux variables nominales, à partir d'un tableau croisé"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète du cours : Identifier des ensembles de variables fortement corrélées, regrouper des variables en facteurs et construire des outils de mesure de variables non observables"
+    },
+    {
+      "question": "Quelles sont les trois étapes de la démarche explicative ?",
+      "choix": [
+        "Observer les comportements, les décrire, puis les comparer à ceux de la population",
+        "Définir la population, construire la base de sondage, fixer les quotas à respecter",
+        "Construire des hypothèses, définir le sens de la causalité, valider la corrélation",
+        "Tirer l'échantillon, administrer le questionnaire, redresser les résultats obtenus"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète du cours : Construire des hypothèses, définir logiquement le sens de la causalité, valider la corrélation entre les deux variables"
+    },
+    {
+      "question": "Qu'est-ce qu'une hypothèse et en quoi diffère-t-elle d'une hypothèse ad hoc ?",
+      "choix": [
+        "Hypothèse : affirmation issue d'un entretien qualitatif ; ad hoc : affirmation issue d'un questionnaire",
+        "Hypothèse : affirmation testable (vérifiable ou réfutable) ; ad hoc : non testable (« l'absence de preuve serait la preuve »)",
+        "Hypothèse : affirmation non testable (« l'absence de preuve serait la preuve ») ; ad hoc : affirmation testable",
+        "Hypothèse : affirmation prouvée par l'enquête ; ad hoc : affirmation rejetée par le test statistique"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Qu'est-ce que la variable indépendante (VI) et la variable dépendante (VD) ?",
+      "choix": [
+        "VI : variable de contrôle maintenue constante ; VD : variable externe qui perturbe l'expérience",
+        "VI : variable mesurée par une échelle d'intervalle ; VD : variable mesurée par une échelle nominale",
+        "VI : facteur manipulé ou étudié pour voir son impact ; VD : mesure observée pour voir si elle change",
+        "VI : comportement ou mesure observée pour voir si elle change ; VD : facteur qu'on manipule"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète du cours : VI : facteur qu'on modifie, manipule ou étudie pour voir son impact ; VD : comportement ou mesure observée pour voir si elle change"
+    },
+    {
+      "question": "Mini-cas : « La crise du Covid-19 a-t-elle impacté la réussite scolaire des étudiants ? » Identifiez VI et VD.",
+      "choix": [
+        "VI : la crise du Covid-19 ; VD : la réussite scolaire des étudiants",
+        "VI : les étudiants ; VD : l'établissement scolaire dans lequel ils sont inscrits",
+        "VI : la réussite scolaire des étudiants ; VD : la crise du Covid-19",
+        "VI et VD : la réussite scolaire, mesurée avant puis après la crise du Covid-19"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Quelle est la formule type d'une hypothèse de recherche ?",
+      "choix": [
+        "« On suppose que [la modalité] a un effet sur [la base de sondage] »",
+        "« On suppose que [la population] a un effet sur [l'échantillon] »",
+        "« On suppose que [la VD] a un effet sur [la VI] »",
+        "« On suppose que [la VI] a un effet sur [la VD] »"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Quelles sont les trois conditions pour dire que « X est la cause de Y » ?",
+      "choix": [
+        "Une variation concomitante entre X et Y",
+        "Une séquence temporelle : X précède Y",
+        "L'élimination des autres causes possibles (causes concurrentes)",
+        "Une corrélation statistique, à elle seule, suffit à établir la causalité",
+        "Un échantillon représentatif de plus de 200 personnes dans la population",
+        "Une mesure effectuée par plusieurs items, pour couvrir toutes les facettes"
+      ],
+      "reponse": [
+        "Une variation concomitante entre X et Y",
+        "Une séquence temporelle : X précède Y",
+        "L'élimination des autres causes possibles (causes concurrentes)"
+      ]
+    },
+    {
+      "question": "Une corrélation prouve-t-elle une causalité ?",
+      "choix": [
+        "Oui : à condition que l'échantillon soit représentatif de la population cible",
+        "Oui : dès que la corrélation est significative, la causalité est établie entre les deux variables",
+        "Non : sauf quand le coefficient de corrélation dépasse 0,5, ce qui prouve la causalité",
+        "Non : la meilleure protection contre ce raisonnement erroné reste la réflexion théorique"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Mini-cas : on observe que les ventes de glaces et les noyades augmentent ensemble en été. Peut-on dire que les glaces causent les noyades ?",
+      "choix": [
+        "Non : il y a variation concomitante, mais d'autres causes concurrentes (la chaleur, la baignade) ne sont pas éliminées",
+        "Non : parce que l'échantillon n'est pas assez grand pour établir une relation causale",
+        "Oui : les glaces précèdent les noyades dans la journée, ce qui établit la séquence temporelle",
+        "Oui : les deux variables varient ensemble, ce qui prouve une relation causale entre elles"
+      ],
+      "reponse": 0,
+      "explication": "Exemple illustratif de la confusion corrélation / causalité (non issu du cours)."
+    },
+    {
+      "question": "À quoi sert l'expérimentation et quelles sont ses trois caractéristiques ?",
+      "choix": [
+        "Comprendre un phénomène mal connu : entretiens, observation, analyse thématique",
+        "Décrire une population à partir d'un échantillon représentatif : tirage au sort, quotas, redressement",
+        "Mesurer l'opinion d'une population : questionnaire, échelle de Likert, tri à plat",
+        "Établir des liens de causalité : mesures répétées, affectation aléatoire, contrôle de variables externes"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète du cours : Établir des liens de causalité en contrôlant l'environnement : répétition des mesures, affectation aléatoire, contrôle de variables externes"
+    },
+    {
+      "question": "Qu'est-ce que l'affectation aléatoire (randomisation) ?",
+      "choix": [
+        "Répartir au hasard les répondants entre les différentes situations expérimentales",
+        "Choisir les répondants au hasard dans la base de sondage, avant le début de l'étude",
+        "Tirer au sort l'ordre dans lequel les questions sont posées aux répondants",
+        "Répartir les répondants selon leurs caractéristiques, pour équilibrer les groupes"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Quelle différence entre variables manipulées et variables externes ?",
+      "choix": [
+        "Manipulées : celles qui peuvent aussi influencer la VD ; externes : celles dont on compare les modalités",
+        "Manipulées : celles dont on compare les modalités ; externes : celles qui peuvent aussi influencer la VD",
+        "Manipulées : les variables nominales ; externes : les variables mesurées par une échelle d'intervalle",
+        "Manipulées : les variables observées avant le traitement ; externes : celles observées après"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète du cours : Manipulées : celles dont on compare les modalités (traitements) ; externes : celles qui peuvent aussi influencer la VD (sujet, environnement, tâche)"
+    },
+    {
+      "question": "Mini-cas : on teste un prix à 100, 120 ou 150 € sur trois groupes. Quelle est la variable manipulée et combien de traitements ?",
+      "choix": [
+        "Le groupe, avec trois niveaux : un par groupe de répondants affecté au hasard",
+        "Le prix, avec trois niveaux (ou traitements) : 100, 120 et 150 €",
+        "L'intention d'achat, avec trois niveaux : faible, moyenne et forte",
+        "Le prix, avec deux niveaux : le prix de référence et le prix modifié"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Quelles sont les variables externes possibles dans une expérimentation ?",
+      "choix": [
+        "Le prix testé, manipulé par le chercheur",
+        "L'environnement",
+        "La taille de l'échantillon prélevé",
+        "Le sujet (âge, genre…)",
+        "La tâche"
+      ],
+      "reponse": [
+        "L'environnement",
+        "Le sujet (âge, genre…)",
+        "La tâche"
+      ]
+    },
+    {
+      "question": "Quelle différence entre validité interne et validité externe ?",
+      "choix": [
+        "Interne : on peut généraliser au-delà de l'expérience ; externe : on met en évidence l'effet des VI sur la VD",
+        "Interne : l'échantillon est tiré au hasard ; externe : l'échantillon est constitué par quotas",
+        "Interne : l'échelle reproduit le même résultat si on la répète ; externe : elle mesure bien le construit étudié",
+        "Interne : on met bien en évidence l'effet des VI sur la VD ; externe : on peut généraliser au-delà de l'expérience"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Qu'est-ce que le plan « après seulement » avec groupe de contrôle ?",
+      "choix": [
+        "Quatre groupes sont constitués pour capter l'effet éventuel d'une première mesure sur les répondants",
+        "Un groupe reçoit le traitement, l'autre non, et on compare les post-tests",
+        "Les deux groupes reçoivent le traitement, et on compare leurs mesures avant et après l'expérience",
+        "Un groupe est mesuré avant et après le traitement, l'autre n'est mesuré qu'une seule fois"
+      ],
+      "reponse": 1,
+      "explication": "On suppose que les événements extérieurs touchent les deux groupes de la même manière."
+    },
+    {
+      "question": "Qu'est-ce que le plan « avant-après » avec groupe de contrôle et comment calcule-t-on l'effet de X ?",
+      "choix": [
+        "On mesure avant et après dans les deux groupes ; effet de X = [Pt2 − Pt1] − [Pt4 − Pt3]",
+        "On mesure uniquement après dans les deux groupes ; effet de X = Pt2 − Pt4",
+        "On mesure avant et après dans les deux groupes ; effet de X = [Pt2 + Pt1] − [Pt4 + Pt3]",
+        "On mesure avant et après dans le groupe traité seulement ; effet de X = Pt2 − Pt1"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Mini-cas : groupe test : 40 avant, 55 après ; groupe de contrôle : 42 avant, 47 après. Quel est l'effet du traitement ?",
+      "choix": [
+        "20 points : [55 − 40] + [47 − 42], la somme des deux évolutions",
+        "15 points : 55 − 40, l'évolution observée dans le groupe test",
+        "8 points : 55 − 47, l'écart entre les deux groupes après le traitement",
+        "10 points : [55 − 40] − [47 − 42] = 15 − 5"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Quel est l'avantage et l'inconvénient du plan avant-après avec groupe de contrôle ?",
+      "choix": [
+        "Le groupe de contrôle capte les biais (histoire, maturation…) ; mais la première mesure peut influencer l'expérience",
+        "Il est très simple et peu coûteux ; mais l'échantillon rétrécit car on supprime des répondants",
+        "Il évite l'affectation aléatoire des répondants ; mais le nombre de cellules explose rapidement",
+        "Il permet de généraliser à toute la population ; mais il ne peut pas établir de causalité"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "À quoi sert le plan Solomon ?",
+      "choix": [
+        "À capter l'effet éventuel de la première mesure, avec 4 groupes",
+        "À corriger la sur-représentation de certaines catégories dans l'échantillon, par pondération",
+        "À comparer plusieurs facteurs en même temps, en croisant leurs différents niveaux",
+        "À éviter le groupe de contrôle, en mesurant tous les sujets avant et après"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Qu'est-ce qu'un plan factoriel et quel est son principal inconvénient ?",
+      "choix": [
+        "On compare un groupe test et un groupe de contrôle ; les événements extérieurs ne sont pas captés",
+        "On répète la même mesure sur les mêmes sujets ; les sujets finissent par disparaître",
+        "On croise plusieurs facteurs ; le nombre de cellules explose vite (4 facteurs à 3 niveaux = 81 cellules)",
+        "On mesure un seul facteur à plusieurs niveaux ; l'effet de la première mesure est mal contrôlé"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Combien de cellules compte un plan factoriel de 3 facteurs à 2 niveaux chacun ?",
+      "choix": [
+        "6 cellules (3 × 2)",
+        "8 cellules (2 × 2 × 2)",
+        "9 cellules (3 × 3)",
+        "12 cellules (3 × 2 × 2)"
+      ],
+      "reponse": 1,
+      "explication": "Même logique que 4 facteurs à 3 niveaux = 3⁴ = 81 cellules."
+    },
+    {
+      "question": "Quels sont les biais de l'expérimentation ?",
+      "choix": [
+        "Acquiescement, désirabilité sociale, effet d'ordre",
+        "Histoire, maturation, test, instrumentation",
+        "Régression statistique, sélection",
+        "Mortalité expérimentale, contamination",
+        "Défaut de couverture, non-réponse, erreur d'échantillonnage"
+      ],
+      "reponse": [
+        "Histoire, maturation, test, instrumentation",
+        "Régression statistique, sélection",
+        "Mortalité expérimentale, contamination"
+      ]
+    },
+    {
+      "question": "Qu'est-ce que le biais d'histoire ?",
+      "choix": [
+        "Des sujets qui disparaissent pendant l'expérience",
+        "Des événements extérieurs qui perturbent les mesures",
+        "Des changements chez les sujets entre deux mesures (fatigue, vieillissement)",
+        "Le processus de mesure lui-même qui influence le répondant"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Qu'est-ce que le biais de maturation ?",
+      "choix": [
+        "Des changements chez les sujets entre deux mesures (fatigue, vieillissement…)",
+        "Des événements extérieurs qui perturbent les mesures effectuées auprès des sujets",
+        "Un instrument de mesure mal conçu ou un personnel mal formé à son utilisation",
+        "Des scores extrêmes qui tendent à se rapprocher de la moyenne lors d'une seconde mesure"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Qu'est-ce que le biais de test ?",
+      "choix": [
+        "Le processus de mesure lui-même influence le répondant",
+        "Un pré-test du questionnaire mené sur un trop petit nombre de personnes",
+        "Un test statistique mal choisi par rapport à la nature des échelles de mesure",
+        "Un instrument de mesure mal conçu, ou un personnel mal formé"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Qu'est-ce que le biais d'instrumentation ?",
+      "choix": [
+        "Un instrument de mesure mal conçu ou un personnel mal formé",
+        "Une mauvaise sélection ou affectation des sujets entre les groupes",
+        "Des sujets qui connaissent l'objet de l'étude ou échangent entre eux",
+        "Le processus de mesure lui-même qui influence le répondant interrogé"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Qu'est-ce que la régression statistique (biais) ?",
+      "choix": [
+        "Les sujets connaissent l'objet de l'étude et modifient leur comportement en conséquence",
+        "Les scores extrêmes tendent vers la moyenne lors d'une nouvelle mesure",
+        "La relation entre deux variables est estimée par une droite, à partir de la corrélation",
+        "Les sujets disparaissent pendant l'expérience, ce qui déséquilibre les groupes"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Qu'est-ce que le biais de sélection ?",
+      "choix": [
+        "Une mauvaise sélection ou affectation des sujets (groupes non comparables au départ)",
+        "Des sujets qui disparaissent pendant l'expérience, ce qui déséquilibre les groupes",
+        "Un instrument de mesure mal conçu, ou un personnel mal formé",
+        "Des sujets qui connaissent l'objet de l'étude ou échangent entre eux"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Qu'est-ce que la mortalité expérimentale et la contamination ?",
+      "choix": [
+        "Mortalité : les scores extrêmes tendent vers la moyenne ; contamination : le processus de mesure influence le répondant",
+        "Mortalité : des sujets échangent entre eux ; contamination : des sujets disparaissent pendant l'expérience",
+        "Mortalité : un instrument mal conçu ; contamination : des événements extérieurs perturbent les mesures",
+        "Mortalité : des sujets disparaissent pendant l'expérience ; contamination : des sujets connaissent l'objet de l'étude ou échangent entre eux"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Mini-cas : lors d'un test de prix en magasin sur 3 semaines, une grève des transports réduit fortement la fréquentation à la 2e semaine. Quel biais ?",
+      "choix": [
+        "Régression statistique : les scores extrêmes se rapprochent de la moyenne",
+        "Mortalité expérimentale : des sujets disparaissent",
+        "Histoire : un événement extérieur perturbe les mesures",
+        "Maturation : les sujets changent entre deux mesures"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Mini-cas : dans un test de produit en 3 sessions, les participants s'ennuient et se fatiguent au fil du temps. Quel biais ?",
+      "choix": [
+        "Histoire : événements extérieurs qui perturbent les mesures",
+        "Test : le processus de mesure influence le répondant",
+        "Instrumentation : instrument de mesure mal conçu",
+        "Maturation : changements chez les sujets entre deux mesures (fatigue)"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Mini-cas : lors d'un test de packaging, les participants d'une session expliquent le but de l'étude à ceux de la session suivante. Quel biais ?",
+      "choix": [
+        "Mortalité expérimentale : des sujets disparaissent pendant l'expérience",
+        "Contamination : des sujets connaissent l'objet de l'étude ou échangent entre eux",
+        "Sélection : mauvaise affectation des sujets aux groupes",
+        "Histoire : événements extérieurs qui perturbent les mesures"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Mini-cas : lors d'une expérience en trois étapes, 30 % des participants du groupe test abandonnent avant la fin. Quel biais ?",
+      "choix": [
+        "Régression statistique : les scores extrêmes se rapprochent de la moyenne",
+        "Mortalité expérimentale : des sujets disparaissent pendant l'expérience",
+        "Contamination : des sujets échangent entre eux",
+        "Test : la mesure initiale influence les répondants"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Comment contrôler les variables parasites en expérimentation ?",
+      "choix": [
+        "Les maintenir constantes, équilibrer les groupes (quotas) ou randomiser",
+        "Les mesurer après l'expérience, puis les corriger par pondération des résultats",
+        "Les supprimer de l'analyse, en excluant les sujets concernés de l'échantillon",
+        "Les ignorer, car elles se compensent d'elles-mêmes dans un échantillon de grande taille"
+      ],
+      "reponse": 0,
+      "explication": "Réponse complète du cours : Les maintenir constantes (ex. que des hommes), équilibrer les groupes (quotas par sexe dans chaque groupe) ou randomiser"
+    },
+    {
+      "question": "Mini-cas : vous testez deux publicités. Le groupe A est composé surtout de femmes, le groupe B surtout d'hommes. Quel problème et quelle solution ?",
+      "choix": [
+        "Biais de régression : mesurer à nouveau les sujets après l'exposition aux publicités",
+        "Biais d'instrumentation : former à nouveau le personnel qui administre les mesures",
+        "Biais de sélection : randomiser ou équilibrer les groupes avec des quotas par sexe",
+        "Biais de contamination : maintenir constants les groupes pendant toute l'expérience"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète du cours : Biais de sélection (affectation) : randomiser ou équilibrer les groupes avec des quotas par sexe dans chaque groupe"
+    },
+    {
+      "question": "Qu'est-ce qu'une variable ?",
+      "choix": [
+        "Un individu appartenant à l'échantillon et sur lequel on recueille l'information",
+        "Une liste des unités de la population à partir desquelles on construit l'échantillon",
+        "Une caractéristique qui prend toujours une valeur unique pour tous les individus",
+        "Une caractéristique qui peut prendre au moins 2 valeurs"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Qu'est-ce que l'opérationnalisation ? Donnez un exemple.",
+      "choix": [
+        "Relier un concept à une mesure : variable → indicateur → question (ex. familiarité → fréquence → « Combien de fois… ? »)",
+        "Coder les réponses d'un questionnaire pour les saisir dans un logiciel : question → code → variable",
+        "Relier une VI à une VD pour valider une hypothèse : hypothèse → expérience → conclusion",
+        "Tirer un échantillon à partir de la base de sondage : population → échantillon → répondant"
+      ],
+      "reponse": 0,
+      "explication": "Réponse complète du cours : Relier un concept à une mesure pour le rendre observable : variable → indicateur → question (ex. familiarité avec le cinéma → fréquence → « Combien de fois êtes-vous allé… ? »)"
+    },
+    {
+      "question": "Pourquoi utilise-t-on plusieurs items pour mesurer une variable abstraite ?",
+      "choix": [
+        "Pour allonger le questionnaire et obtenir un meilleur taux de réponse auprès des répondants",
+        "Pour mesurer plusieurs variables indépendantes en même temps, dans une même expérimentation",
+        "Pour éviter le recours à une échelle, grâce à des questions ouvertes plus riches",
+        "Pour couvrir toutes les facettes du concept, qui est latent : une seule question directe ne suffit pas"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "D'où viennent les items d'une échelle de mesure ?",
+      "choix": [
+        "Du pré-test, sans autre source possible",
+        "De tests quantitatifs",
+        "D'un tirage au sort dans le dictionnaire",
+        "D'études qualitatives",
+        "Des seules préférences du chef de projet de l'étude",
+        "De la littérature"
+      ],
+      "reponse": [
+        "De tests quantitatifs",
+        "D'études qualitatives",
+        "De la littérature"
+      ]
+    },
+    {
+      "question": "Qu'est-ce qu'un concept latent ?",
+      "choix": [
+        "Un concept non directement observable (attitude, satisfaction), qu'une seule question ne mesure pas",
+        "Un concept directement observable dans le comportement d'achat, mesurable par une seule question",
+        "Un concept qui ne varie pas d'un individu à l'autre, donc qui n'est pas une variable",
+        "Un concept mesuré uniquement par des méthodes qualitatives, jamais par des échelles"
+      ],
+      "reponse": 0,
+      "explication": "Réponse complète du cours : Un concept non directement observable (attitude, satisfaction, risque perçu) : une seule question directe ne suffit pas à le mesurer"
+    },
+    {
+      "question": "Qu'est-ce qu'une échelle fiable ? Une échelle valide ?",
+      "choix": [
+        "Fiable : elle est utilisée dans la littérature ; valide : elle est testée sur un grand échantillon",
+        "Fiable : elle mesure bien le construit étudié ; valide : elle reproduit le même résultat quand on la répète",
+        "Fiable : même résultat si on répète ; valide : mesure bien le construit étudié",
+        "Fiable : elle comporte plusieurs items ; valide : elle comporte au moins cinq points de mesure"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète du cours : Fiable : elle reproduit le même résultat quand on la répète ; valide : elle mesure bien le construit étudié (validités convergente et discriminante)"
+    },
+    {
+      "question": "Quelles sont les quatre combinaisons possibles entre fiabilité et validité ?",
+      "choix": [
+        "Fiable seul, valide seul, ou les deux, mais jamais aucun des deux",
+        "Fiable/pas valide, valide/pas fiable, ni l'un ni l'autre, les deux",
+        "Fiable/valide, pas fiable/pas valide, uniquement",
+        "Fiable/pas valide, ou valide/fiable, mais jamais ni l'un ni l'autre"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Quelles sont les quatre grands types d'échelles et leurs propriétés ?",
+      "choix": [
+        "Nominale (équivalence), ordinale (ordre), intervalle (pas de zéro naturel), ratio (toutes opérations)",
+        "Nominale (ordre), ordinale (équivalence), intervalle (toutes opérations), ratio (pas de zéro naturel)",
+        "Nominale (pas de zéro naturel), ordinale (ordre), intervalle (équivalence), ratio (toutes opérations)",
+        "Nominale (équivalence), ordinale (toutes opérations), intervalle (ordre), ratio (pas de zéro naturel)"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Quelles statistiques descriptives pour chaque type d'échelle ?",
+      "choix": [
+        "Nominale : mode, fréquence, khi-deux ; ordinale : médiane, quartiles ; intervalle et ratio : moyenne, écart-type",
+        "Nominale : médiane, quartiles ; ordinale : moyenne, écart-type ; intervalle et ratio : mode, fréquence",
+        "Nominale, ordinale et intervalle : moyenne et écart-type ; ratio : médiane et quartiles",
+        "Nominale : moyenne, écart-type ; ordinale : mode, fréquence ; intervalle et ratio : médiane, quartiles"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Quel type d'échelle pour le sexe, la région, les préférences, la température, le revenu ?",
+      "choix": [
+        "Sexe et région : nominale ; préférences : ordinale ; température : ratio ; revenu : intervalle",
+        "Sexe et région : ordinale ; préférences : nominale ; température : ratio ; revenu : intervalle",
+        "Sexe et région : nominale ; préférences : intervalle ; température : ratio ; revenu : ordinale",
+        "Sexe et région : nominale ; préférences : ordinale ; température : intervalle ; revenu : ratio"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Quelle différence entre une échelle d'intervalle et une échelle de ratio ?",
+      "choix": [
+        "L'échelle d'intervalle n'a pas de zéro naturel (température) ; le ratio autorise toutes les opérations (poids, revenu, temps)",
+        "L'échelle d'intervalle est qualitative (sexe, région) ; le ratio est quantitatif (revenu, poids)",
+        "L'échelle d'intervalle ne permet que de classer (préférences) ; le ratio ne permet que de compter",
+        "L'échelle d'intervalle autorise toutes les opérations (poids, revenu) ; le ratio n'a pas de zéro naturel"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Qu'est-ce que l'échelle de Likert ? Quel est son statut ?",
+      "choix": [
+        "Une échelle d'opposition de deux adjectifs ; techniquement nominale mais traitée comme un ratio",
+        "Une échelle d'accord ; techniquement ordinale mais souvent traitée comme une échelle d'intervalle (« quasi-intervalle »)",
+        "Une échelle de notation ; techniquement d'intervalle mais traitée comme une échelle nominale",
+        "Une échelle d'intention d'achat ; techniquement de ratio mais traitée comme une échelle ordinale"
+      ],
+      "reponse": 1,
+      "explication": "Attention à une incohérence : dans le tableau du cours, Likert est rangée avec l'intervalle ; le texte précise qu'elle est techniquement ordinale."
+    },
+    {
+      "question": "À quelles conditions traite-t-on une échelle de Likert comme une échelle d'intervalle ?",
+      "choix": [
+        "Distribution à peu près normale",
+        "Au moins 5 points",
+        "Échantillon d'au moins 1000 répondants",
+        "Questions posées exclusivement en ligne",
+        "Échelle comportant un zéro naturel",
+        "Plusieurs items combinés"
+      ],
+      "reponse": [
+        "Distribution à peu près normale",
+        "Au moins 5 points",
+        "Plusieurs items combinés"
+      ]
+    },
+    {
+      "question": "Qu'est-ce que l'échelle d'Osgood ?",
+      "choix": [
+        "Une échelle de pictogrammes, avec des visages exprimant des niveaux de satisfaction",
+        "Une échelle d'intention d'achat, de « certainement pas » à « certainement »",
+        "La sémantique différentielle : le répondant se positionne entre deux adjectifs opposés",
+        "Une échelle d'accord avec une affirmation, de « pas du tout d'accord » à « tout à fait d'accord »"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Quelles autres échelles de mesure existent en plus de Likert ?",
+      "choix": [
+        "Osgood (sémantique différentielle), échelles de notation, pictogrammes, échelles d'intention",
+        "Khi-deux, Fisher, corrélation, ACP et autres tests statistiques d'analyse des données",
+        "Delphi, Solomon, quotas, triades de Kelly et autres méthodes qualitatives de collecte",
+        "Pivot, comparaison par paires, protocoles et autres techniques de comparaison"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Quelle différence entre population cible, unité d'étude, base de sondage et méthode d'échantillonnage ?",
+      "choix": [
+        "Population cible : liste des unités ; unité d'étude : celle à laquelle on généralise ; base : plus petite unité ; méthode : taille",
+        "Population cible : plus petite unité de l'échantillon ; unité d'étude : liste des unités ; base : méthode de sélection",
+        "Population cible : celle à laquelle on généralise ; unité d'étude : plus petite unité de l'échantillon ; base : liste des unités ; méthode : comment on sélectionne",
+        "Population cible : l'échantillon obtenu ; unité d'étude : la population observée ; base : les répondants ; méthode : le questionnaire"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Quelles qualités doit avoir une base de sondage ?",
+      "choix": [
+        "Limitée aux clients qui ont déjà répondu",
+        "À jour",
+        "Sans doublon",
+        "Complète",
+        "Classée par ordre alphabétique",
+        "Réservée à l'entreprise commanditaire"
+      ],
+      "reponse": [
+        "À jour",
+        "Sans doublon",
+        "Complète"
+      ]
+    },
+    {
+      "question": "Quelle différence entre population cible et population observée ?",
+      "choix": [
+        "Les deux désignent la même population, mais mesurée à deux moments différents",
+        "La population observée est plus large que la population cible, donc les conclusions la dépassent",
+        "L'enquête observe en réalité la population observée, et les conclusions ne s'appliquent qu'à elle",
+        "La population observée est l'échantillon tiré, dont les résultats s'étendent à la population cible"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Quelles sont les deux questions de l'échantillonnage ?",
+      "choix": [
+        "Comment sélectionner les répondants (représentativité) et combien (précision)",
+        "Quel questionnaire (validité) et quel institut (fiabilité)",
+        "Qui interroger (population) et quand interroger (période de terrain)",
+        "Quel mode d'administration (représentativité) et quel budget (précision)"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Quand utilise-t-on un échantillonnage probabiliste et quand un échantillonnage empirique ?",
+      "choix": [
+        "Probabiliste : l'étude est qualitative ; empirique : l'étude est quantitative",
+        "Probabiliste : on dispose de la liste de toutes les unités ; empirique : on n'en dispose pas",
+        "Probabiliste : l'échantillon est petit ; empirique : l'échantillon dépasse 200 personnes",
+        "Probabiliste : on ne dispose pas de la liste de toutes les unités ; empirique : on en dispose"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Quelles sont les conditions de la méthode probabiliste ?",
+      "choix": [
+        "Équiprobabilité (chaque unité a la même chance d'être tirée) et base de sondage exhaustive",
+        "Échantillon de plus de 200 personnes et questionnaire administré par téléphone",
+        "Respect de quotas sur des critères prédéfinis et liberté de choix laissée à l'enquêteur",
+        "Sélection des volontaires et sélection par commodité, sans base de sondage"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Quelles sont les trois méthodes probabilistes ?",
+      "choix": [
+        "Stratifiée, par quotas croisés, par quotas simples",
+        "Systématique, par jugement, par volontaires",
+        "Aléatoire simple, par quotas, par commodité",
+        "Aléatoire simple, systématique, stratifiée"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Qu'est-ce que l'échantillonnage aléatoire simple, systématique et stratifié ?",
+      "choix": [
+        "Simple : un individu tous les N/n ; systématique : tirage au sort de n parmi N ; stratifié : respect de quotas",
+        "Simple : tirage au sort de n parmi N ; systématique : un individu tous les N/n ; stratifié : tirage par sous-ensembles",
+        "Simple : tirage dans des sous-ensembles ; systématique : tirage au sort de n parmi N ; stratifié : un tous les N/n",
+        "Simple : sélection des volontaires ; systématique : sélection par jugement ; stratifié : sélection par commodité"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète du cours : Simple : tirage au sort de n parmi N ; systématique : un individu tous les N/n ; stratifié : tirage dans des sous-ensembles selon un critère pertinent"
+    },
+    {
+      "question": "Mini-cas : une base de sondage de 10 000 clients, on veut interroger 500 clients par la méthode systématique. Quel est le taux de sondage ?",
+      "choix": [
+        "n/N = 5 : on prend un client tous les 5",
+        "N − n = 9 500 : on prend un client tous les 9 500",
+        "N/n = 20 : on prend un client tous les 20",
+        "N × n = 5 000 000 : on prend un client tous les 5 000"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Quelles sont les méthodes non probabilistes (empiriques) ?",
+      "choix": [
+        "Aléatoire simple, systématique, stratifiée, et surtout quotas",
+        "Commodité, volontaires, jugement et surtout quotas (la plus utilisée)",
+        "Commodité, aléatoire simple, stratifiée, et surtout systématique",
+        "Quotas, systématique, volontaires, et surtout aléatoire simple"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "En quoi consiste la méthode des quotas et quelle hypothèse la fonde ?",
+      "choix": [
+        "Interroger les individus les plus accessibles ; ils sont par nature représentatifs de la population",
+        "Tirer au sort les individus dans la base de sondage ; chaque individu a la même probabilité d'être choisi",
+        "Sélectionner des volontaires qui répondent à l'enquête ; leurs avis représentent ceux de la population",
+        "Même proportions que la population sur des critères prédéfinis ; représentatif sur ces critères, donc sur le sujet"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète du cours : Construire l'échantillon avec les mêmes proportions que la population mère sur des critères prédéfinis ; s'il est représentatif sur ces critères, il l'est sur le sujet"
+    },
+    {
+      "question": "Quelle différence entre quotas simples et quotas croisés ?",
+      "choix": [
+        "Simples : une seule variable de quota ; croisés : jamais plus de deux variables",
+        "Simples : on respecte les fréquences sur chaque variable, sans se soucier du croisement ; croisés : dans chaque croisement",
+        "Simples : pondérés après l'enquête ; croisés : redressés par suppression après l'enquête",
+        "Simples : dans chaque croisement des variables ; croisés : fréquences sur chaque variable séparément"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Mini-cas : population mère de 500 personnes : utilisateurs hommes 29 %, utilisatrices femmes 22 %, non-utilisateurs hommes 11 %, non-utilisatrices femmes 38 %. Quels quotas croisés pour un échantillon de 500 ?",
+      "choix": [
+        "145, 110, 190 et 55",
+        "150, 100, 50 et 200",
+        "125, 125, 125 et 125",
+        "145, 110, 55 et 190"
+      ],
+      "reponse": 3,
+      "explication": "500 × 29 % = 145 ; × 22 % = 110 ; × 11 % = 55 ; × 38 % = 190."
+    },
+    {
+      "question": "Mini-cas : mêmes pourcentages (29 %, 22 %, 11 %, 38 %) mais échantillon de 1000 personnes. Quels quotas ?",
+      "choix": [
+        "290, 220, 380 et 110",
+        "145, 110, 55 et 190",
+        "290, 220, 110 et 380",
+        "250, 250, 250 et 250"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Quels sont les avantages et inconvénients des quotas ?",
+      "choix": [
+        "Avantages : peu coûteux, rapide, sans liste ; inconvénients : précision inconnue, liberté de l'enquêteur",
+        "Avantages : échantillon représentatif sur le sujet de l'enquête ; inconvénients : taille très importante",
+        "Avantages : précision connue, représentatif sur tous les critères ; inconvénients : coûteux et lent",
+        "Avantages : équiprobabilité des individus, base exhaustive ; inconvénients : tirage au sort complexe"
+      ],
+      "reponse": 0,
+      "explication": "Avantages du cours : moins coûteux, rapide, pas besoin de liste, très utilisé. Inconvénients : précision non connue, représentatif seulement sur les critères retenus, liberté de choix de l'enquêteur."
+    },
+    {
+      "question": "Pourquoi la précision d'un échantillon par quotas n'est-elle pas connue ?",
+      "choix": [
+        "Parce que la sélection n'est pas aléatoire : on ne peut pas calculer l'erreur d'échantillonnage comme en probabiliste",
+        "Parce que les quotas portent sur trop de critères, ce qui rend le calcul trop complexe",
+        "Parce que la taille de l'échantillon est toujours trop petite pour calculer une marge d'erreur",
+        "Parce que la base de sondage n'est pas exhaustive, ce qui fausse le calcul du taux de sondage"
+      ],
+      "reponse": 0,
+      "explication": "Déduction logique : le cours indique « précision non connue » pour les quotas."
+    },
+    {
+      "question": "Qu'est-ce que le redressement d'échantillon ?",
+      "choix": [
+        "Relancer les répondants absents pour augmenter le taux de réponse de l'enquête",
+        "Ajuster la marge d'erreur en fonction du niveau de confiance choisi",
+        "Compléter la base de sondage pour inclure les unités manquantes de la population",
+        "Corriger un échantillon qui ne respecte pas les proportions de la population"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète du cours : Corriger un échantillon obtenu qui ne respecte pas les proportions de la population, par suppression ou pondération"
+    },
+    {
+      "question": "Comment fonctionne le redressement par suppression ? Avantage et inconvénient ?",
+      "choix": [
+        "On ajoute des répondants à la catégorie sous-représentée ; l'échantillon grandit, mais le coût augmente",
+        "On remplace les réponses manquantes par la moyenne ; simple, mais cela réduit la variance",
+        "On donne un poids à chaque catégorie ; on garde toutes les données, mais il faut maîtriser un logiciel",
+        "On supprime au hasard des répondants sur-représentés ; simple, mais l'échantillon rétrécit"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète du cours : On supprime au hasard des répondants de la catégorie sur-représentée ; simple, mais l'échantillon rétrécit et on gâche de l'information"
+    },
+    {
+      "question": "Comment fonctionne le redressement par pondération ? Avantage et inconvénient ?",
+      "choix": [
+        "On supprime des répondants de la catégorie sur-représentée ; simple, mais l'échantillon rétrécit",
+        "On pondère par la taille de la catégorie ; on garde toutes les données, mais l'échantillon rétrécit",
+        "On redistribue les poids selon le taux de réponse ; les données sont complètes, mais plus coûteuses",
+        "Poids par catégorie (% souhaité / % obtenu) ; on garde toutes les données, mais il faut un logiciel"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète du cours : On donne un poids à chaque catégorie (% souhaité / % obtenu) ; on garde toutes les données, mais il faut maîtriser un logiciel statistique"
+    },
+    {
+      "question": "Quelle formule pour calculer le poids d'une catégorie ?",
+      "choix": [
+        "Poids = % obtenu / % souhaité",
+        "Poids = effectif obtenu / taille de la population",
+        "Poids = % souhaité − % obtenu",
+        "Poids = % souhaité / % obtenu"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Mini-cas : on souhaite 63 % d'utilisateurs et 37 % de non-utilisateurs ; on a obtenu 120 utilisateurs (52,17 %) et 110 non-utilisateurs (47,83 %). Redressez par suppression.",
+      "choix": [
+        "On garde les 110 non-utilisateurs (base), total ≈ 110 / 0,37 ≈ 297 ; utilisateurs ≈ 187",
+        "On supprime 10 non-utilisateurs pour égaliser les deux catégories à 110 répondants chacune",
+        "On garde tous les répondants et on supprime 63 utilisateurs, afin de respecter la proportion",
+        "On garde les 120 utilisateurs (base), total ≈ 120 / 0,63 ≈ 190 ; non-utilisateurs ≈ 70, donc on en supprime 40"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Mini-cas : mêmes données. Quels poids par pondération ?",
+      "choix": [
+        "Utilisateurs : 120 / 230 ≈ 0,52 ; non-utilisateurs : 110 / 230 ≈ 0,48",
+        "Utilisateurs : 1,21 ; non-utilisateurs : 1,21, car la somme des poids doit rester égale à 1",
+        "Utilisateurs : 63 / 52,174 ≈ 1,21 ; non-utilisateurs : 37 / 47,826 ≈ 0,77",
+        "Utilisateurs : 52,174 / 63 ≈ 0,83 ; non-utilisateurs : 47,826 / 37 ≈ 1,29"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Un poids supérieur à 1 signifie quoi ?",
+      "choix": [
+        "La catégorie est sur-représentée : on la fait compter davantage dans l'analyse",
+        "La catégorie respecte les proportions de la population : aucun redressement n'est nécessaire",
+        "La catégorie est sous-représentée : on supprime des répondants dans les autres catégories",
+        "La catégorie est sous-représentée dans l'échantillon : on la fait compter davantage"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Mini-cas : on souhaite 50 % de femmes et 50 % d'hommes ; l'échantillon compte 300 femmes (60 %) et 200 hommes (40 %). Quels poids ?",
+      "choix": [
+        "Femmes : 50/60 ≈ 0,83 ; hommes : 50/40 = 1,25",
+        "Femmes : 60/50 = 1,20 ; hommes : 40/50 = 0,80",
+        "Femmes : 300/500 = 0,60 ; hommes : 200/500 = 0,40",
+        "Femmes : 50/40 = 1,25 ; hommes : 50/60 ≈ 0,83"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Mini-cas : mêmes données (300 femmes, 200 hommes ; objectif 50/50). Combien de femmes supprimer pour redresser par suppression ?",
+      "choix": [
+        "50 femmes : on obtient 250 femmes et 200 hommes, soit 450 répondants",
+        "200 femmes : on obtient 100 femmes et 200 hommes, soit 300 répondants",
+        "100 femmes : on garde les 200 hommes, donc 200 femmes, soit 400 répondants",
+        "150 femmes : on obtient 150 femmes et 200 hommes, soit 350 répondants"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Quels sont les trois ingrédients pour calculer la taille d'un échantillon ?",
+      "choix": [
+        "p (prix du produit), e (écart-type des réponses), t (taux de sondage retenu)",
+        "p (probabilité de réalisation de l'événement), e (marge d'erreur), t (lié au niveau de confiance)",
+        "p (population cible), e (échantillon tiré), t (taux de réponse à l'enquête)",
+        "N (taille de la population), n (taille de l'échantillon), r (taux de réponse attendu)"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Quelle valeur de p prend-on quand on n'a aucune information, et pourquoi ?",
+      "choix": [
+        "p = 1 : on suppose que tout le monde est concerné, par sécurité",
+        "p = 0,1 : on suppose un événement rare, ce qui réduit au maximum la taille de l'échantillon",
+        "p = 0,8 : la majorité des gens est supposée favorable, ce qui est le cas le plus courant",
+        "p = q = 0,5 (pile ou face) : l'incertitude est maximale, donc il faut l'échantillon le plus grand"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Que représente la marge d'erreur e ? Donnez un exemple.",
+      "choix": [
+        "Le niveau de certitude voulu : avec e = 5 %, on est sûr à 95 % que le résultat est vrai",
+        "La déviation autorisée (+ ou −) : à e = 5 % et 90 % observé, la vraie valeur est entre 85 et 95 %",
+        "Le taux de réponse minimal : avec e = 5 %, 5 % des personnes sollicitées répondent",
+        "La part de la population interrogée : avec e = 5 %, on interroge 5 % de la population"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète du cours : La déviation (+ ou −) qu'on s'autorise : avec e = 5 % et 90 % observé, la vraie valeur est entre 85 % et 95 % (intervalle de confiance)"
+    },
+    {
+      "question": "Que représente t et quelles valeurs prend-il ?",
+      "choix": [
+        "Lié à la marge d'erreur : 80 % → 1,96 ; 90 % → 1,64 ; 95 % → 1,282 ; 99 % → 2,575",
+        "Lié au taux de réponse : 80 % → 2,575 ; 90 % → 1,96 ; 95 % → 1,64 ; 99 % → 1,282",
+        "Lié à la taille de la population : 80 % → 1,64 ; 90 % → 1,282 ; 95 % → 2,575 ; 99 % → 1,96",
+        "Lié au niveau de confiance (loi normale) : 80 % → 1,282 ; 90 % → 1,64 ; 95 % → 1,96 ; 99 % → 2,575"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Quelle est la formule de la taille d'échantillon ?",
+      "choix": [
+        "n = t² × p / e² × (1 − p)²",
+        "n = t × p × (1 − p) / e",
+        "n = e² × p × (1 − p) / t²",
+        "n = t² × p × (1 − p) / e²"
+      ],
+      "reponse": 3,
+      "explication": "Elle vient de la marge d'erreur e = t × √[p(1−p)/n], qu'on isole pour obtenir n."
+    },
+    {
+      "question": "Mini-cas : p inconnu, niveau de confiance 95 %, e = 5 %. Quelle taille d'échantillon ?",
+      "choix": [
+        "196 : 1,96 × 100",
+        "96 : 1,96² × 0,5 × 0,5 / 0,1²",
+        "769 : 1,96² × 0,5 × 0,5 / 0,05² × 2",
+        "384 : 1,96² × 0,5 × 0,5 / 0,05²"
+      ],
+      "reponse": 3,
+      "explication": "3,8416 × 0,25 / 0,0025 ≈ 384."
+    },
+    {
+      "question": "Mini-cas : p = 40 %, niveau de confiance 95 %, e = 5 %. Quelle taille d'échantillon ?",
+      "choix": [
+        "369 : 1,96² × 0,4 × 0,6 / 0,05² = 368,79",
+        "384 : 1,96² × 0,5 × 0,5 / 0,05²",
+        "595 : 1,96² × 0,4 × 0,6 / 0,02²",
+        "246 : 1,96² × 0,4 × 0,6 / 0,06²"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Pourquoi a-t-on besoin de moins de répondants quand p est éloigné de 0,5 ?",
+      "choix": [
+        "Plus p est éloigné de 0,5, plus la population cible devient homogène et petite",
+        "Plus p est éloigné de 0,5, plus le niveau de confiance augmente automatiquement",
+        "Plus on en sait sur le phénomène, moins l'incertitude est grande : p(1 − p) diminue",
+        "Plus p est éloigné de 0,5, plus la marge d'erreur autorisée e augmente"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Mini-cas : niveau de confiance 90 %, p inconnu, e = 5 %. Quelle taille d'échantillon approximative ?",
+      "choix": [
+        "Environ 164 : 1,64 × 100",
+        "Environ 664 : 2,575² × 0,25 / 0,05²",
+        "Environ 384 : 1,96² × 0,25 / 0,05²",
+        "Environ 269 : 1,64² × 0,25 / 0,05²"
+      ],
+      "reponse": 3,
+      "explication": "Calcul : 2,6896 × 0,25 / 0,0025 ≈ 269. Un niveau de confiance plus faible demande moins de répondants."
+    },
+    {
+      "question": "Que se passe-t-il pour la taille de l'échantillon quand on passe de 95 % à 99 % de confiance ?",
+      "choix": [
+        "Elle diminue, car t passe de 2,575 à 1,96 quand la confiance augmente",
+        "Elle reste inchangée, car seule la marge d'erreur e détermine la taille de l'échantillon",
+        "Elle diminue, car l'erreur autorisée devient plus petite avec une meilleure confiance",
+        "Elle augmente, car t passe de 1,96 (95 %) à 2,575 (99 %) dans la formule de n"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète du cours : Elle augmente, car t passe de 1,96 à 2,575"
+    },
+    {
+      "question": "La précision dépend-elle du rapport n/N ?",
+      "choix": [
+        "Oui : plus n/N est élevé, plus la précision est grande, quelle que soit la population",
+        "Non : elle dépend de la taille absolue de l'échantillon : 1000 Français ou 1000 Belges, c'est pareil",
+        "Oui : un échantillon doit toujours représenter au moins 10 % de la population",
+        "Non : elle dépend uniquement de la taille de la population, indépendamment de n"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Pourquoi le tableau des tailles d'échantillon stagne-t-il autour de 384 au-delà de 100 000 individus ?",
+      "choix": [
+        "Parce qu'au-delà de 100 000 individus, on passe automatiquement à une méthode par quotas",
+        "Parce que 384 est la taille maximale autorisée par la loi normale pour un échantillon",
+        "Au-delà d'un certain seuil, la taille de la population ne joue plus sur la précision",
+        "Parce que la marge d'erreur est fixée à 5 % par convention dans toutes les enquêtes"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Comment évolue la précision en fonction de n ?",
+      "choix": [
+        "Avec la racine carrée de n : diviser l'erreur par 2 demande 4 fois plus de répondants",
+        "Elle augmente avec le carré de n : pour diviser la marge d'erreur par 2, il faut √2 fois plus de répondants",
+        "Elle augmente proportionnellement à n : pour diviser la marge d'erreur par 2, il faut 2 fois plus de répondants",
+        "Elle ne dépend pas de n, mais uniquement du niveau de confiance choisi"
+      ],
+      "reponse": 0,
+      "explication": "Réponse complète : Elle augmente avec la racine carrée de n : pour diviser la marge d'erreur par 2, il faut 4 fois plus de répondants. Une slide du PDF parle de précision « proportionnelle au carré de la taille » : c'est une formulation incorrecte ; les autres slides et les notes disent bien racine carrée."
+    },
+    {
+      "question": "Mini-cas : une enquête a une marge d'erreur de 4 % avec 600 répondants. Combien en faut-il pour une marge de 2 % ?",
+      "choix": [
+        "Environ 1500 : diviser la marge par 2 demande 2,5 fois plus de répondants",
+        "Environ 2400 : diviser la marge par 2 demande 4 fois plus de répondants",
+        "Environ 1200 : diviser la marge par 2 demande 2 fois plus de répondants",
+        "Environ 300 : diviser la marge par 2 demande 2 fois moins de répondants"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Une grande taille d'échantillon garantit-elle la validité ?",
+      "choix": [
+        "Non : seule la méthode des quotas permet d'assurer la validité des résultats",
+        "Oui : à partir de 384 répondants, la validité des résultats est garantie",
+        "Oui : plus l'échantillon est grand, plus les résultats sont valides, quelle que soit la méthode",
+        "Non : une grande taille n'est pas, à elle seule, une garantie de validité"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Quand corrige-t-on la taille d'échantillon pour les petites populations et avec quelle formule ?",
+      "choix": [
+        "Si n/N > 15 % environ : n' = (n × N) / (n + N)",
+        "Si N < 100 000 : n' = n × N",
+        "Si n/N > 50 % : n' = n − N",
+        "Si n/N < 15 % environ : n' = (n + N) / (n × N)"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Mini-cas : 577 députés, e = 5 %, n = 384. Quelle taille d'échantillon ?",
+      "choix": [
+        "481 : la moyenne de 384 et de 577",
+        "384 : la taille de la population ne joue pas sur la précision",
+        "230 : n' = (384 × 577) / (384 + 577) = 221 568 / 961 ≈ 230",
+        "577 : il faut interroger tous les députés pour un résultat fiable"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Mini-cas : une enquête sur 40 stations-service. Combien en interroger ?",
+      "choix": [
+        "10 stations : 25 % de la population suffit",
+        "384 stations : c'est la taille standard pour e = 5 % et 95 % de confiance",
+        "37 stations : on interroge presque tout le monde",
+        "20 stations : la moitié de la population suffit"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Quelle taille d'échantillon pour des conclusions par sous-groupe (par région, par exemple) ?",
+      "choix": [
+        "Calculer un échantillon pour chaque région si l'on veut des conclusions par région",
+        "380 par région uniquement si la population totale dépasse 100 000 habitants",
+        "Un échantillon dont la taille est la moyenne des tailles de chaque région",
+        "380 au total, répartis entre les régions : la précision reste la même pour chacune"
+      ],
+      "reponse": 0,
+      "explication": "380 suffisent pour des conclusions globales ; pour des conclusions par région (5 % et 95 % pour chacune), il faut calculer un échantillon pour chaque région."
+    },
+    {
+      "question": "Comment calcule-t-on le nombre d'envois à partir du taux de réponse ?",
+      "choix": [
+        "Nombre voulu / taux de réponse : 100 réponses avec un taux de 10 % = 1000 envois",
+        "Nombre voulu / (1 − taux de réponse) : 100 avec un taux de 10 % = 111 envois",
+        "Nombre voulu × taux de réponse : 100 réponses avec un taux de 10 % = 10 envois",
+        "Nombre voulu − taux de réponse : 100 réponses avec un taux de 10 % = 90 envois"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Quel taux de réponse espérer pour un sondage en ligne sans relation préalable ?",
+      "choix": [
+        "Plutôt 60 à 70 %, car les répondants sont déjà connectés",
+        "Plutôt 40 à 50 %, car l'enquête est rapide et peu coûteuse",
+        "Plutôt 1 à 2 %, car le sondage en ligne est peu fiable",
+        "Plutôt 10 à 15 % (20 à 30 % serait remarquable)"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Mini-cas : on veut 300 réponses exploitables ; le taux de réponse attendu est de 15 %. Combien d'invitations envoyer ?",
+      "choix": [
+        "1000 : 300 / 0,30",
+        "45 : 300 × 0,15",
+        "285 : 300 − 15",
+        "2000 : 300 / 0,15"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Quels sont les composants de l'erreur totale d'une enquête ?",
+      "choix": [
+        "Erreur de mesure + erreur de codage + erreur d'analyse ; toutes estimables par le calcul",
+        "Erreur d'échantillonnage + d'observation + défaut de couverture et non-réponses",
+        "Erreur de base de sondage + erreur de questionnaire ; l'erreur d'échantillonnage n'est jamais estimable",
+        "Erreur d'échantillonnage seule : elle est la seule qui soit estimable et mesurable"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète du cours : Erreur d'échantillonnage + erreur d'observation + erreur due au défaut de couverture et aux non-réponses ; les erreurs de recueil sont non estimables"
+    },
+    {
+      "question": "Quelles sont les deux fonctions du questionnaire ?",
+      "choix": [
+        "Traduire les objectifs en questions spécifiques et inciter à coopérer et répondre correctement",
+        "Mesurer le poids de chaque variable et prouver la causalité entre ces variables",
+        "Tirer l'échantillon et administrer l'enquête auprès des répondants",
+        "Analyser les réponses et rédiger le rapport destiné au client"
+      ],
+      "reponse": 0,
+      "explication": "Réponse complète du cours : Traduire les objectifs de recherche en questions spécifiques et inciter les personnes à coopérer et à répondre correctement"
+    },
+    {
+      "question": "En quoi le questionnaire est-il à la fois un outil de collecte et de mesure ?",
+      "choix": [
+        "Il collecte les données par entretien et les mesure par observation directe en magasin",
+        "Il collecte les données auprès des experts et les mesure par une méthode Delphi",
+        "Les réponses forment un tableau (une ligne par répondant, une colonne par question) base des analyses",
+        "Il collecte les données secondaires et les mesure par analyse thématique du contenu"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète du cours : Les réponses finissent dans un tableau (une ligne par répondant, une colonne par question) qui sert de base aux analyses"
+    },
+    {
+      "question": "Quels sont les types de questions ?",
+      "choix": [
+        "Questions projectives (troisième personne, association de mots)",
+        "Ouvertes : qualitatives (à éviter en quanti), chiffrées (âge), à liste (à pré-coder)",
+        "Questions de triades (Kelly)",
+        "Fermées avec échelles de mesure",
+        "Fermées dichotomiques (oui/non)",
+        "Fermées multichotomiques (choix unique ou multiple)"
+      ],
+      "reponse": [
+        "Ouvertes : qualitatives (à éviter en quanti), chiffrées (âge), à liste (à pré-coder)",
+        "Fermées avec échelles de mesure",
+        "Fermées dichotomiques (oui/non)",
+        "Fermées multichotomiques (choix unique ou multiple)"
+      ]
+    },
+    {
+      "question": "Pourquoi éviter les questions ouvertes qualitatives dans un questionnaire quanti ?",
+      "choix": [
+        "Elles se traitent mal sur un grand échantillon ; le qualitatif relève d'autres méthodes",
+        "Elles sont interdites par la loi lorsque le questionnaire est administré en ligne",
+        "Elles ne permettent pas de recueillir l'opinion des répondants sur le sujet de l'étude",
+        "Elles réduisent la taille de l'échantillon, car les répondants refusent d'y répondre"
+      ],
+      "reponse": 0,
+      "explication": "Réponse complète : Elles produisent des réponses difficiles à traiter statistiquement sur un grand échantillon ; le qualitatif relève d'autres méthodes. Le cours dit « à éviter dans un quanti » ; la justification est une déduction."
+    },
+    {
+      "question": "Quelles sont les règles de rédaction des questions ?",
+      "choix": [
+        "Éviter le vocabulaire technique et les mots ambigus (« souvent », « rarement »)",
+        "Poser plusieurs questions en une seule pour gagner de la place",
+        "Interdire les doubles négations",
+        "Éviter le biais d'acquiescement",
+        "Utiliser des termes techniques pour rester précis",
+        "Être bref"
+      ],
+      "reponse": [
+        "Éviter le vocabulaire technique et les mots ambigus (« souvent », « rarement »)",
+        "Interdire les doubles négations",
+        "Éviter le biais d'acquiescement",
+        "Être bref"
+      ]
+    },
+    {
+      "question": "Mini-cas : « Achetez-vous souvent des produits bio ? » Quel est le problème ?",
+      "choix": [
+        "« Souvent » est ambigu : chacun l'interprète différemment",
+        "La question est trop longue, ce qui rend la réponse difficile pour le répondant",
+        "La question est trop technique, ce qui pose un problème de compréhension",
+        "La question contient une double négation, ce qui la rend incompréhensible"
+      ],
+      "reponse": 0,
+      "explication": "Réponse complète du cours : « Souvent » est ambigu : chaque répondant l'interprète différemment ; il faut proposer une fréquence précise"
+    },
+    {
+      "question": "Mini-cas : « N'êtes-vous pas en désaccord avec l'idée que ce produit ne soit pas écologique ? » Quel est le problème ?",
+      "choix": [
+        "Une double négation : la question est difficile à comprendre",
+        "Un vocabulaire technique : « écologique » est réservé aux spécialistes",
+        "Un mot ambigu : « écologique » n'est pas défini avec précision",
+        "Une question ouverte : le répondant n'a pas de choix de réponse proposé"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Qu'est-ce que le biais d'acquiescement ?",
+      "choix": [
+        "La tendance à refuser de répondre à une question perçue comme menaçante",
+        "La tendance à répondre comme le groupe, pour ne pas être en décalage",
+        "La tendance à répondre « oui » ou « d'accord » quelle que soit la question",
+        "La tendance à donner la réponse socialement valorisée, pour plaire à l'enquêteur"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Quels sont les biais d'un questionnaire ?",
+      "choix": [
+        "Histoire, maturation, test, instrumentation, régression, sélection",
+        "Fiabilité, validité, nominale, ordinale, intervalle, ratio",
+        "Compréhension, désirabilité sociale, conformité, défense, effet d'ordre, acquiescement",
+        "Quotas, pondération, redressement, base de sondage, taux de réponse"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète du cours : Compréhension, désirabilité sociale, conformité, réaction de défense, effet d'ordre, acquiescement"
+    },
+    {
+      "question": "Quelle est l'organisation d'un questionnaire ?",
+      "choix": [
+        "Questions d'identification d'abord, puis questions spécifiques, puis questions de mise en route",
+        "Questions ouvertes d'abord, puis questions fermées, sans consignes particulières",
+        "Entonnoir (simples d'abord), questions filtres, instructions claires, forme soignée",
+        "Questions sensibles et complexes d'abord, pour obtenir l'attention du répondant dès le début"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète du cours : Principe de l'entonnoir (simples et non offensantes d'abord, complexité progressive), questions filtres, instructions claires, forme soignée"
+    },
+    {
+      "question": "Quelle est la structure d'un questionnaire ?",
+      "choix": [
+        "Présentation, introduction, questions qualifiantes, mise en route, questions spécifiques, identification (en dernier)",
+        "Identification, présentation, questions spécifiques, mise en route, questions qualifiantes, introduction",
+        "Présentation, questions spécifiques, mise en route, questions qualifiantes, identification, introduction",
+        "Introduction, identification, mise en route, questions spécifiques, questions qualifiantes, présentation"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "À quoi servent les questions filtres et les questions qualifiantes ?",
+      "choix": [
+        "À détendre le répondant avec des questions simples et non offensantes en début d'entretien",
+        "À tester l'attention du répondant par des questions pièges et à vérifier la cohérence de ses réponses",
+        "À recueillir les caractéristiques socio-démographiques du répondant en fin de questionnaire",
+        "À s'assurer que le répondant fait partie de la cible, ou à l'orienter vers les questions qui le concernent"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Pourquoi place-t-on les questions d'identification en dernier ?",
+      "choix": [
+        "Elles servent à vérifier que le répondant fait partie de la cible, donc on les place en dernier",
+        "Elles sont perçues comme intrusives : on évite de décourager le répondant avant les questions principales",
+        "Elles sont les plus utiles à l'analyse, donc on les place à la fin pour les retrouver facilement",
+        "Elles sont les plus complexes : on les place après la mise en route pour que le répondant soit préparé"
+      ],
+      "reponse": 1,
+      "explication": "Justification déduite du principe de l'entonnoir (questions non offensantes d'abord)."
+    },
+    {
+      "question": "Qu'est-ce que le pré-test du questionnaire et pourquoi est-il essentiel ?",
+      "choix": [
+        "Un test sur 1000 personnes pour valider statistiquement les résultats avant le terrain",
+        "Une relecture du questionnaire par un expert, sans administration auprès de répondants",
+        "15 à 30 personnes en conditions réelles, pour vérifier durée et clarté tant que c'est réversible",
+        "Un test auprès de l'équipe marketing pour vérifier que les objectifs de l'étude sont respectés"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète du cours : 15 à 30 personnes en conditions réelles (on interroge aussi les enquêteurs) pour vérifier durée, clarté et difficultés, dans une phase encore réversible"
+    },
+    {
+      "question": "Mini-cas : lors du pré-test, plusieurs répondants demandent à l'enquêteur ce que veut dire « fidélité à la marque ». Que faire ?",
+      "choix": [
+        "Garder la question et laisser les enquêteurs l'expliquer à chaque répondant pendant le terrain",
+        "Ne rien changer : un pré-test ne sert qu'à mesurer la durée du questionnaire",
+        "Reformuler ou définir la question avant le terrain : la phase est encore réversible",
+        "Supprimer ces répondants de l'échantillon, car ils ne sont pas représentatifs"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Quels sont les modes d'administration d'un questionnaire et leurs particularités ?",
+      "choix": [
+        "Domicile : court et peu coûteux ; rue : long ; téléphone : taux de réponse élevé ; courrier : rapide ; internet : très coûteux",
+        "Domicile : long, coûteux ; rue : court ; téléphone : lassitude ; courrier : faible réponse ; internet : rapide mais échantillonnage difficile",
+        "Domicile : lassitude ; rue : faible taux de réponse ; téléphone : long et coûteux ; courrier : court ; internet : coûteux",
+        "Domicile : rapide ; rue : long et coûteux ; téléphone : faible taux de réponse ; courrier : lassitude ; internet : lent"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète du cours : Domicile : long et coûteux ; rue : court ; téléphone : lassitude ; courrier : faible taux de réponse ; internet : rapide, peu coûteux, échantillonnage difficile sur certaines cibles"
+    },
+    {
+      "question": "Quelle différence entre questionnaire auto-administré et assisté ?",
+      "choix": [
+        "Auto-administré : un enquêteur pose les questions ; assisté : le répondant remplit seul le questionnaire",
+        "Auto-administré : uniquement en ligne ; assisté : uniquement par courrier",
+        "Auto-administré : le répondant remplit seul le questionnaire ; assisté : un enquêteur pose les questions",
+        "Auto-administré : pour les questions ouvertes ; assisté : pour les questions fermées"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Mini-cas : vous voulez interroger des seniors peu connectés sur leurs habitudes d'achat. Quel mode d'administration éviter ?",
+      "choix": [
+        "Internet : l'échantillonnage est difficile sur certaines cibles, comme celles peu connectées",
+        "Le courrier, car le taux de réponse des seniors est toujours nul",
+        "Le domicile, car il est long et coûteux, ce qui exclut les seniors de l'échantillon",
+        "Le téléphone, car la lassitude des seniors empêche toute collecte de données"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Quelles sont les étapes du traitement des données quantitatives ?",
+      "choix": [
+        "Analyse, codage, choix du test, saisie, identification des échelles",
+        "Dépouillement (codage, saisie), nature des échelles, choix du test, analyse",
+        "Choix du test, saisie, identification des échelles, analyse, codage",
+        "Saisie, analyse, codage, identification des échelles, choix du test"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète du cours : Dépouillement (codage et saisie), identification de la nature des échelles, choix du test statistique, analyse (descriptive ou explicative)"
+    },
+    {
+      "question": "Comment code-t-on une question fermée à réponse unique et à réponses multiples ?",
+      "choix": [
+        "Les deux : 1 variable, avec les modalités séparées par des virgules",
+        "Réponse unique : 1 variable avec codage oui/non ; réponses multiples : codage en lettres",
+        "Réponse unique : autant de variables que de modalités ; réponses multiples : 1 variable",
+        "Réponse unique : 1 variable ; réponses multiples : autant de variables que de modalités"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète du cours : Réponse unique : 1 variable (modalités codées 1, 2, 3…) ; réponses multiples : autant de variables que de modalités (oui = 2, non = 1)"
+    },
+    {
+      "question": "Quel logiciel est utilisé pour le traitement des données ?",
+      "choix": [
+        "NVivo",
+        "Atlas.ti",
+        "Delphi",
+        "SPSS"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Qu'est-ce que l'analyse univariée ? Quels indicateurs ?",
+      "choix": [
+        "L'analyse de deux variables : tris croisés et tests de dépendance entre elles",
+        "L'analyse de plusieurs variables : ACP, typologies, régressions",
+        "L'analyse d'une variable : effectifs, fréquences, tendance centrale et dispersion",
+        "L'analyse d'une variable avec groupe de contrôle : comparaison des moyennes après traitement"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète du cours : L'analyse d'une variable : tris à plat (effectifs, fréquences Fi = ni/N), tendance centrale et dispersion selon l'échelle"
+    },
+    {
+      "question": "Quelle tendance centrale et quelle dispersion pour chaque type de variable ?",
+      "choix": [
+        "Métrique : mode et fréquence ; ordinale : médiane et fractile ; nominale : moyenne et écart-type",
+        "Métrique : moyenne et fractile ; ordinale : mode et écart-type ; nominale : médiane et fréquence",
+        "Métrique : moyenne et écart-type ; ordinale : médiane et fractile ; nominale : mode et fréquence",
+        "Métrique : médiane et fractile ; ordinale : moyenne et écart-type ; nominale : mode et fréquence"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Qu'est-ce que l'analyse bivariée ?",
+      "choix": [
+        "L'étude de l'influence causale d'une variable A sur une variable B, par expérimentation",
+        "L'étude d'une variable à deux modalités, par un tri à plat",
+        "L'étude de deux échantillons sur la même variable, par un test de comparaison de moyennes",
+        "L'étude du lien statistique entre deux variables, pas d'une influence de A sur B"
+      ],
+      "reponse": 3,
+      "explication": "Réponse complète du cours : L'étude du lien statistique entre deux variables (tris croisés), et non d'une influence de A sur B"
+    },
+    {
+      "question": "Quel test selon le croisement de variables ?",
+      "choix": [
+        "Nominale × nominale : corrélation ; nominale × numérique : khi-deux ; numérique × numérique : Fisher",
+        "Nominale × nominale : khi-deux ; nominale × numérique : Fisher ; numérique × numérique : corrélation",
+        "Nominale × nominale : Fisher ; nominale × numérique : corrélation ; numérique × numérique : khi-deux",
+        "Nominale × nominale : régression ; nominale × numérique : khi-deux ; numérique × numérique : Fisher"
+      ],
+      "reponse": 1,
+      "explication": "Réponse complète du cours : Nominale × nominale : khi-deux ; nominale × numérique : comparaison de moyennes / analyse de variance (Fisher) ; numérique × numérique : corrélation / régression"
+    },
+    {
+      "question": "Mini-cas : vous voulez savoir si le sexe (nominale) est lié à l'usage d'un produit (oui/non). Quel test ?",
+      "choix": [
+        "Le khi-deux : croisement de deux variables nominales",
+        "L'analyse de variance de Fisher : croisement d'une nominale et d'une numérique",
+        "La corrélation : croisement de deux variables numériques",
+        "La régression : relation entre une VI et une VD numériques"
+      ],
+      "reponse": 0
+    },
+    {
+      "question": "Mini-cas : vous voulez comparer la satisfaction moyenne (échelle de 1 à 10) entre trois régions. Quel test ?",
+      "choix": [
+        "L'analyse de variance (Fisher) : variable nominale × numérique",
+        "La corrélation : on croise deux variables numériques entre elles",
+        "Le khi-deux : on croise deux variables nominales entre elles",
+        "Le tri à plat : on analyse une seule variable, sans croisement"
+      ],
+      "reponse": 0,
+      "explication": "Réponse complète du cours : L'analyse de variance (Fisher) : croisement d'une variable nominale (région) et d'une numérique (satisfaction)"
+    },
+    {
+      "question": "Mini-cas : vous voulez savoir si le revenu et le budget alimentaire des ménages varient ensemble. Quel test ?",
+      "choix": [
+        "Le khi-deux : on croise deux variables nominales entre elles",
+        "La corrélation (ou la régression) : croisement de deux variables numériques",
+        "Le tri à plat : on analyse chaque variable séparément",
+        "L'analyse de variance (Fisher) : on croise une nominale et une numérique"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Comment interpréter le test du khi-deux ?",
+      "choix": [
+        "Test de moyenne : si le khi-deux calculé est inférieur à celui de la table, les variables sont dépendantes",
+        "Test de causalité : si le khi-deux calculé est supérieur à celui de la table, A cause B",
+        "Test de fiabilité : si le khi-deux calculé est supérieur à celui de la table, l'échelle est fiable",
+        "Test d'indépendance : si le khi-deux calculé est supérieur à celui de la table, les variables sont dépendantes"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Quand le test de Fisher est-il significatif ?",
+      "choix": [
+        "Quand p > 5 %",
+        "Quand p < 5 %",
+        "Quand p > 95 %",
+        "Quand p = 50 %"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Comment interpréter le coefficient de corrélation r ?",
+      "choix": [
+        "Entre 0 et 1 : r = 1 indépendance, r = 0 dépendance totale, la valeur donne le sens de la relation",
+        "Entre −1 et 1 : r = 0 dépendance totale, |r| = 1 indépendance, le signe donne l'intensité",
+        "Entre −1 et 1 : |r| = 1 dépendance totale, 0 indépendance, le signe donne le sens",
+        "Entre 0 et 100 : r = 100 dépendance totale, r = 0 indépendance, le signe donne la significativité"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète du cours : Entre −1 et 1 : |r| = 1 dépendance totale, r = 0 indépendance, le signe donne le sens ; en sciences humaines, à partir de 0,5, relation très forte"
+    },
+    {
+      "question": "Mini-cas : r = −0,7 entre le prix et la quantité demandée. Que conclure ?",
+      "choix": [
+        "Relation faible et négative : le prix n'a pratiquement pas d'effet sur la quantité",
+        "Relation forte et positive : quand le prix augmente, la quantité augmente",
+        "Relation inexistante : r doit être positif pour qu'il y ait dépendance entre les variables",
+        "Relation forte et négative : quand le prix augmente, la quantité diminue (sans prouver la causalité)"
+      ],
+      "reponse": 3
+    },
+    {
+      "question": "Quelles sont les analyses multivariées ?",
+      "choix": [
+        "Descriptives : ACP, AFC, typologie ; explicatives : régression, variance, discriminante, conjointe ; avancées : modèles de causalité",
+        "Descriptives : khi-deux, Fisher ; explicatives : tris à plat, tris croisés ; avancées : ACP",
+        "Descriptives : régression, analyse conjointe ; explicatives : ACP, AFC, typologie ; avancées : khi-deux",
+        "Descriptives : tris à plat ; explicatives : tris croisés ; avancées : régression linéaire simple"
+      ],
+      "reponse": 0,
+      "explication": "Réponse complète du cours : Descriptives : ACP, AFC, typologie (dendrogramme) ; explicatives : régression, analyse de variance, analyse discriminante, analyse conjointe ; avancées : modèles de causalité, analyses structurelles"
+    },
+    {
+      "question": "Quel est le principal inconvénient des analyses multivariées ?",
+      "choix": [
+        "Elles sont impossibles à réaliser sans échantillon aléatoire simple",
+        "Elles n'utilisent que des données qualitatives, donc non mesurables",
+        "Leurs résultats sont plus difficiles à interpréter pour les non-spécialistes",
+        "Elles ne permettent d'analyser qu'une seule variable à la fois"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Quelle est la complémentarité entre quali et quanti ?",
+      "choix": [
+        "Le quali explore et génère des hypothèses ; le quanti les mesure et les teste",
+        "Le quanti explore et génère des hypothèses ; le quali les mesure et les teste sur un échantillon",
+        "Le quali remplace le quanti lorsque l'échantillon est de plus de 200 personnes",
+        "Le quali et le quanti sont interchangeables : on choisit selon le budget disponible"
+      ],
+      "reponse": 0,
+      "explication": "Réponse complète du cours : Le quali explore, comprend (pourquoi, comment) et génère des hypothèses ; le quanti mesure, valide et teste ces hypothèses sur un échantillon représentatif"
+    },
+    {
+      "question": "Mini-cas : une marque de lait végétal veut savoir pourquoi ses ventes stagnent puis quantifier l'importance des freins. Quelle démarche ?",
+      "choix": [
+        "D'abord une étude quanti pour identifier les freins, puis une étude quali pour les mesurer",
+        "Une étude quali seule : elle permet d'identifier et de hiérarchiser les freins avec précision",
+        "D'abord du quali pour identifier les freins, puis du quanti pour les mesurer et les hiérarchiser",
+        "Une étude quanti seule : un questionnaire suffit pour comprendre et mesurer sans quali préalable"
+      ],
+      "reponse": 2,
+      "explication": "Réponse complète du cours : D'abord une étude quali (entretiens) pour identifier les freins, puis une étude quanti (questionnaire) pour les mesurer et les hiérarchiser"
+    },
+    {
+      "question": "Mini-cas : une marque veut savoir si une réduction de 10 % augmente les ventes d'un produit. Quelle étude ?",
+      "choix": [
+        "Une étude exploratoire (focus group) : comprendre en profondeur les attitudes face aux promotions",
+        "Une étude causale (expérimentation) : VI = prix, VD = ventes ; groupe test et groupe de contrôle, affectation aléatoire",
+        "Une recherche documentaire : retrouver les résultats d'anciennes promotions de la marque",
+        "Une étude descriptive (tri à plat) : mesurer la part de consommateurs sensibles aux promotions"
+      ],
+      "reponse": 1
+    },
+    {
+      "question": "Mini-cas : une enseigne veut connaître la part de ses clients prêts à utiliser un nouveau service. Quelle étude ?",
+      "choix": [
+        "Une étude causale : expérimentation avec groupe de contrôle sur la VI « disponibilité du service »",
+        "Une étude exploratoire quali : entretiens semi-directifs avec saturation sémantique",
+        "Une étude descriptive quantitative : enquête par questionnaire sur un échantillon représentatif, avec tri à plat",
+        "Une recherche documentaire exclusive : données secondaires sur les services des concurrents"
+      ],
+      "reponse": 2
+    },
+    {
+      "question": "Mini-cas : quelle taille de population justifie la correction de n pour petite population si n = 384 ?",
+      "choix": [
+        "Une population de moins de 100 individus uniquement, car n dépasse alors N",
+        "Une population de moins d'environ 2 500 individus : n/N dépasse alors 15 %",
+        "Aucune : la correction ne s'applique que pour un niveau de confiance de 99 %",
+        "Une population de plus de 100 000 individus, car n/N est très faible"
+      ],
+      "reponse": 1,
+      "explication": "384/0,15 ≈ 2 560 : au-dessous, n/N > 15 %."
+    }
+  ]
+}

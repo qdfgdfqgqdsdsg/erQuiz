@@ -1,0 +1,410 @@
+/* ---------- Couleurs ---------- */
+:root {
+  --fond: #f7f7f5;
+  --surface: #ffffff;
+  --texte: #1c1c1c;
+  --discret: #6b6b6b;
+  --bord: #e2e2de;
+  --accent: #2f5bd3;
+  --accent-texte: #ffffff;
+  --ok: #1f7a4a;
+  --ok-fond: #e6f4ec;
+  --ko: #b42828;
+  --ko-fond: #fbeaea;
+  --selection: #eef2fc;
+  --rayon: 10px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fond: #161616;
+    --surface: #202020;
+    --texte: #ececec;
+    --discret: #9a9a9a;
+    --bord: #333333;
+    --accent: #7c9cf0;
+    --accent-texte: #111111;
+    --ok: #5fcf8f;
+    --ok-fond: #17301f;
+    --ko: #f07a7a;
+    --ko-fond: #3a1c1c;
+    --selection: #232b40;
+  }
+}
+
+/* ---------- Base ---------- */
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--texte);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.page {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 16px 16px 48px;
+}
+
+h1, h2, h3 { line-height: 1.25; margin: 0; }
+
+a { color: var(--accent); }
+
+.discret { color: var(--discret); font-size: 0.92rem; margin: 4px 0; }
+
+.tronque {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+
+/* ---------- En-tête ---------- */
+.entete {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0 20px;
+}
+
+.logo { font-size: 1.3rem; font-weight: 650; letter-spacing: -0.01em; }
+
+.lien-retour {
+  text-decoration: none;
+  font-size: 0.95rem;
+  white-space: nowrap;
+  display: inline-block;
+  padding: 6px 0;
+}
+
+.titre-section {
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--discret);
+  margin: 20px 0 10px;
+}
+
+.titre-cours { font-size: 1.4rem; margin: 12px 0 4px; }
+
+/* ---------- Liste des cours ---------- */
+.liste { display: flex; flex-direction: column; gap: 10px; }
+
+.carte {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--bord);
+  border-radius: var(--rayon);
+  color: inherit;
+  text-decoration: none;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.carte:hover { border-color: var(--accent); }
+.carte[aria-disabled="true"] { opacity: 0.55; cursor: default; }
+.carte[aria-disabled="true"]:hover { border-color: var(--bord); }
+
+.carte-texte { display: flex; flex-direction: column; min-width: 0; }
+.carte-titre { font-weight: 600; }
+.carte-date { color: var(--discret); font-size: 0.85rem; }
+.carte-info { color: var(--discret); font-size: 0.88rem; white-space: nowrap; }
+
+/* ---------- Choix du nombre ---------- */
+.grille-nombres {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 10px;
+}
+
+/* ---------- Boutons ---------- */
+.bouton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 10px 18px;
+  border-radius: var(--rayon);
+  border: 1px solid var(--bord);
+  background: var(--surface);
+  color: var(--texte);
+  font: inherit;
+  font-weight: 550;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.bouton:hover { border-color: var(--accent); }
+
+.bouton-principal {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-texte);
+}
+
+.bouton:disabled { opacity: 0.45; cursor: default; }
+
+.bouton:focus-visible, .carte:focus-visible, .choix:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+@media (min-width: 560px) {
+  .actions { flex-direction: row; justify-content: flex-end; }
+}
+
+/* ---------- Quiz ---------- */
+.entete-quiz { padding-bottom: 12px; }
+
+.progression {
+  display: flex;
+  justify-content: space-between;
+  color: var(--discret);
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+}
+
+.barre {
+  height: 4px;
+  background: var(--bord);
+  border-radius: 2px;
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+
+.barre > span {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+  transition: width 0.25s ease;
+}
+
+.question {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin: 0 0 6px;
+  white-space: pre-line;
+}
+
+.consigne { margin: 0 0 14px; }
+
+.choix-liste { display: flex; flex-direction: column; gap: 10px; margin-top: 14px; }
+
+.choix {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  width: 100%;
+  min-height: 52px;
+  padding: 13px 14px;
+  background: var(--surface);
+  border: 1px solid var(--bord);
+  border-radius: var(--rayon);
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  white-space: pre-line;
+}
+
+.choix:hover:not(:disabled) { border-color: var(--accent); }
+.choix:disabled { cursor: default; }
+
+.choix-lettre {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1px solid var(--bord);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--discret);
+  margin-top: 1px;
+}
+
+.choix.selectionne { border-color: var(--accent); background: var(--selection); }
+.choix.selectionne .choix-lettre { background: var(--accent); border-color: var(--accent); color: var(--accent-texte); }
+
+.choix.bon { border-color: var(--ok); background: var(--ok-fond); }
+.choix.bon .choix-lettre { background: var(--ok); border-color: var(--ok); color: var(--surface); }
+
+.choix.faux { border-color: var(--ko); background: var(--ko-fond); }
+.choix.faux .choix-lettre { background: var(--ko); border-color: var(--ko); color: var(--surface); }
+
+.choix.estompe { opacity: 0.6; }
+
+.retour-reponse {
+  margin-top: 18px;
+  padding: 14px 16px;
+  border-radius: var(--rayon);
+  border-left: 4px solid var(--bord);
+  background: var(--surface);
+}
+
+.retour-reponse.ok { border-left-color: var(--ok); }
+.retour-reponse.ko { border-left-color: var(--ko); }
+
+.retour-titre { font-weight: 650; margin: 0; }
+.retour-reponse.ok .retour-titre { color: var(--ok); }
+.retour-reponse.ko .retour-titre { color: var(--ko); }
+
+.explication { margin: 6px 0 0; white-space: pre-line; }
+
+/* ---------- Résultats ---------- */
+.score {
+  text-align: center;
+  padding: 28px 16px;
+  background: var(--surface);
+  border: 1px solid var(--bord);
+  border-radius: var(--rayon);
+}
+
+.score-valeur { font-size: 2.6rem; font-weight: 700; line-height: 1.1; }
+.score-pourcent { color: var(--discret); margin-top: 4px; }
+
+.erreur {
+  padding: 14px 16px;
+  background: var(--surface);
+  border: 1px solid var(--bord);
+  border-radius: var(--rayon);
+}
+
+.erreur .question { font-size: 1rem; }
+.erreur p { margin: 4px 0; font-size: 0.95rem; }
+.erreur .ta-reponse { color: var(--ko); }
+.erreur .bonne-reponse { color: var(--ok); }
+
+/* ---------- Calendrier des examens ---------- */
+#examens { margin-top: 36px; }
+
+.tableau-examens {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--surface);
+  border: 1px solid var(--bord);
+  border-radius: var(--rayon);
+  overflow: hidden;
+  font-size: 0.92rem;
+}
+
+.tableau-examens th,
+.tableau-examens td {
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--bord);
+}
+
+.tableau-examens th {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--discret);
+}
+
+.tableau-examens tbody tr:last-child td { border-bottom: none; }
+.tableau-examens td:first-child { white-space: nowrap; font-weight: 600; }
+.tableau-examens strong { display: block; font-weight: 600; }
+.tableau-examens .discret { font-size: 0.85rem; margin: 0; }
+.tableau-examens .obs { display: block; color: var(--discret); font-size: 0.82rem; margin-top: 4px; }
+.tableau-examens tr.passe { opacity: 0.45; }
+
+/* Examens révisés hors du site (exercices pratiques) */
+.tableau-examens tr.hors-site td { background: var(--fond); }
+.tableau-examens tr.hors-site td:first-child { box-shadow: inset 3px 0 0 var(--discret); }
+
+.badge {
+  display: inline-block;
+  vertical-align: 1px;
+  margin-left: 4px;
+  padding: 1px 7px;
+  border: 1px solid var(--bord);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--discret);
+  font-size: 0.72rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.legende { color: var(--discret); font-size: 0.82rem; margin: 8px 0 0; }
+.legende .badge { margin: 0 4px 0 0; }
+
+/* Sur mobile : chaque examen devient une petite fiche */
+@media (max-width: 620px) {
+  .tableau-examens, .tableau-examens tbody, .tableau-examens tr, .tableau-examens td { display: block; }
+  .tableau-examens thead { display: none; }
+  .tableau-examens { background: none; border: none; }
+  .tableau-examens tr {
+    background: var(--surface);
+    border: 1px solid var(--bord);
+    border-radius: var(--rayon);
+    padding: 10px 14px;
+    margin-bottom: 10px;
+  }
+  .tableau-examens td {
+    position: relative;
+    padding: 3px 0 3px 76px;
+    border: none;
+  }
+  .tableau-examens td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 0;
+    top: 4px;
+    color: var(--discret);
+    font-size: 0.8rem;
+    font-weight: 400;
+  }
+  .tableau-examens td:first-child { white-space: normal; }
+  .tableau-examens tr.hors-site { background: var(--fond); border-style: dashed; }
+  .tableau-examens tr.hors-site td,
+  .tableau-examens tr.hors-site td:first-child { background: none; box-shadow: none; }
+}
+
+.consignes {
+  margin-top: 12px;
+  padding: 12px 14px;
+  background: var(--surface);
+  border: 1px solid var(--bord);
+  border-radius: var(--rayon);
+  font-size: 0.9rem;
+}
+
+.consignes summary { cursor: pointer; font-weight: 600; }
+.consignes ul { margin: 10px 0 0; padding-left: 20px; }
+.consignes li { margin: 4px 0; }
+
+.message-erreur {
+  padding: 14px 16px;
+  border-radius: var(--rayon);
+  background: var(--ko-fond);
+  color: var(--ko);
+}
+
+.message-erreur code { word-break: break-all; }
