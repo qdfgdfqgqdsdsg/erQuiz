@@ -267,6 +267,8 @@ a { color: var(--accent); }
 
 .retour-reponse.ok { border-left-color: var(--ok); }
 .retour-reponse.ko { border-left-color: var(--ko); }
+.retour-reponse.partiel { border-left-color: #c98a1b; }
+.retour-reponse.partiel .retour-titre { color: #c98a1b; }
 
 .retour-titre { font-weight: 650; margin: 0; }
 .retour-reponse.ok .retour-titre { color: var(--ok); }

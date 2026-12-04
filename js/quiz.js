@@ -63,6 +63,22 @@
     };
   }
 
+  /**
+   * Points d'une question (entre 0 et 1), avec n = nombre de bonnes réponses :
+   * chaque bonne case cochée +1/n, chaque mauvaise case cochée -(1/n)/2, plancher à 0.
+   */
+  function calculerPoints(q, choisis) {
+    const n = q.bonnes.length;
+    const justes = choisis.filter(i => q.bonnes.includes(i)).length;
+    const fausses = choisis.length - justes;
+    return Math.max(0, (justes - fausses / 2) / n);
+  }
+
+  /** 1 -> "1", 0.6666 -> "0,67" */
+  function formaterPoints(p) {
+    return p.toLocaleString('fr-FR', { maximumFractionDigits: 2 });
+  }
+
   function afficherQuestion() {
     const q = serie[index];
     const multiple = q.bonnes.length > 1;
@@ -90,7 +106,7 @@
     zone.replaceChildren(...[
       el('div', { class: 'progression' },
         el('span', { text: `Question ${index + 1} / ${serie.length}` }),
-        el('span', { text: `Score : ${score}` }),
+        el('span', { text: `Score : ${formaterPoints(score)}` }),
       ),
       el('div', { class: 'barre' }, el('span', { style: `width:${(index / serie.length) * 100}%` })),
       el('p', { class: 'question', text: q.question }),
@@ -123,8 +139,13 @@
     const q = serie[index];
     const choisis = [...etat.selection].sort((a, b) => a - b);
     const juste = choisis.length === q.bonnes.length && choisis.every(i => q.bonnes.includes(i));
-    if (juste) score++;
-    historique.push({ q, choisis, juste });
+    const points = calculerPoints(q, choisis);
+    score += points;
+    historique.push({ q, choisis, juste, points });
+    const titreRetour = (juste ? 'Bonne réponse' : points > 0 ? 'Réponse partielle' : 'Mauvaise réponse')
+      + (q.bonnes.length > 1 ? ` · ${formaterPoints(points)} / 1 point` : '');
+    // Le score en haut d'écran est mis à jour dès la validation.
+    zone.querySelector('.progression span:last-child').textContent = `Score : ${formaterPoints(score)}`;
 
     zone.querySelectorAll('.choix').forEach(b => {
       const i = +b.dataset.i;
@@ -136,8 +157,8 @@
     });
 
     const retour = document.getElementById('retour');
-    retour.replaceChildren(el('div', { class: 'retour-reponse ' + (juste ? 'ok' : 'ko') },
-      el('p', { class: 'retour-titre', text: juste ? 'Bonne réponse' : 'Mauvaise réponse' }),
+    retour.replaceChildren(el('div', { class: 'retour-reponse ' + (juste ? 'ok' : points > 0 ? 'partiel' : 'ko') },
+      el('p', { class: 'retour-titre', text: titreRetour }),
       q.explication ? el('p', { class: 'explication', text: q.explication }) : null,
     ));
 
@@ -174,8 +195,8 @@
 
     const blocs = [
       el('div', { class: 'score' },
-        el('div', { class: 'score-valeur', text: `${score} / ${total}` }),
-        el('div', { class: 'score-pourcent', text: `${pct} % de bonnes réponses` }),
+        el('div', { class: 'score-valeur', text: `${formaterPoints(score)} / ${total}` }),
+        el('div', { class: 'score-pourcent', text: `${pct} % de réussite` }),
       ),
       el('div', { class: 'actions' },
         erreurs.length ? el('a', { class: 'bouton bouton-principal', href: urlErreurs, text: `Refaire les erreurs (${erreurs.length})` }) : null,
@@ -186,9 +207,10 @@
 
     if (erreurs.length) {
       blocs.push(el('h3', { class: 'titre-section', text: 'À revoir' }));
-      blocs.push(el('div', { class: 'liste' }, ...erreurs.map(({ q, choisis }) =>
+      blocs.push(el('div', { class: 'liste' }, ...erreurs.map(({ q, choisis, points }) =>
         el('div', { class: 'erreur' },
           el('p', { class: 'question', text: q.question }),
+          q.bonnes.length > 1 ? el('p', { class: 'discret', text: `Points : ${formaterPoints(points)} / 1` }) : null,
           el('p', { class: 'ta-reponse', text: 'Ta réponse : ' + choisis.map(i => q.choix[i]).join(' · ') }),
           el('p', { class: 'bonne-reponse', text: 'Bonne réponse : ' + q.bonnes.map(i => q.choix[i]).join(' · ') }),
           q.explication ? el('p', { class: 'discret explication', text: q.explication }) : null,
