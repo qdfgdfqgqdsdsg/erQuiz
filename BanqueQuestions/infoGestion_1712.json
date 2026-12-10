@@ -1045,6 +1045,303 @@
    ],
    "reponse": 0,
    "explication": "L'ordre est SELECT, FROM, WHERE, ORDER BY."
+  },
+  {
+   "question": "Quelle instruction VBA sélectionne la cellule A1 ?",
+   "choix": [
+    "Range(\"A1\").Select",
+    "Select(\"A1\").Range",
+    "Range[A1].Select",
+    "Cell(\"A1\").Select"
+   ],
+   "reponse": 0,
+   "explication": "Diapo « la sélection » : Range(\"A1\").select."
+  },
+  {
+   "question": "Quelle instruction VBA sélectionne le tableau allant de A1 à B8 ?",
+   "choix": [
+    "Cells(\"A1:B8\").Open",
+    "Range(\"A1:B8\").Select",
+    "Range(\"A1;B8\").Select",
+    "Range(A1:B8).Value"
+   ],
+   "reponse": 1,
+   "explication": "On met la plage entre guillemets, avec deux-points entre les cellules."
+  },
+  {
+   "question": "Que sélectionne l'instruction Cells(10,4).Select ?",
+   "choix": [
+    "La cellule de la colonne 10, ligne 4",
+    "La cellule de la ligne 10, colonne 4",
+    "Les cellules de la ligne 10 à la ligne 4",
+    "La cellule nommée Cells10 de la feuille 4"
+   ],
+   "reponse": 1,
+   "explication": "Cells(ligne, colonne) : ici D10."
+  },
+  {
+   "question": "Quelle instruction est équivalente à Range(\"C2\").Select ?",
+   "choix": [
+    "Cells(2,C).Select",
+    "Cells(C,2).Select",
+    "Cells(2,3).Select",
+    "Cells(3,2).Select"
+   ],
+   "reponse": 2,
+   "explication": "C2 = ligne 2, colonne 3, donc Cells(2,3)."
+  },
+  {
+   "question": "Quel est le type d'une variable VBA non déclarée par Dim ?",
+   "choix": [
+    "Variant, le type par défaut qui accepte tout type de données",
+    "Integer, le type entier habituel d'Excel",
+    "Object, le type des objets Microsoft",
+    "String, le type texte par défaut"
+   ],
+   "reponse": 0,
+   "explication": "Le Variant est le type par défaut quand la variable n'est pas déclarée."
+  },
+  {
+   "question": "Quel type de variable choisir pour stocker un texte, par exemple un nom ?",
+   "choix": [
+    "Variant, car il accepte les nombres",
+    "Object",
+    "Byte",
+    "String"
+   ],
+   "reponse": 3,
+   "explication": "String = Texte, symbole $."
+  },
+  {
+   "question": "Quel type de variable ne peut prendre que les valeurs True ou False ?",
+   "choix": [
+    "Currency",
+    "Boolean",
+    "Variant",
+    "Byte"
+   ],
+   "reponse": 1,
+   "explication": "Boolean = vrai ou faux."
+  },
+  {
+   "question": "Quel type de variable stocke une date et une heure ?",
+   "choix": [
+    "Date",
+    "String",
+    "Single",
+    "Object"
+   ],
+   "reponse": 0,
+   "explication": "Dans le TP : Dim dateValue As Date."
+  },
+  {
+   "question": "Un salarié a travaillé 40 000 minutes dans le mois. Que faire avec le type Integer ?",
+   "choix": [
+    "Choisir Byte, qui va jusqu'à 255",
+    "Garder Integer, qui accepte jusqu'à 2 milliards",
+    "Choisir plutôt Long, car Integer s'arrête à 32 767",
+    "Choisir Boolean, qui accepte tous les nombres"
+   ],
+   "reponse": 2,
+   "explication": "Integer : de −32 768 à 32 767. Long : jusqu'à 2 147 483 647."
+  },
+  {
+   "question": "Quelle est la différence entre Single et Double ?",
+   "choix": [
+    "Single sert au texte, Double aux nombres",
+    "Double couvre une plage de valeurs bien plus large",
+    "Single est entier, Double est décimal",
+    "Double ne gère que les dates"
+   ],
+   "reponse": 1,
+   "explication": "Les deux sont à virgule flottante."
+  },
+  {
+   "question": "Quel type convient pour un montant en euros à décimale fixe ?",
+   "choix": [
+    "Byte",
+    "Date",
+    "Currency",
+    "Boolean"
+   ],
+   "reponse": 2,
+   "explication": "Currency : nombre à décimale fixe, symbole @."
+  },
+  {
+   "question": "Quels types de variable VBA sont numériques ?",
+   "choix": [
+    "Currency",
+    "Integer",
+    "Double",
+    "String",
+    "Byte",
+    "Boolean"
+   ],
+   "reponse": [
+    "Byte",
+    "Integer",
+    "Currency",
+    "Double"
+   ],
+   "explication": "Numériques : Byte, Integer, Long, Currency, Single, Double. String = texte, Boolean = vrai/faux."
+  },
+  {
+   "question": "Quel symbole correspond à une variable de type String ?",
+   "choix": [
+    "Le dollar $",
+    "Le point d'exclamation !",
+    "Le pourcentage %",
+    "Le dièse #"
+   ],
+   "reponse": 0,
+   "explication": "% = Integer, & = Long, @ = Currency, ! = Single, # = Double, $ = String."
+  },
+  {
+   "question": "Quel symbole correspond à une variable de type Integer ?",
+   "choix": [
+    "Le arobase @",
+    "Le pourcentage %",
+    "Le dollar $",
+    "L'esperluette &"
+   ],
+   "reponse": 1,
+   "explication": "% = Integer, & = Long."
+  },
+  {
+   "question": "À quoi sert la partie Else dans If … Then … Else … End If ?",
+   "choix": [
+    "À tester une seconde condition en plus de la première",
+    "À exécuter des instructions quand la condition est fausse",
+    "À arrêter la macro quand la condition est vraie",
+    "À répéter les instructions tant que la condition est vraie"
+   ],
+   "reponse": 1,
+   "explication": "If condition Then (vrai) / Else (faux) / End If."
+  },
+  {
+   "question": "Cas : a vaut 45. Que fait ce code ?\nIf a > 60 Then\n  a = InputBox(\"Nombre d'heures ?\")\nElse\n  MsgBox(\"Vous avez travaillé moins de 60 heures\")\nEnd If",
+   "choix": [
+    "Il redemande le nombre d'heures",
+    "Il ferme la macro sans message",
+    "Il affiche le message « moins de 60 heures »",
+    "Il efface la cellule contenant a"
+   ],
+   "reponse": 2,
+   "explication": "a > 60 est faux : on passe dans le Else."
+  },
+  {
+   "question": "Cas : a vaut 70 au départ. Que fait ce code ?\nWhile a > 60\n  MsgBox(\"Plus de 60 heures\")\n  a = InputBox(\"Nombre d'heures ?\")\nWend",
+   "choix": [
+    "Il remplace a par 60 puis continue",
+    "Il ne fait rien car a est un nombre",
+    "Il affiche le message et redemande a tant que a dépasse 60",
+    "Il affiche le message une seule fois puis sort"
+   ],
+   "reponse": 2,
+   "explication": "Boucle tant que, avec vérification à l'infini."
+  },
+  {
+   "question": "Quel opérateur VBA signifie « est différent de » ?",
+   "choix": [
+    "=<",
+    "!=",
+    "==",
+    "<>"
+   ],
+   "reponse": 3,
+   "explication": "Comparaisons : =, <>, <, <=, >, >=."
+  },
+  {
+   "question": "Quelle condition VBA traduit « au moins 35 heures » ?",
+   "choix": [
+    "h =< 35",
+    "h > 35",
+    "h >= 35",
+    "h <> 35"
+   ],
+   "reponse": 2,
+   "explication": "« Au moins » = plus grand ou égal."
+  },
+  {
+   "question": "Que représente la syntaxe MsgBox([TEXTE], [BOUTONS], [TITRE]) ?",
+   "choix": [
+    "Les trois arguments possibles : le texte, les boutons et le titre",
+    "Trois cellules modifiées par la boîte de dialogue",
+    "Trois types de variables acceptés par MsgBox",
+    "Trois boîtes de message affichées à la suite"
+   ],
+   "reponse": 0,
+   "explication": "MsgBox(\"montexte\") est la version simple."
+  },
+  {
+   "question": "Quel argument de MsgBox affiche les boutons Oui et Non ?",
+   "choix": [
+    "vbYesNo",
+    "vbQuestion",
+    "vbOKOnly",
+    "vbTitle"
+   ],
+   "reponse": 0,
+   "explication": "On teste ensuite la réponse avec = vbYes."
+  },
+  {
+   "question": "Cas : l'utilisateur clique sur Non dans ce code. Que se passe-t-il ?\nIf MsgBox(\"Effacer A1 ?\", vbYesNo, \"Confirmation\") = vbYes Then\n  Range(\"A1\").ClearContents\n  MsgBox(\"A1 a été effacé !\")\nEnd If",
+   "choix": [
+    "Rien : A1 n'est pas effacé et aucun message ne s'affiche",
+    "A1 n'est pas effacé et un message d'erreur s'affiche",
+    "A1 est effacé mais sans message",
+    "La macro redemande la confirmation"
+   ],
+   "reponse": 0,
+   "explication": "La condition = vbYes est fausse, donc tout le bloc est ignoré."
+  },
+  {
+   "question": "Quelle instruction efface le contenu de la cellule A1 ?",
+   "choix": [
+    "Range(\"A1\").Remove",
+    "Range(\"A1\").ClearContents",
+    "Range(\"A1\").Delete",
+    "Clear(\"A1\").Range"
+   ],
+   "reponse": 1,
+   "explication": "ClearContents efface le contenu de la cellule."
+  },
+  {
+   "question": "Cas : on veut demander confirmation avant d'effacer la cellule de la prime. Quelle structure ?",
+   "choix": [
+    "Dim prime As Boolean, puis ClearContents",
+    "While MsgBox(\"...\") = vbNo, puis ClearContents",
+    "Sheets(\"Prime\").Select, puis ClearContents",
+    "If MsgBox(\"...\", vbYesNo, \"...\") = vbYes Then, puis ClearContents"
+   ],
+   "reponse": 3,
+   "explication": "Exemple de la diapo : demander d'effacer le contenu d'une cellule."
+  },
+  {
+   "question": "Quels arguments peut contenir un InputBox complet ?",
+   "choix": [
+    "La valeur par défaut",
+    "Les boutons",
+    "Le titre",
+    "Le texte"
+   ],
+   "reponse": [
+    "Le texte",
+    "Le titre",
+    "La valeur par défaut"
+   ],
+   "explication": "InputBox(\"Texte ?\", \"Titre\", \"Valeur par défaut\"). Les boutons sont propres à MsgBox."
+  },
+  {
+   "question": "Comment une macro VBA est-elle encadrée dans le code ?",
+   "choix": [
+    "Elle commence par Sub nom() et se termine par End Sub",
+    "Elle commence par If nom et se termine par End If",
+    "Elle commence par Dim nom et se termine par Wend",
+    "Elle commence par Macro nom et se termine par End"
+   ],
+   "reponse": 0,
+   "explication": "Exemple : Sub effacer_A1() … End Sub."
   }
  ]
 }
