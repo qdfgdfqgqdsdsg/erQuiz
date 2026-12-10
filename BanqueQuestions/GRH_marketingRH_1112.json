@@ -1,5 +1,5 @@
 {
- "titre": "GRH (Mme S.) : marketing RH, marque employeur, management interculturel",
+ "titre": "GRH (Mme S.) : marketing RH, marque employeur, SIRH, management interculturel et RSE (théorie des parties prenantes)",
  "questions": [
   {
    "question": "Comment définit-on la GRH dans le cours ?",
@@ -2030,6 +2030,633 @@
    ],
    "reponse": 1,
    "explication": "Les étapes de normalisation et de dissolution sont décrites avec les compétences du manager (animer et déléguer, valoriser le travail réalisé)."
+  },
+  {
+   "question": "Qui est à l'origine de la notion de RSE, et dans quel ouvrage ?",
+   "choix": [
+    "Archie Carroll, en 1979, dans la pyramide des responsabilités",
+    "Howard Bowen, en 1953, dans Social responsibilities of the businessman",
+    "Edward Freeman, en 1984, dans Strategic Management",
+    "Milton Friedman, en 1962, dans Capitalisme et liberté"
+   ],
+   "reponse": 1,
+   "explication": "La RSE naît aux États-Unis. Elle a eu du mal à s'imposer au début."
+  },
+  {
+   "question": "Quel texte marque la naissance du développement durable ?",
+   "choix": [
+    "La loi NRE, première loi sur le reporting des entreprises",
+    "Le rapport Brundtland « Notre avenir commun », publié par l'ONU en 1987",
+    "Le livre vert de la Commission européenne, publié en 2001",
+    "Le rapport Bowen sur les responsabilités du chef d'entreprise"
+   ],
+   "reponse": 1,
+   "explication": "Contexte international et laïque, à la différence de la RSE d'origine religieuse et philanthropique."
+  },
+  {
+   "question": "Comment définit-on le développement durable ?",
+   "choix": [
+    "Un développement qui répond aux besoins du présent sans compromettre ceux des générations futures",
+    "Un développement qui maximise les profits des actionnaires à long terme pour financer l'innovation",
+    "Un modèle d'entreprise qui reverse une part de ses bénéfices à des causes caritatives",
+    "Une croissance économique qui garantit les emplois des salariés actuels de l'entreprise"
+   ],
+   "reponse": 0,
+   "explication": "Définition du rapport Brundtland."
+  },
+  {
+   "question": "Quelle est l'origine du contexte de la RSE, à la différence du développement durable ?",
+   "choix": [
+    "Une loi européenne imposant un reporting aux grandes entreprises",
+    "Un contexte religieux et philanthropique : « ceux qui ont reçu doivent donner »",
+    "Une instance internationale et laïque, l'ONU",
+    "Un accord entre syndicats et employeurs sur le dialogue social"
+   ],
+   "reponse": 1,
+   "explication": "DD : instance internationale et laïque. RSE : contexte religieux et philanthropique."
+  },
+  {
+   "question": "Pourquoi la RSE revient-elle sur le devant de la scène dans les années 70-80 ?",
+   "choix": [
+    "Sous la pression des contestations : guerre du Vietnam, critiques des multinationales",
+    "À cause de l'adoption du livre vert européen sur la responsabilité des entreprises",
+    "Grâce au succès du sommet de la Terre de Rio et de l'Agenda 21 de l'ONU en 1992",
+    "Parce que les actionnaires l'exigent dans les assemblées générales des entreprises cotées"
+   ],
+   "reponse": 0,
+   "explication": "La RSE avait connu des débuts difficiles. Le DD a eu un succès immédiat."
+  },
+  {
+   "question": "Quel événement marque le succès immédiat du développement durable en 1992 ?",
+   "choix": [
+    "L'adoption de la loi NRE en France",
+    "La publication du livre vert européen",
+    "Le sommet de la Terre à Rio, avec l'Agenda 21",
+    "La création de l'agence de notation Vigeo"
+   ],
+   "reponse": 2,
+   "explication": "DD : rapport Brundtland (1987) puis Rio (1992)."
+  },
+  {
+   "question": "Pourquoi l'expression « social responsibility » est-elle un piège de traduction ?",
+   "choix": [
+    "Elle est traduite par « sociétale » alors que le sens exact est « sociale » pour les salariés",
+    "Traduite par « sociale » alors qu'elle vise plutôt la société civile : sociétale",
+    "Elle se limite aux salariés, alors que le terme anglais vise surtout les actionnaires",
+    "Elle désigne en anglais la seule responsabilité juridique de l'entreprise devant la loi"
+   ],
+   "reponse": 1,
+   "explication": "RSE = responsabilité sociétale des entreprises."
+  },
+  {
+   "question": "Quels sont les trois piliers du développement durable et de la RSE ?",
+   "choix": [
+    "Technologique",
+    "Environnemental",
+    "Social",
+    "Politique",
+    "Économique"
+   ],
+   "reponse": [
+    "Économique",
+    "Social",
+    "Environnemental"
+   ],
+   "explication": "Parfois un 4e : la gouvernance. Les anglo-saxons parlent des 3P."
+  },
+  {
+   "question": "Que désignent les « 3P » des anglo-saxons ?",
+   "choix": [
+    "Pouvoir, Légitimité, Urgence",
+    "Personnel, Pilotage, Performance",
+    "Profit, People, Planet",
+    "Produit, Prix, Place"
+   ],
+   "reponse": 2,
+   "explication": "Les 3P correspondent aux 3 piliers : économique, social, environnemental."
+  },
+  {
+   "question": "Quel est le lien entre RSE et développement durable ?",
+   "choix": [
+    "Les deux notions n'ont aucun pilier en commun",
+    "La RSE est un synonyme exact du développement durable",
+    "Le développement durable est un volet de la RSE",
+    "La RSE est le volet « entreprise » du développement durable"
+   ],
+   "reponse": 3,
+   "explication": "Les deux reposent sur les mêmes piliers."
+  },
+  {
+   "question": "Comment le livre vert de la Commission européenne (2001) définit-il la RSE ?",
+   "choix": [
+    "L'intégration volontaire des préoccupations sociales et écologiques à l'activité de l'entreprise",
+    "Le versement d'une partie des bénéfices à des associations caritatives ou humanitaires",
+    "Le devoir de maximiser les profits dans le strict respect des lois et réglementations en vigueur",
+    "L'obligation légale pour les entreprises cotées de publier chaque année des indicateurs sociaux"
+   ],
+   "reponse": 0,
+   "explication": "Le mot clé est « volontaire »."
+  },
+  {
+   "question": "Quelles pratiques le livre vert attend-il d'une GRH socialement responsable ?",
+   "choix": [
+    "Externalisation de toute la formation",
+    "Rémunération uniquement au rendement",
+    "Équilibre travail / famille / loisirs",
+    "Formation tout au long de la vie",
+    "Participation aux bénéfices"
+   ],
+   "reponse": [
+    "Formation tout au long de la vie",
+    "Équilibre travail / famille / loisirs",
+    "Participation aux bénéfices"
+   ],
+   "explication": "Il cite aussi la santé et la sécurité, la diversité et l'égalité des rémunérations et des carrières."
+  },
+  {
+   "question": "Que fait la loi NRE (article 116) ?",
+   "choix": [
+    "Elle crée la base de données économique, sociale et environnementale destinée au CSE",
+    "Elle oblige les grandes entreprises cotées à rendre compte de leurs impacts sociaux et environnementaux",
+    "Elle impose à toutes les PME de contrôler les pratiques sociales de leurs sous-traitants",
+    "Elle définit la RSE comme une démarche strictement volontaire sans aucun reporting"
+   ],
+   "reponse": 1,
+   "explication": "La France est la première à légiférer."
+  },
+  {
+   "question": "De quoi l'approche de la loi NRE est-elle proche ?",
+   "choix": [
+    "D'un label de qualité attribué par l'État après un audit de la politique sociale",
+    "De la notation extra-financière, réalisée par des agences indépendantes de notation",
+    "D'un code de bonne conduite choisi librement par chaque entreprise concernée",
+    "Du bilan social, avec des indicateurs identiques et une orientation vers le dialogue social"
+   ],
+   "reponse": 3,
+   "explication": "Bilan social : rapport d'indicateurs sociaux, ancêtre du reporting RSE à la française."
+  },
+  {
+   "question": "À quoi sert l'évaluation non financière réalisée par des agences comme Vigeo ?",
+   "choix": [
+    "À certifier les comptes de l'entreprise avant leur publication auprès des investisseurs",
+    "À calculer le chiffre d'affaires directement lié aux pratiques sociales de l'entreprise",
+    "À contrôler le respect du droit du travail à la place de l'inspection du travail",
+    "À noter les entreprises sur la RSE, pour que les investisseurs composent des portefeuilles responsables"
+   ],
+   "reponse": 3,
+   "explication": "Critères : GRH, droits de l'homme, environnement, fournisseurs, engagement sociétal, gouvernance."
+  },
+  {
+   "question": "Que désigne le GRI (Global Reporting Initiative) ?",
+   "choix": [
+    "Une convention de l'OIT qui fixe les règles du travail décent dans le monde entier",
+    "Une agence de notation sociale qui évalue les entreprises cotées en bourse chaque année",
+    "Un label délivré à une entreprise après un audit complet de sa GRH par un organisme",
+    "Un cadre international standardisé pour mesurer et communiquer les impacts ESG"
+   ],
+   "reponse": 3,
+   "explication": "Il couvre les impacts ESG."
+  },
+  {
+   "question": "Quelle est l'idée de la vision actionnariale (Friedman, 1962) ?",
+   "choix": [
+    "L'entreprise doit d'abord servir l'intérêt des salariés",
+    "L'entreprise doit créer de la valeur pour toutes ses parties prenantes",
+    "L'entreprise doit être pilotée par l'État dans l'intérêt général",
+    "La seule responsabilité de l'entreprise est d'augmenter ses profits"
+   ],
+   "reponse": 3,
+   "explication": "Vision anglo-saxonne : on gère surtout les conflits actionnaires / dirigeants."
+  },
+  {
+   "question": "Quelle est l'idée de la vision partenariale (Freeman, 1984) ?",
+   "choix": [
+    "L'entreprise doit éviter toute interaction avec la société civile",
+    "L'entreprise doit créer de la valeur pour toutes ses parties prenantes, sur le long terme",
+    "L'entreprise doit seulement augmenter ses profits",
+    "L'entreprise est un outil au service des seuls actionnaires"
+   ],
+   "reponse": 1,
+   "explication": "Les actionnaires ont une place de choix, mais pas unique."
+  },
+  {
+   "question": "Quel est le rôle de la gouvernance dans la vision partenariale ?",
+   "choix": [
+    "Définir des règles pour éviter ou limiter les conflits d'intérêts entre parties prenantes",
+    "Supprimer les conflits en excluant les parties prenantes secondaires",
+    "Laisser les actionnaires seuls décider des priorités",
+    "Sécuriser les investissements, les marchés financiers régulant le reste"
+   ],
+   "reponse": 0,
+   "explication": "Dans la vision actionnariale, la gouvernance sécurise les investissements."
+  },
+  {
+   "question": "Comment Freeman définit-il une partie prenante ?",
+   "choix": [
+    "Tout groupe ou individu qui peut affecter ou être affecté par les objectifs de l'entreprise",
+    "Tout actionnaire détenant une part du capital de l'entreprise, qu'elle soit grande ou petite",
+    "Tout salarié lié à l'entreprise par un contrat de travail à durée indéterminée",
+    "Toute personne ayant signé un contrat direct avec l'entreprise, quelle que soit sa nature"
+   ],
+   "reponse": 0,
+   "explication": "Salariés, clients, fournisseurs, ONG, médias, riverains, générations futures…"
+  },
+  {
+   "question": "Que devient l'entreprise avec la théorie des parties prenantes (Pasquero, 2008) ?",
+   "choix": [
+    "Un acteur socialisé face à des parties prenantes, les actionnaires n'ayant pas une place unique",
+    "Un simple outil de production placé au service exclusif de ses actionnaires majoritaires",
+    "Une association à but non lucratif qui ne cherche pas à être rentable à long terme",
+    "Une administration contrôlée par les pouvoirs publics dans l'intérêt général du pays"
+   ],
+   "reponse": 0,
+   "explication": "L'entreprise n'est plus seulement un outil de production."
+  },
+  {
+   "question": "Pourquoi la liste des parties prenantes varie-t-elle d'une entreprise à l'autre ?",
+   "choix": [
+    "Elle ne comprend que les salariés et les actionnaires de l'entreprise elle-même",
+    "Elle dépend de la taille de l'entreprise et de son contexte",
+    "Elle est fixée par la loi selon le secteur d'activité de chaque entreprise concernée",
+    "Elle est identique pour toutes les entreprises cotées quelle que soit leur taille"
+   ],
+   "reponse": 1,
+   "explication": "Exemples : salariés, clients, syndicats, ONG, riverains, collectivités…"
+  },
+  {
+   "question": "Que dit le cours sur le lien entre performance sociétale et performance économique ?",
+   "choix": [
+    "La performance sociétale réduit toujours les profits de l'entreprise",
+    "La performance économique dépend uniquement du prix",
+    "La performance sociétale n'a aucun lien avec le chiffre d'affaires",
+    "La performance sociétale influence la performance économique (le chiffre d'affaires)"
+   ],
+   "reponse": 3,
+   "explication": "La prise en compte des parties prenantes est une nécessité pour un avantage concurrentiel."
+  },
+  {
+   "question": "Quelle est la distinction de Carroll (1989) entre parties prenantes ?",
+   "choix": [
+    "Les primaires sont internes à l'entreprise, les secondaires sont uniquement les actionnaires",
+    "Les primaires ont un contrat direct et sont vitales à la survie, les secondaires ont des liens implicites",
+    "Les primaires subissent l'interaction sans l'avoir choisie, les secondaires l'ont choisie",
+    "Les primaires ont le pouvoir, les secondaires ont seulement la légitimité de leurs demandes"
+   ],
+   "reponse": 1,
+   "explication": "Secondaires : voisinage, société civile, pouvoirs publics."
+  },
+  {
+   "question": "Quelle est la distinction de Clarkson (1995) entre parties prenantes ?",
+   "choix": [
+    "Les volontaires sont des salariés de l'entreprise, les involontaires sont des clients",
+    "Les volontaires ont du pouvoir sur l'entreprise, les involontaires sont des dormantes",
+    "Les volontaires interagissent volontairement, les involontaires subissent l'interaction",
+    "Les volontaires ont un contrat direct avec l'entreprise, les involontaires n'en ont pas"
+   ],
+   "reponse": 2,
+   "explication": "Ne pas confondre avec Carroll (primaires / secondaires)."
+  },
+  {
+   "question": "Quels sont les trois attributs de Mitchell, Agle et Wood (1997) ?",
+   "choix": [
+    "Pouvoir",
+    "Proximité",
+    "Volonté",
+    "Légitimité",
+    "Urgence"
+   ],
+   "reponse": [
+    "Pouvoir",
+    "Légitimité",
+    "Urgence"
+   ],
+   "explication": "Une partie prenante possède au moins un de ces trois attributs."
+  },
+  {
+   "question": "Une partie prenante a du pouvoir et de la légitimité, mais pas d'urgence. Quelle catégorie ?",
+   "choix": [
+    "Dangereuse",
+    "Incontournable",
+    "Dépendante",
+    "Dominante"
+   ],
+   "reponse": 3,
+   "explication": "Dangereuses : pouvoir + urgence. Dépendantes : légitimité + urgence."
+  },
+  {
+   "question": "Une partie prenante a du pouvoir et de l'urgence, mais pas de légitimité. Quelle catégorie ?",
+   "choix": [
+    "Dangereuse",
+    "Discrétionnaire",
+    "Dominante",
+    "Dépendante"
+   ],
+   "reponse": 0,
+   "explication": "Pouvoir + urgence sans légitimité."
+  },
+  {
+   "question": "Une partie prenante n'a que de la légitimité. Quelle catégorie ?",
+   "choix": [
+    "Discrétionnaire",
+    "Dormante",
+    "Demandeuse",
+    "Dominante"
+   ],
+   "reponse": 0,
+   "explication": "Dormante : pouvoir seul. Demandeuse : urgence seule."
+  },
+  {
+   "question": "Dans quelle catégorie de Mitchell, Agle et Wood les salariés se situent-ils ?",
+   "choix": [
+    "Les incontournables, car ils ont pouvoir, légitimité et urgence",
+    "Les discrétionnaires, car ils n'ont que de la légitimité",
+    "Les dormants, car ils n'ont que du pouvoir",
+    "Les dominants, car ils n'ont pas d'urgence"
+   ],
+   "reponse": 0,
+   "explication": "Les trois attributs cumulés."
+  },
+  {
+   "question": "Quelle est la base de la pyramide des responsabilités de Carroll (1979) ?",
+   "choix": [
+    "Les responsabilités légales",
+    "Les responsabilités philanthropiques",
+    "Les responsabilités économiques",
+    "Les responsabilités éthiques"
+   ],
+   "reponse": 2,
+   "explication": "De bas en haut : économiques, légales, éthiques, philanthropiques."
+  },
+  {
+   "question": "Quelle responsabilité se trouve au sommet de la pyramide de Carroll ?",
+   "choix": [
+    "La responsabilité éthique",
+    "La responsabilité philanthropique",
+    "La responsabilité économique",
+    "La responsabilité légale"
+   ],
+   "reponse": 1,
+   "explication": "Le sommet est la plus discrétionnaire."
+  },
+  {
+   "question": "À quelles conditions une entreprise a-t-elle une vraie stratégie « parties prenantes » ?",
+   "choix": [
+    "Si elle consulte uniquement les actionnaires majoritaires lors de chaque décision",
+    "Si elle publie un rapport annuel complet accompagné d'un bilan social détaillé",
+    "Si elle verse un dividende stable chaque année à l'ensemble de ses actionnaires",
+    "Si elle cartographie ses parties prenantes et a un processus pour intégrer leurs intérêts"
+   ],
+   "reponse": 3,
+   "explication": "Cartographie puis processus."
+  },
+  {
+   "question": "Quelle est la critique de la théorie des parties prenantes sur ses limites ?",
+   "choix": [
+    "Elle exclut les salariés des décisions stratégiques importantes de l'entreprise elle-même",
+    "On ne sait pas où s'arrêtent les parties prenantes : n'importe qui peut s'en revendiquer",
+    "Elle ne s'applique qu'aux entreprises cotées et jamais aux PME ni aux associations",
+    "Elle impose toujours la vision actionnariale dans les entreprises cotées en bourse"
+   ],
+   "reponse": 1,
+   "explication": "Autre critique : Tirole."
+  },
+  {
+   "question": "Que reproche Tirole à la théorie des parties prenantes ?",
+   "choix": [
+    "Avec plusieurs objectifs, les dirigeants peuvent tout justifier, et seuls les États peuvent arbitrer",
+    "Elle oblige l'entreprise à publier des indicateurs financiers très détaillés chaque année",
+    "Elle donne trop de pouvoir aux seuls actionnaires dans les grandes entreprises cotées",
+    "Elle empêche les dirigeants de poursuivre un objectif précis dans la durée"
+   ],
+   "reponse": 0,
+   "explication": "Même l'absence de résultats financiers pourrait être justifiée."
+  },
+  {
+   "question": "Quelles sont parmi ces propositions des bases de la dimension sociale de la RSE (conventions de l'OIT) ?",
+   "choix": [
+    "Négociation collective",
+    "Non-discrimination",
+    "Semaine de travail identique dans le monde",
+    "Liberté syndicale",
+    "Salaire minimum mondial unique",
+    "Abolition du travail forcé"
+   ],
+   "reponse": [
+    "Liberté syndicale",
+    "Négociation collective",
+    "Abolition du travail forcé",
+    "Non-discrimination"
+   ],
+   "explication": "Aussi : âge minimum, égalité de rémunération, sécurité et santé au travail."
+  },
+  {
+   "question": "Pourquoi ne faut-il pas confondre « bonne GRH » et RSE ?",
+   "choix": [
+    "Parce que la bonne GRH est interdite par la RSE dans les entreprises cotées en bourse",
+    "Parce que la RSE élargit le social aux droits de l'homme et à d'autres parties prenantes",
+    "Parce que la RSE se limite à la seule question de l'environnement et du climat",
+    "Parce que la RSE ne concerne jamais les salariés, qui sont déjà protégés par le droit"
+   ],
+   "reponse": 1,
+   "explication": "La RSE apporte un élargissement à la GRH."
+  },
+  {
+   "question": "Que signifie « l'entreprise élargie aux fournisseurs et sous-traitants » ?",
+   "choix": [
+    "L'entreprise est responsable seulement de ses propres salariés et de ses locaux directs",
+    "L'entreprise a un devoir de vigilance, avec un plan, sur ses fournisseurs et sous-traitants",
+    "L'entreprise peut déléguer sa responsabilité sociale à ses fournisseurs par contrat",
+    "L'entreprise doit embaucher directement tous les salariés de ses sous-traitants"
+   ],
+   "reponse": 1,
+   "explication": "Un des apports de la RSE à la GRH."
+  },
+  {
+   "question": "Comment la GRH peut-elle être au service de la RSE en matière de recrutement ?",
+   "choix": [
+    "En attirant les meilleurs talents grâce à l'image de l'entreprise auprès des candidats",
+    "En fixant des objectifs RSE dans les systèmes de rémunération de l'entreprise",
+    "En formant les responsables RH aux pratiques responsables de l'entreprise",
+    "En vérifiant la sensibilité RSE des candidats et l'adéquation de valeurs"
+   ],
+   "reponse": 3,
+   "explication": "L'inverse (la RSE au service de la GRH) : attirer les meilleurs talents."
+  },
+  {
+   "question": "Comment la RSE peut-elle être au service de la GRH en matière de recrutement ?",
+   "choix": [
+    "Elle sensibilise les employés à la RSE par la formation",
+    "Elle attire les meilleurs talents, car les candidats y sont sensibles",
+    "Elle aligne les rémunérations sur les objectifs RSE",
+    "Elle vérifie la sensibilité RSE des candidats avant embauche"
+   ],
+   "reponse": 1,
+   "explication": "Les deux se renforcent mutuellement."
+  },
+  {
+   "question": "Que doit prendre en compte le CSE selon l'article L. 2312-8 ?",
+   "choix": [
+    "Uniquement le niveau de rémunération des cadres dirigeants et des membres du comité",
+    "Les seules conséquences financières des décisions pour les actionnaires majoritaires",
+    "Le choix de la raison d'être de l'entreprise inscrite dans ses statuts juridiques",
+    "Les conséquences environnementales des décisions de gestion et d'organisation"
+   ],
+   "reponse": 3,
+   "explication": "Le CSE est informé et consulté sur ces conséquences."
+  },
+  {
+   "question": "Que devient la BDES avec l'intégration de la RSE ?",
+   "choix": [
+    "La BDESE : une base de données économique, sociale et environnementale",
+    "Une base de données exclusivement environnementale",
+    "Un bilan social obligatoire pour les grandes entreprises",
+    "Un rapport remis aux investisseurs"
+   ],
+   "reponse": 0,
+   "explication": "La formation des élus inclut aussi les conséquences environnementales."
+  },
+  {
+   "question": "Qu'est-ce qu'un parachute doré, et pourquoi pose-t-il un problème ?",
+   "choix": [
+    "Un dispositif de retraite complémentaire réservé aux cadres dirigeants de l'entreprise",
+    "Une prime exceptionnelle versée à tous les salariés de l'entreprise en fin d'année",
+    "Une aide financière de l'État versée aux entreprises en difficulté économique",
+    "Une indemnité très élevée versée à un dirigeant à son départ, source de problème d'équité"
+   ],
+   "reponse": 3,
+   "explication": "Il choque les salariés à qui on refuse des augmentations."
+  },
+  {
+   "question": "Comment définit-on la QVT (qualité de vie au travail) ?",
+   "choix": [
+    "Un indicateur de rentabilité mesurant le résultat économique de chaque poste de travail",
+    "Un contrat conclu entre l'employeur et le CSE pour fixer les conditions de travail",
+    "Un label délivré par une agence de notation après un audit de la politique sociale",
+    "Les actions et conditions qui influencent le bien-être physique, psychologique et social des salariés"
+   ],
+   "reponse": 3,
+   "explication": "Notion citée dans les pistes d'action des cas pratiques."
+  },
+  {
+   "question": "Que désigne le greenwashing ou social washing ?",
+   "choix": [
+    "Améliorer la RSE sans en parler à l'extérieur",
+    "Publier chaque année un rapport conforme au GRI",
+    "Communiquer sur la RSE sans que la réalité suive",
+    "Obtenir une bonne notation extra-financière"
+   ],
+   "reponse": 2,
+   "explication": "Cohérence interne / externe : le fil rouge du cours."
+  },
+  {
+   "question": "Cas : un vendeur promet une « garantie à vie » alors que le contrat prévoit 2 ans. Quel est le risque principal ?",
+   "choix": [
+    "Un risque d'absence de pyramide de Carroll",
+    "Un risque juridique de publicité trompeuse, et un risque réputationnel",
+    "Un risque de violation des conventions de l'OIT",
+    "Un risque de dormance de la partie prenante client"
+   ],
+   "reponse": 1,
+   "explication": "On promet plus qu'on ne tient côté client."
+  },
+  {
+   "question": "Cas : une PME communique sur la lutte contre la pauvreté chez ses producteurs, mais ses plus bas salaires sont proches du SMIC, sans augmentation depuis des années, et le PDG gagne 20 k€ nets. Quelle est l'incohérence ?",
+   "choix": [
+    "Elle viole la vision actionnariale de Friedman",
+    "Elle respecte la RSE car elle paie au moins le SMIC",
+    "Elle ne communique pas assez sur le commerce équitable",
+    "On lutte contre la pauvreté à l'étranger mais pas en interne"
+   ],
+   "reponse": 3,
+   "explication": "Risques : réputationnel, éthique (équité), tensions sociales."
+  },
+  {
+   "question": "Cas : dans la même PME, quelle piste RH-RSE est adaptée ?",
+   "choix": [
+    "Baisser l'ensemble des salaires pour financer une hausse de la rémunération du PDG",
+    "Supprimer le CSE pour gagner en rapidité dans la prise de décision de la direction",
+    "Réduire la communication sur le commerce équitable pour éviter la critique publique",
+    "Négocier les écarts de rémunération avec le CSE et publier l'échelle des salaires"
+   ],
+   "reponse": 3,
+   "explication": "L'écart n'était pas discuté avec les représentants du personnel."
+  },
+  {
+   "question": "Cas : une entreprise vante la diversité dans ses publicités, mais ses recrutements ne sont pas anonymisés, sans diagnostic des discriminations ni formation des managers aux biais. Quel risque principal ?",
+   "choix": [
+    "Un risque de greenwashing environnemental lié à la communication de l'entreprise",
+    "Un risque de sous-représentation des actionnaires dans les instances dirigeantes",
+    "Un risque juridique de discrimination et un risque de « diversity washing »",
+    "Un risque de parachute doré pour les dirigeants de l'entreprise concernée"
+   ],
+   "reponse": 2,
+   "explication": "Pistes : CV anonymisés, diagnostic des discriminations, formation aux biais."
+  },
+  {
+   "question": "Cas : une marque met en avant son programme « pour le climat » mais impose de nombreux vols court-courriers, sans visioconférence ni plan de mobilité durable. De quoi s'agit-il ?",
+   "choix": [
+    "D'une violation des conventions de l'OIT",
+    "D'une incohérence entre vision actionnariale et partenariale",
+    "De social washing, avec un risque de turn-over",
+    "De greenwashing, avec un risque réputationnel"
+   ],
+   "reponse": 3,
+   "explication": "Pistes : revoir la politique de déplacement, plan de mobilité durable, associer le CSE."
+  },
+  {
+   "question": "Cas : quelle piste est cohérente pour cette marque (programme climat et vols court-courriers) ?",
+   "choix": [
+    "Réserver les vols court-courriers aux seuls actionnaires et aux dirigeants",
+    "Revoir la politique de déplacement, créer un plan de mobilité durable, associer le CSE",
+    "Supprimer le programme climat de la communication de la marque pour éviter la critique",
+    "Interdire aux salariés de s'exprimer publiquement sur le sujet du climat"
+   ],
+   "reponse": 1,
+   "explication": "Le CSE doit prendre en compte les conséquences environnementales."
+  },
+  {
+   "question": "Cas : des riverains subissent le bruit d'une usine, sans aucun lien contractuel avec elle. Comment les qualifier ?",
+   "choix": [
+    "Parties prenantes secondaires et volontaires, car elles se plaignent à la mairie",
+    "Parties prenantes primaires et volontaires, car l'usine les affecte directement",
+    "Parties prenantes secondaires (Carroll), involontaires (Clarkson)",
+    "Parties prenantes primaires et involontaires, car elles subissent le bruit"
+   ],
+   "reponse": 2,
+   "explication": "Le voisinage subit l'interaction et n'a pas de contrat direct."
+  },
+  {
+   "question": "Cas : un dirigeant affirme que le seul but de son entreprise est d'augmenter ses profits pour ses actionnaires. Quelle vision défend-il ?",
+   "choix": [
+    "La vision actionnariale de Friedman",
+    "La pyramide des responsabilités de Carroll",
+    "La vision partenariale de Freeman",
+    "La typologie de Mitchell, Agle et Wood"
+   ],
+   "reponse": 0,
+   "explication": "Vision anglo-saxonne."
+  },
+  {
+   "question": "Cas : un PDG justifie des résultats financiers très faibles en invoquant tous les autres objectifs poursuivis. Quelle critique cela illustre-t-il ?",
+   "choix": [
+    "La critique sur le caractère volontaire de la RSE selon le livre vert européen",
+    "La critique de Carroll sur l'ordre des responsabilités dans sa pyramide",
+    "La critique de Tirole : avec plusieurs objectifs, tout peut se justifier",
+    "La critique de Friedman sur les profits comme seule responsabilité de l'entreprise"
+   ],
+   "reponse": 2,
+   "explication": "Pour Tirole, seuls les gouvernements peuvent arbitrer."
+  },
+  {
+   "question": "Cas : un syndicat a de la légitimité et de l'urgence dans ses demandes, mais peu de pouvoir. Quelle catégorie ?",
+   "choix": [
+    "Dominante",
+    "Incontournable",
+    "Dépendante",
+    "Dangereuse"
+   ],
+   "reponse": 2,
+   "explication": "Légitimité + urgence."
   }
  ]
 }
