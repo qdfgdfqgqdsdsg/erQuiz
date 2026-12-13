@@ -1,1992 +1,1814 @@
 {
-  "titre": "Informatique de gestion (tableur et BDD) : QCM et mises en situation type examen",
-  "questions": [
-    {
-      "question": "Dans quel format faut-il obligatoirement enregistrer un classeur Excel contenant des macros ?",
-      "choix": [
-        "Le format .xlsm, sinon les macros sont effacées",
-        "Le format .xlsx, qui conserve les macros par défaut",
-        "Le format .pdf, qui fige les macros du classeur",
-        "Le format .csv, qui garde le code VBA en texte"
-      ],
-      "reponse": 0,
-      "explication": "Consigne de la séance 2 : sauvegarder en xlsm obligatoirement."
-    },
-    {
-      "question": "Que signifie VBA ?",
-      "choix": [
-        "Variable Basic Analysis",
-        "Virtual Binary Application",
-        "Visual Base Automation",
-        "Visual Basic for Applications"
-      ],
-      "reponse": 3,
-      "explication": "Langage de programmation intégré à Excel."
-    },
-    {
-      "question": "Qu'est-ce qu'une macro ?",
-      "choix": [
-        "Une formule qui calcule automatiquement un total",
-        "Un filtre qui trie les lignes d'une base de données",
-        "Un format de fichier qui compresse les classeurs",
-        "Une suite d'actions enregistrée sous forme de code VBA et rejouable"
-      ],
-      "reponse": 3,
-      "explication": "On peut l'enregistrer puis la modifier dans l'éditeur VBA."
-    },
-    {
-      "question": "Dans le TP, quelle est la première chose enregistrée dans une macro ?",
-      "choix": [
-        "L'envoi du bulletin par messagerie",
-        "Le filtre avancé sur la base de salariés",
-        "La mise en forme du bulletin de paie",
-        "Le calcul des cotisations employeurs"
-      ],
-      "reponse": 1,
-      "explication": "Étape 1 de la séance 2."
-    },
-    {
-      "question": "Que fait la formule =IF(B22>35,35,B22) du bulletin ?",
-      "choix": [
-        "Elle ajoute 35 heures à chaque semaine travaillée",
-        "Elle plafonne les heures normales à 35 h",
-        "Elle calcule les heures supplémentaires à 25 %",
-        "Elle renvoie toujours 35 quelle que soit la valeur"
-      ],
-      "reponse": 1,
-      "explication": "Si le total dépasse 35, on garde 35, sinon on garde le total."
-    },
-    {
-      "question": "Comment se calcule la ligne « heures sup. à 25 % » d'une semaine dans le TP ?",
-      "choix": [
-        "Heures totales divisées par 4 et arrondies",
-        "Heures normales multipliées par 1,25",
-        "Heures totales moins heures normales, plafonnées à 4 h",
-        "Heures totales moins 35, sans aucun plafond"
-      ],
-      "reponse": 2,
-      "explication": "Jusqu'à 39 h incluses, donc 4 h maximum."
-    },
-    {
-      "question": "À partir de quand les heures supplémentaires sont-elles payées à 50 % dans le TP ?",
-      "choix": [
-        "À partir de la 45e heure",
-        "À partir de la 40e heure",
-        "À partir de la 36e heure",
-        "À partir de la 35e heure"
-      ],
-      "reponse": 1,
-      "explication": "Heures sup. à 50 % = heures totales − normales − heures à 25 %."
-    },
-    {
-      "question": "Un salarié a un taux horaire de 20 € et fait 2 h supplémentaires à 50 % dans le mois. Quel montant ces heures représentent-elles ?",
-      "choix": [
-        "40 €",
-        "50 €",
-        "60 €",
-        "30 €"
-      ],
-      "reponse": 2,
-      "explication": "G25 = taux × 1,5 × heures = 20 × 1,5 × 2."
-    },
-    {
-      "question": "Un salarié a un taux horaire de 10 € et 4 h supplémentaires à 25 %. Quel montant ?",
-      "choix": [
-        "50 €",
-        "12,5 €",
-        "45 €",
-        "40 €"
-      ],
-      "reponse": 0,
-      "explication": "Taux × 1,25 × 4 = 10 × 1,25 × 4."
-    },
-    {
-      "question": "Une semaine à 42 h : combien d'heures normales, à 25 % et à 50 ?",
-      "choix": [
-        "39 h normales, 3 h à 25 %, 0 h à 50 %",
-        "35 h normales, 3 h à 25 %, 4 h à 50 %",
-        "35 h normales, 4 h à 25 %, 3 h à 50 %",
-        "35 h normales, 7 h à 25 %, 0 h à 50 %"
-      ],
-      "reponse": 2,
-      "explication": "42 − 35 = 7 ; les 4 premières à 25 %, les 3 autres à 50 %."
-    },
-    {
-      "question": "Pour une retenue plafonnée, quelle est la base d'imposition ?",
-      "choix": [
-        "Toujours le brut, quel que soit le salaire",
-        "Toujours le plafond, même pour un petit salaire",
-        "Le net imposable moins le plafond",
-        "Le plafond si le salaire le dépasse, sinon le brut"
-      ],
-      "reponse": 3,
-      "explication": "Formule : =IF(D28>2000,2000,D28)."
-    },
-    {
-      "question": "Quelle est la base d'imposition des retenues de tranche B dans le TP ?",
-      "choix": [
-        "Le plafond moins le brut",
-        "95 % du brut",
-        "Le brut moins le plafond",
-        "Le brut multiplié par le taux du plafond"
-      ],
-      "reponse": 2,
-      "explication": "Formule : =D28-D29."
-    },
-    {
-      "question": "Sur quelle base se calculent la CSG et la RDS du bulletin ?",
-      "choix": [
-        "100 % du brut",
-        "Le net imposable",
-        "95 % du brut",
-        "Le plafond de 2 000 €"
-      ],
-      "reponse": 2,
-      "explication": "B56 = 0,95 × D28."
-    },
-    {
-      "question": "Comment se calcule le total du brut dans le TP ?",
-      "choix": [
-        "Net imposable + CSG + RDS + CRDS",
-        "Heures normales + sup. à 25 % + sup. à 50 % + primes",
-        "Heures totales × taux horaire − retenues",
-        "Heures normales + cotisations employeurs + primes"
-      ],
-      "reponse": 1,
-      "explication": "D28 = G23 + G24 + G25 + G26."
-    },
-    {
-      "question": "Comment se calcule le montant d'une cotisation sur le bulletin ?",
-      "choix": [
-        "Base ÷ taux",
-        "Base × taux",
-        "Base + taux",
-        "Plafond × taux"
-      ],
-      "reponse": 1,
-      "explication": "Exemple : D35 = B35 × C35."
-    },
-    {
-      "question": "Comment se calcule le net imposable ?",
-      "choix": [
-        "Brut moins cotisations employeurs",
-        "Brut moins total des retenues",
-        "Brut plus total des retenues",
-        "Net à payer moins CSG"
-      ],
-      "reponse": 1,
-      "explication": "D55 = D28 − D54."
-    },
-    {
-      "question": "Comment obtient-on le net à payer dans le TP ?",
-      "choix": [
-        "Net imposable plus la somme CSG, RDS et CRDS",
-        "Net imposable moins la somme CSG, RDS et CRDS",
-        "Brut multiplié par 0,95",
-        "Brut moins cotisations employeurs"
-      ],
-      "reponse": 1,
-      "explication": "B61 = D55 − SUM(D56:D58)."
-    },
-    {
-      "question": "Qu'est-ce qu'un filtre avancé ?",
-      "choix": [
-        "Un tableau croisé dynamique de synthèse",
-        "Un filtre piloté par une zone de critères, avec copie du résultat",
-        "Un tri alphabétique des colonnes de la base",
-        "Une mise en forme conditionnelle des cellules"
-      ],
-      "reponse": 1,
-      "explication": "Zone de liste + zone de critères + zone de destination."
-    },
-    {
-      "question": "Quels champs la base de salariés du TP contient-elle ?",
-      "choix": [
-        "No Insee",
-        "Numéro de téléphone",
-        "Ville",
-        "Prénom",
-        "Code postal",
-        "Date de naissance"
-      ],
-      "reponse": [
-        "Prénom",
-        "Ville",
-        "Code postal",
-        "No Insee"
-      ],
-      "explication": "Champs : numéro, prénom, nom, ville, code postal, No Insee, emploi, taux horaire."
-    },
-    {
-      "question": "Dans la zone de critères d'un filtre avancé, que doit contenir la cellule de titre ?",
-      "choix": [
-        "Le nom exact du champ filtré et la valeur cherchée",
-        "Le nom de la feuille de destination",
-        "La formule qui recopie toute la base de données",
-        "Le numéro de la ligne à filtrer"
-      ],
-      "reponse": 0,
-      "explication": "Exemple du TP : titre « No » et valeur 1."
-    },
-    {
-      "question": "Dans le code VBA du TP, que signifie Transpose:=True lors du collage ?",
-      "choix": [
-        "Les lignes sont collées en colonnes",
-        "Le collage ignore les cellules vides",
-        "Le collage se fait sans la mise en forme",
-        "Le collage conserve seulement les formules"
-      ],
-      "reponse": 0,
-      "explication": "Le résultat du filtre est transposé dans la feuille BULLETIN."
-    },
-    {
-      "question": "Que fait l'instruction Sheets(\"Salaries\").Select dans une macro ?",
-      "choix": [
-        "Elle copie la feuille Salaries dans un nouveau classeur",
-        "Elle protège la feuille Salaries par mot de passe",
-        "Elle sélectionne la feuille Salaries, utile depuis n'importe quelle page",
-        "Elle supprime la feuille Salaries du classeur"
-      ],
-      "reponse": 2,
-      "explication": "Consigne : modifier la macro pour qu'elle puisse se lancer de n'importe quelle page."
-    },
-    {
-      "question": "Que fait Dim a As Integer ?",
-      "choix": [
-        "Elle supprime la variable a",
-        "Elle affiche la valeur de a dans une boîte de message",
-        "Elle écrit a dans la cellule active",
-        "Elle déclare une variable a de type entier"
-      ],
-      "reponse": 3,
-      "explication": "Dim sert à déclarer les variables."
-    },
-    {
-      "question": "Que fait a = InputBox(\"Numéro du salarié?\") ?",
-      "choix": [
-        "Elle lit la cellule du numéro du salarié",
-        "Elle affiche un message sans attendre de réponse",
-        "Elle ouvre une boîte de dialogue et stocke la réponse",
-        "Elle vérifie que a est un entier"
-      ],
-      "reponse": 2,
-      "explication": "InputBox demande une valeur à l'utilisateur."
-    },
-    {
-      "question": "Que fait Range(\"J11\") = a ?",
-      "choix": [
-        "Elle copie a dans toute la colonne J",
-        "Elle écrit a dans la cellule J11",
-        "Elle lit la cellule J11 et la stocke dans a",
-        "Elle sélectionne les cellules de J à 11"
-      ],
-      "reponse": 1,
-      "explication": "Range désigne une cellule ou une plage."
-    },
-    {
-      "question": "À quoi sert MsgBox ?",
-      "choix": [
-        "À demander une valeur à l'utilisateur",
-        "À stocker une valeur dans une variable",
-        "À afficher un message, par exemple un avertissement",
-        "À lancer une macro depuis un bouton"
-      ],
-      "reponse": 2,
-      "explication": "InputBox saisit, MsgBox informe."
-    },
-    {
-      "question": "Quelle est la différence entre une boucle While–Wend et un contrôle If–Then ?",
-      "choix": [
-        "Aucune : les deux sont strictement équivalentes",
-        "While–Wend sert aux nombres, If–Then sert aux dates",
-        "While–Wend interdit les valeurs, If–Then prévient une seule fois",
-        "While–Wend prévient une seule fois, If–Then interdit les valeurs"
-      ],
-      "reponse": 2,
-      "explication": "Avec While, impossible de sortir tant que la condition n'est pas respectée."
-    },
-    {
-      "question": "Quel contrôle choisir pour un salaire de prime inférieur à 50 € ou supérieur à 500 € que l'on veut tout de même autoriser ?",
-      "choix": [
-        "If–Then, car il ne fait qu'un avertissement",
-        "Aucun contrôle, car la prime est libre",
-        "While–Wend, car il bloque jusqu'à une valeur valide",
-        "Une formule SI dans la cellule de la prime"
-      ],
-      "reponse": 0,
-      "explication": "Consigne : la prime est juste une mise en garde."
-    },
-    {
-      "question": "Quel contrôle faut-il appliquer à la semaine 1 (plus de 60 h ou heures négatives) ?",
-      "choix": [
-        "Un contrôle sur le total des 4 semaines",
-        "While–Wend, avec interdiction hors de 0 à 60",
-        "If–Then, avec simple avertissement",
-        "Aucun contrôle car 60 h reste possible"
-      ],
-      "reponse": 1,
-      "explication": "Valeurs interdites, donc boucle infinie jusqu'à saisie correcte."
-    },
-    {
-      "question": "Quel contrôle faut-il appliquer à la semaine 2 ?",
-      "choix": [
-        "Aucun contrôle sur la semaine 2",
-        "If–Then : prévenir au-delà de 60 h",
-        "While–Wend : interdire plus de 60 h",
-        "While–Wend : interdire plus de 200 h"
-      ],
-      "reponse": 1,
-      "explication": "Simple mise en garde pour la semaine 2."
-    },
-    {
-      "question": "Quelle condition While traduit le contrôle de la semaine 4 ?",
-      "choix": [
-        "hSem4 > 60",
-        "hSem4 > 200",
-        "hSem1 + hSem2 + hSem3 + hSem4 > 200",
-        "hSem1 + hSem2 > 200"
-      ],
-      "reponse": 2,
-      "explication": "Il faut interdire un total de plus de 200 h sur les 4 semaines."
-    },
-    {
-      "question": "Comment interdire une date postérieure à celle du jour dans la boucle ?",
-      "choix": [
-        "While dateValue > Date",
-        "While dateValue < Date",
-        "If dateValue > Date Then",
-        "While dateValue = Today"
-      ],
-      "reponse": 0,
-      "explication": "Date renvoie la date du jour en VBA."
-    },
-    {
-      "question": "Que fait la boucle ci-dessous ?\nWhile (h > 60 Or h < 0)\n  MsgBox(\"Erreur\")\n  h = InputBox(\"Nouvelle valeur\")\nWend",
-      "choix": [
-        "Elle redemande h tant qu'il est hors de 0 à 60",
-        "Elle accepte toute valeur supérieure à 60",
-        "Elle ferme la macro dès la première erreur",
-        "Elle redemande h une seule fois puis continue"
-      ],
-      "reponse": 0,
-      "explication": "Le test est vrai tant que h est hors de l'intervalle."
-    },
-    {
-      "question": "Que se passe-t-il avec If hSem2 > 60 Then ... InputBox ... End If si l'utilisateur saisit de nouveau 70 ?",
-      "choix": [
-        "La valeur est remplacée par 60",
-        "La macro s'arrête avec une erreur",
-        "Le message d'erreur s'affiche de nouveau",
-        "La valeur 70 est acceptée : le contrôle ne boucle pas"
-      ],
-      "reponse": 3,
-      "explication": "If–Then n'est qu'une mise en garde."
-    },
-    {
-      "question": "Quel est l'intérêt d'une liste déroulante pour choisir le salarié ?",
-      "choix": [
-        "Elle empêche de modifier la base de salariés",
-        "Elle calcule les heures supplémentaires",
-        "Il choisit dans une liste, sans saisir le numéro",
-        "Elle sauvegarde automatiquement le classeur en xlsm"
-      ],
-      "reponse": 2,
-      "explication": "Zone de liste modifiable (contrôle de formulaire)."
-    },
-    {
-      "question": "À quoi sert un bouton placé sur la feuille ?",
-      "choix": [
-        "À lancer une macro d'un clic",
-        "À convertir le classeur en xlsm",
-        "À trier automatiquement la base de données",
-        "À protéger la feuille contre les modifications"
-      ],
-      "reponse": 0,
-      "explication": "Le code est dans une procédure du type CommandButton1_Click()."
-    },
-    {
-      "question": "Dans le code CommandButton1_Click(), que représente _Click ?",
-      "choix": [
-        "Le nom de la macro appelée dans un module",
-        "Le type de la variable du bouton",
-        "L'événement qui la lance : le clic sur le bouton",
-        "Le format du classeur contenant le bouton"
-      ],
-      "reponse": 2,
-      "explication": "Procédure événementielle."
-    },
-    {
-      "question": "Pourquoi une macro n'est-elle pas conservée dans un fichier .xlsx ?",
-      "choix": [
-        "Parce que les macros ne marchent que sur Mac",
-        "Parce que le format xlsx est trop lourd",
-        "Parce que Excel supprime les macros inutilisées",
-        "Parce que ce format ne stocke pas de VBA"
-      ],
-      "reponse": 3,
-      "explication": "Seuls les formats avec macros (xlsm) conservent le code."
-    },
-    {
-      "question": "Que fait Range(\"A1:H10\").AdvancedFilter Action:=xlFilterCopy ... ?",
-      "choix": [
-        "Elle supprime les doublons de A1:H10",
-        "Elle trie la plage A1:H10 par ordre croissant",
-        "Elle protège la plage A1:H10",
-        "Elle filtre A1:H10 et copie le résultat ailleurs"
-      ],
-      "reponse": 3,
-      "explication": "CriteriaRange = zone de critères, CopyToRange = zone de destination."
-    },
-    {
-      "question": "Cas : un utilisateur saisit −5 heures pour la semaine 1. Que se passe-t-il avec le code du TP ?",
-      "choix": [
-        "Un message d'erreur s'affiche et la valeur est redemandée",
-        "La macro se ferme sans rien afficher",
-        "La valeur est acceptée et enregistrée telle quelle",
-        "La valeur est convertie en 5 automatiquement"
-      ],
-      "reponse": 0,
-      "explication": "Le test hSem1 < 0 est vrai, la boucle continue."
-    },
-    {
-      "question": "Cas : l'utilisateur saisit 190 h au total sur 3 semaines puis 20 h en semaine 4. Que fait le contrôle ?",
-      "choix": [
-        "Il remplace 20 par 10 automatiquement",
-        "Il avertit une fois puis accepte",
-        "Il refuse, car le total dépasse 200 h",
-        "Il accepte, car chaque semaine est sous 60 h"
-      ],
-      "reponse": 2,
-      "explication": "190 + 20 = 210 > 200."
-    },
-    {
-      "question": "Cas : l'utilisateur saisit une prime de 600 €. Que se passe-t-il ?",
-      "choix": [
-        "La prime est ramenée à 500 € automatiquement",
-        "Un avertissement s'affiche, mais 600 € reste saisissable",
-        "La valeur est refusée définitivement",
-        "Aucun message ne s'affiche"
-      ],
-      "reponse": 1,
-      "explication": "Contrôle If–Then sur la prime."
-    },
-    {
-      "question": "Cas : la formule du bulletin dans Excel en français s'écrit avec quel mot et quel séparateur ?",
-      "choix": [
-        "IF et le point-virgule",
-        "SI et le point-virgule",
-        "SI et la virgule",
-        "IF et la virgule"
-      ],
-      "reponse": 1,
-      "explication": "Le fichier du TP montre la syntaxe anglaise, Excel français utilise SI et le point-virgule."
-    },
-    {
-      "question": "Que se passe-t-il si une macro modifie un classeur enregistré en .xlsx ?",
-      "choix": [
-        "Le code est sauvegardé dans un fichier caché",
-        "Excel convertit automatiquement en xlsm",
-        "Le code n'est pas sauvegardé et la macro disparaît à la fermeture",
-        "La macro est conservée sur le serveur"
-      ],
-      "reponse": 2,
-      "explication": "Rappel de la consigne séance 2."
-    },
-    {
-      "question": "Quels éléments un contrôle de saisie While–Wend contient-il ?",
-      "choix": [
-        "Une nouvelle saisie",
-        "Une condition",
-        "Un message d'erreur",
-        "Un format de fichier"
-      ],
-      "reponse": [
-        "Une condition",
-        "Un message d'erreur",
-        "Une nouvelle saisie"
-      ],
-      "explication": "La boucle continue tant que la condition d'erreur est vraie."
-    },
-    {
-      "question": "Qu'est-ce qu'une base de données selon le cours ?",
-      "choix": [
-        "Un langage qui interroge les tables d'un serveur",
-        "Un logiciel qui crée des sites web administrables",
-        "Un tableau unique contenant toutes les données d'une entreprise",
-        "Un regroupement de tables hébergé sur un serveur avec SGBD"
-      ],
-      "reponse": 3,
-      "explication": "Le SGBD permet de créer, modifier ou supprimer des tables et des lignes."
-    },
-    {
-      "question": "Que signifie SGBD ?",
-      "choix": [
-        "Service global de bases de données",
-        "Système de gestion de base de données",
-        "Standard de gestion binaire des données",
-        "Système général de bases distribuées"
-      ],
-      "reponse": 1,
-      "explication": "Exemples : MySQL, Oracle, PostgreSQL, SQL Server."
-    },
-    {
-      "question": "Que signifie SQL ?",
-      "choix": [
-        "Structured Query Language, ou langage de requête structuré",
-        "Standard Query Library, ou bibliothèque de requêtes",
-        "Simple Query Logic, ou logique de requête simple",
-        "Structured Quality Language, ou langage de qualité"
-      ],
-      "reponse": 0,
-      "explication": "Tous les SGBD parlent ce même langage."
-    },
-    {
-      "question": "Quel est le problème d'un tableau unique de films à la main ?",
-      "choix": [
-        "On risque des doublons et il faut relire toutes les lignes",
-        "Il ne permet pas de classer les films par année",
-        "Il est impossible d'y mettre le nom du réalisateur",
-        "Il occupe moins de place qu'une base de données"
-      ],
-      "reponse": 0,
-      "explication": "Redondances et recherche lente : d'où les bases de données."
-    },
-    {
-      "question": "Quand le concept de base de données est-il né, et quand le premier SGBD apparaît-il ?",
-      "choix": [
-        "Le concept date des années 50, le premier SGBD des années 60",
-        "Concept des années 70, premier SGBD des années 80 avec IBM",
-        "Le concept date des années 90, le premier SGBD des années 2000",
-        "Le concept et le premier SGBD datent tous deux des années 2000"
-      ],
-      "reponse": 1,
-      "explication": "Selon le cours : concept des années 70, repris par IBM dans les années 80."
-    },
-    {
-      "question": "Parmi ces SGBD, lequel est payant et surtout utilisé en entreprise ?",
-      "choix": [
-        "PostgreSQL",
-        "phpMyAdmin",
-        "MySQL",
-        "Microsoft SQL Server"
-      ],
-      "reponse": 3,
-      "explication": "MySQL et PostgreSQL sont gratuits. phpMyAdmin n'est pas un SGBD."
-    },
-    {
-      "question": "Qu'est-ce que phpMyAdmin ?",
-      "choix": [
-        "Un langage de requête commun à tous les SGBD",
-        "Un outil d'administration pour consulter ou modifier la base",
-        "Un SGBD payant utilisé surtout en entreprise",
-        "Un algorithme de chiffrement des mots de passe"
-      ],
-      "reponse": 1,
-      "explication": "Très sécurisé mais peu pratique pour les requêtes."
-    },
-    {
-      "question": "Que renvoie SELECT * FROM films ?",
-      "choix": [
-        "Le nombre de lignes de la table films",
-        "Le nom de la base contenant la table films",
-        "Seulement la première ligne de la table films",
-        "Toutes les colonnes de la table films"
-      ],
-      "reponse": 3,
-      "explication": "L'étoile désigne toutes les colonnes."
-    },
-    {
-      "question": "Dans une requête SQL, que précise le mot-clé FROM ?",
-      "choix": [
-        "L'ordre de tri des résultats",
-        "Ce que l'on cherche à afficher",
-        "Les tables où se trouve l'information",
-        "La condition à respecter par les lignes"
-      ],
-      "reponse": 2,
-      "explication": "SELECT = quoi, FROM = où, WHERE = condition, ORDER BY = tri."
-    },
-    {
-      "question": "Dans une requête SQL, que précise le mot-clé SELECT ?",
-      "choix": [
-        "La condition de jointure",
-        "Le tri à appliquer aux résultats",
-        "La table dans laquelle chercher",
-        "Ce que l'on cherche à afficher"
-      ],
-      "reponse": 3,
-      "explication": "SELECT = quoi, FROM = où."
-    },
-    {
-      "question": "Quel mot-clé trie les résultats d'une requête ?",
-      "choix": [
-        "ORDER BY",
-        "SELECT",
-        "WHERE",
-        "GROUP"
-      ],
-      "reponse": 0,
-      "explication": "Il est facultatif."
-    },
-    {
-      "question": "Quelle partie d'une requête est facultative parmi SELECT, FROM, WHERE et ORDER BY ?",
-      "choix": [
-        "WHERE seulement, car le tri est obligatoire",
-        "ORDER BY, car le tri n'est pas obligatoire",
-        "SELECT, car on peut tout afficher",
-        "FROM, car la table est déduite"
-      ],
-      "reponse": 1,
-      "explication": "Le cours range ORDER BY comme facultatif."
-    },
-    {
-      "question": "Que renvoie la requête ci-dessous ?\nSELECT nom_film FROM films WHERE id_genre = 4 AND annee > 2010",
-      "choix": [
-        "Le nombre de films de genre 4",
-        "Les films de genre 4 sortis avant 2010",
-        "Tous les films de genre 4 ou sortis après 2010",
-        "Les noms des films de genre 4 sortis après 2010"
-      ],
-      "reponse": 3,
-      "explication": "AND ajoute une condition supplémentaire."
-    },
-    {
-      "question": "Pourquoi « 2013 » et « deux mille treize » donnent-ils des résultats différents dans une recherche ?",
-      "choix": [
-        "Parce que le SGBD est strict sur ces termes",
-        "Parce que le SGBD ne lit que les chiffres",
-        "Parce que le SGBD ignore les mots saisis en lettres",
-        "Parce que le SGBD convertit les mots en nombres"
-      ],
-      "reponse": 0,
-      "explication": "D'où l'importance de l'homogénéité des données."
-    },
-    {
-      "question": "Pourquoi éclater l'information dans plusieurs tables ?",
-      "choix": [
-        "Pour supprimer les redondances",
-        "Pour éviter d'utiliser le langage SQL",
-        "Pour rendre les données plus difficiles à lire",
-        "Pour supprimer la nécessité des clés"
-      ],
-      "reponse": 0,
-      "explication": "Dans les années 80, le stockage est le défi technique : 5 Mo pour un disque dur."
-    },
-    {
-      "question": "Qu'est-ce qu'une clé primaire ?",
-      "choix": [
-        "L'identifiant d'une ligne dans sa table",
-        "Un champ qui répète les données d'une autre table",
-        "Un mot de passe qui protège la table",
-        "Une colonne qui contient les noms des tables"
-      ],
-      "reponse": 0,
-      "explication": "Elle évite les doublons."
-    },
-    {
-      "question": "Qu'est-ce qu'une clé étrangère (ou « clé secondaire » dans le cours) ?",
-      "choix": [
-        "Un mot de passe partagé entre deux tables",
-        "La clé primaire d'une autre table, pour créer le lien",
-        "Un identifiant unique propre à sa table",
-        "Une colonne qui contient des valeurs chiffrées"
-      ],
-      "reponse": 1,
-      "explication": "Exemple : id_realisateur dans la table Films."
-    },
-    {
-      "question": "Que signifie MCD ?",
-      "choix": [
-        "Modèle conceptuel de données",
-        "Mémoire de contrôle des données",
-        "Modèle de conception dynamique",
-        "Méthode de codage des données"
-      ],
-      "reponse": 0,
-      "explication": "Sa bonne compréhension permet de mieux construire la base."
-    },
-    {
-      "question": "Comment est construite une relation 1 : 1 ?",
-      "choix": [
-        "On supprime la clé primaire dans une table",
-        "La même clé primaire dans les deux tables, avec fusion possible",
-        "On place la clé primaire côté N",
-        "On crée obligatoirement une table de jonction"
-      ],
-      "reponse": 1,
-      "explication": "C'est la relation la moins utilisée."
-    },
-    {
-      "question": "Comment est construite une relation 1 : N ?",
-      "choix": [
-        "La clé primaire du côté 1 devient clé étrangère côté N",
-        "On crée une table de jonction entre les deux tables",
-        "On fusionne les deux tables en une seule",
-        "La clé primaire du côté N se retrouve côté 1"
-      ],
-      "reponse": 0,
-      "explication": "Exemple : Realisateurs (1) et Films (N)."
-    },
-    {
-      "question": "Comment est construite une relation N : N ?",
-      "choix": [
-        "On ajoute une clé étrangère dans l'une des deux tables",
-        "Une table de jonction reprend les clés primaires des deux tables",
-        "On supprime les clés primaires des deux tables",
-        "On fusionne les deux tables pour éviter la redondance"
-      ],
-      "reponse": 1,
-      "explication": "Exemple : la table Casting entre Films et Acteurs."
-    },
-    {
-      "question": "Quelle table de l'exemple des films est une table de jonction ?",
-      "choix": [
-        "Genre_film",
-        "Films",
-        "Casting",
-        "Commentaires"
-      ],
-      "reponse": 2,
-      "explication": "Casting = Id_film + Id_acteur."
-    },
-    {
-      "question": "Dans une table de jonction, qu'est-ce qui ne se répète jamais ?",
-      "choix": [
-        "Le même couple de clés",
-        "Une clé prise isolément",
-        "Une clé étrangère de l'une des tables",
-        "Le nom de la table"
-      ],
-      "reponse": 0,
-      "explication": "Une clé seule peut se répéter plusieurs fois."
-    },
-    {
-      "question": "Quel est le type de relation le plus courant ?",
-      "choix": [
-        "La relation 1 : 1",
-        "La relation N : N",
-        "La relation 0 : 0",
-        "La relation 1 : N"
-      ],
-      "reponse": 3,
-      "explication": "Elle permet d'aller chercher un complément d'information dans une autre table."
-    },
-    {
-      "question": "Quel est un intérêt de la relation 1 : N ?",
-      "choix": [
-        "Supprimer automatiquement les lignes côté N",
-        "Garder l'information côté N si le côté 1 est supprimé",
-        "Éviter d'utiliser une clé primaire",
-        "Fusionner les deux tables en une seule"
-      ],
-      "reponse": 1,
-      "explication": "Selon le cours, l'information reste en cas de suppression côté 1."
-    },
-    {
-      "question": "Quelle table est la moins lisible pour l'humain ?",
-      "choix": [
-        "La table qui contient les désignations",
-        "La table de jonction d'un N : N",
-        "Une table fusionnée d'une relation 1 : 1",
-        "La table côté 1 d'une relation 1 : N"
-      ],
-      "reponse": 1,
-      "explication": "Elle ne contient que des couples de clés."
-    },
-    {
-      "question": "Qu'est-ce qu'une jointure ?",
-      "choix": [
-        "Le tri des lignes d'une table sur une colonne",
-        "La suppression des doublons dans une table",
-        "La fusion définitive de deux tables en une seule",
-        "Le rapprochement de deux tables sur un champ commun"
-      ],
-      "reponse": 3,
-      "explication": "Les noms de champs ont peu d'importance."
-    },
-    {
-      "question": "Que se passe-t-il si on oublie la condition de jointure dans un SELECT sur deux tables ?",
-      "choix": [
-        "Le SGBD joint automatiquement sur la clé primaire",
-        "Le SGBD renvoie uniquement la première table",
-        "Le SGBD renvoie toutes les combinaisons possibles",
-        "Le SGBD renvoie une erreur de syntaxe"
-      ],
-      "reponse": 2,
-      "explication": "Produit de toutes les lignes de l'une avec toutes celles de l'autre."
-    },
-    {
-      "question": "Dans la requête ci-dessous, quelle condition réalise la jointure ?\nSELECT nom_film, designation_genre FROM film, genre_film WHERE film.id_genre = genre_film.id_genre AND designation_genre = 'horreur'",
-      "choix": [
-        "FROM film, genre_film",
-        "SELECT nom_film, designation_genre",
-        "designation_genre = 'horreur'",
-        "film.id_genre = genre_film.id_genre"
-      ],
-      "reponse": 3,
-      "explication": "Égalité clé primaire / clé étrangère. La seconde condition filtre."
-    },
-    {
-      "question": "Dans cette même requête, à quoi sert designation_genre = 'horreur' ?",
-      "choix": [
-        "À joindre les tables film et genre_film",
-        "À trier les films par genre",
-        "À garder uniquement les films « horreur »",
-        "À afficher le genre de tous les films"
-      ],
-      "reponse": 2,
-      "explication": "C'est une condition de filtre ajoutée avec AND."
-    },
-    {
-      "question": "Quelle jointure faut-il pour obtenir le nom du réalisateur d'un film à partir de la table Films ?",
-      "choix": [
-        "Films.Id_realisateur = Realisateurs.Id_realisateur",
-        "Films.Id_genre = Realisateurs.Id_realisateur",
-        "Films.Id_film = Realisateurs.Id_realisateur",
-        "Films.Nom_film = Realisateurs.Nom_realisateur"
-      ],
-      "reponse": 0,
-      "explication": "Clé étrangère de Films = clé primaire de Realisateurs."
-    },
-    {
-      "question": "Pour savoir dans quels films joue un acteur, par quelle table faut-il passer ?",
-      "choix": [
-        "Par la table Genre_film, qui contient les désignations",
-        "Par la table Casting, qui relie Films et Acteurs",
-        "Par la table Commentaires, qui contient les avis",
-        "Par la table Realisateurs, qui contient les dates"
-      ],
-      "reponse": 1,
-      "explication": "Relation N : N entre Films et Acteurs."
-    },
-    {
-      "question": "Cas : un film a plusieurs acteurs et un acteur joue dans plusieurs films. Quelle relation ?",
-      "choix": [
-        "1 : N, avec clé étrangère dans Acteurs",
-        "1 : N, avec clé étrangère dans Films",
-        "N : N, avec une table de jonction",
-        "1 : 1, avec fusion des tables"
-      ],
-      "reponse": 2,
-      "explication": "Chaque côté peut avoir plusieurs correspondances."
-    },
-    {
-      "question": "Cas : un film a un seul réalisateur, mais un réalisateur peut avoir réalisé plusieurs films. Quelle relation ?",
-      "choix": [
-        "1 : N, avec l'identifiant du film dans Realisateurs",
-        "1 : 1, avec fusion des tables",
-        "N : N, avec une table de jonction",
-        "1 : N, avec l'identifiant du réalisateur dans Films"
-      ],
-      "reponse": 3,
-      "explication": "La clé étrangère se met côté N."
-    },
-    {
-      "question": "Cas : un client a un seul compte et un compte appartient à un seul client. Quelle relation ?",
-      "choix": [
-        "N : 1, avec fusion impossible",
-        "1 : 1, avec fusion possible",
-        "N : N, avec une table de jonction",
-        "1 : N, avec une clé étrangère côté 1"
-      ],
-      "reponse": 1,
-      "explication": "Même clé primaire dans les deux tables."
-    },
-    {
-      "question": "Pourquoi le champ Genre est-il rangé dans une table séparée Genre_film ?",
-      "choix": [
-        "Pour empêcher de joindre les tables entre elles",
-        "Pour que le genre ne puisse jamais être modifié",
-        "Pour ne pas répéter la désignation sur chaque film",
-        "Pour pouvoir saisir deux genres dans la même case"
-      ],
-      "reponse": 2,
-      "explication": "Films ne garde que Id_genre."
-    },
-    {
-      "question": "Comment sécurise-t-on l'accès à une base de données ?",
-      "choix": [
-        "Par l'absence de mise à jour pour éviter les bugs",
-        "Par un mot de passe simple facile à retenir",
-        "Par une adresse de base de données secrète et rien d'autre",
-        "Par login / mot de passe, mises à jour et interface sécurisée"
-      ],
-      "reponse": 3,
-      "explication": "Il faut aussi connaître l'adresse de la base."
-    },
-    {
-      "question": "Selon le cours, quelle est la cause d'intrusion la plus fréquente ?",
-      "choix": [
-        "Un virus installé sur le serveur (8 fois sur 10)",
-        "Un couple login / mot de passe trop simple",
-        "Une faille inconnue du SGBD (8 fois sur 10)",
-        "Une coupure de réseau (8 fois sur 10)"
-      ],
-      "reponse": 1,
-      "explication": "Les robots testent des dictionnaires de mots de passe."
-    },
-    {
-      "question": "Qu'est-ce qu'un mot de passe « fort » selon le cours ?",
-      "choix": [
-        "Un mot de passe avec minuscule, majuscule, chiffre, symbole",
-        "Un mot de passe identique pour tous les sites",
-        "Un mot de passe composé d'un mot du dictionnaire",
-        "Un mot de passe contenant sa date de naissance"
-      ],
-      "reponse": 0,
-      "explication": "Éviter 12345678, AZERTY, etc."
-    },
-    {
-      "question": "Que désigne le social engineering dans le cours ?",
-      "choix": [
-        "Concevoir un MCD avec les utilisateurs",
-        "Chiffrer les données personnelles d'une base",
-        "Récupérer des informations personnelles (réseaux sociaux) pour deviner un mot de passe",
-        "Programmer une interface d'administration"
-      ],
-      "reponse": 2,
-      "explication": "Date de naissance, ville, conjoint, nom du chien…"
-    },
-    {
-      "question": "Que font les robots et pirates avec les dictionnaires de données ?",
-      "choix": [
-        "Ils testent tous les mots du dictionnaire et les mots de passe connus",
-        "Ils effacent les tables pour libérer de la place",
-        "Ils chiffrent les données du serveur",
-        "Ils cherchent l'adresse de la base de données"
-      ],
-      "reponse": 0,
-      "explication": "Exemple : GODBLESSYOU, utilisé sur 1 serveur sur 10 dans les années 2000 aux États-Unis."
-    },
-    {
-      "question": "Pourquoi un outil développé en interne peut-il poser un problème de sécurité ?",
-      "choix": [
-        "Un outil interne ne peut pas accéder à la base",
-        "Un outil interne n'a pas besoin de mot de passe",
-        "Un mauvais développement peut permettre des actions non voulues, comme vider la base",
-        "Un outil interne est toujours plus sûr qu'un outil externe"
-      ],
-      "reponse": 2,
-      "explication": "Il ne faut pas pouvoir vider la base par erreur."
-    },
-    {
-      "question": "Peut-on garantir à 100 % la sécurité d'une base de données ?",
-      "choix": [
-        "Oui, avec un mot de passe fort et un antivirus",
-        "Non, aucune personne ni entreprise ne peut le garantir",
-        "Oui, si le SGBD est payant",
-        "Oui, si la base est hébergée dans une entreprise"
-      ],
-      "reponse": 1,
-      "explication": "Tout ce que l'homme fait, il peut le défaire."
-    },
-    {
-      "question": "Pourquoi la plupart des requêtes d'un site sont-elles écrites dans le code de l'outil ?",
-      "choix": [
-        "Pour éviter d'utiliser le langage SQL",
-        "Pour empêcher l'utilisateur de lire les données",
-        "Pour automatiser des saisies fastidieuses, souvent avec des arguments",
-        "Pour remplacer le SGBD par une page web"
-      ],
-      "reponse": 2,
-      "explication": "Exemple : trier selon une ville ou un moyen de paiement."
-    },
-    {
-      "question": "Pourquoi une requête simple fonctionne-t-elle sur tous les SGBD alors qu'une requête pointue peut nécessiter une adaptation ?",
-      "choix": [
-        "Parce que certaines fonctionnalités ont été développées selon le contexte de chaque SGBD",
-        "Parce que les requêtes simples sont ignorées par les SGBD",
-        "Parce que les requêtes pointues ne s'écrivent pas en SQL",
-        "Parce que chaque SGBD utilise un langage différent"
-      ],
-      "reponse": 0,
-      "explication": "Surtout au niveau de la syntaxe."
-    },
-    {
-      "question": "Pourquoi les SGBD sont-ils mis à jour en permanence ?",
-      "choix": [
-        "Pour augmenter la capacité des disques",
-        "Pour combler des failles de sécurité du code source",
-        "Pour changer le langage de requête",
-        "Pour supprimer les mots de passe"
-      ],
-      "reponse": 1,
-      "explication": "Éviter que quelqu'un profite d'un bug pour accéder aux données."
-    },
-    {
-      "question": "Cas : on veut afficher les films d'horreur avec leur genre. Quelle requête est correcte ?",
-      "choix": [
-        "SELECT nom_film, designation_genre FROM film, genre_film WHERE film.id_genre = genre_film.id_genre AND designation_genre = 'horreur'",
-        "SELECT * FROM genre_film WHERE id_genre = horreur",
-        "SELECT nom_film FROM film WHERE designation_genre = 'horreur'",
-        "SELECT nom_film, designation_genre FROM film, genre_film"
-      ],
-      "reponse": 0,
-      "explication": "Il faut la jointure et le filtre."
-    },
-    {
-      "question": "Cas : la requête SELECT nom_film, designation_genre FROM film, genre_film renvoie un très grand nombre de lignes. Pourquoi ?",
-      "choix": [
-        "La clé primaire est manquante dans film",
-        "Il n'y a pas de condition de jointure, donc toutes les combinaisons apparaissent",
-        "Le SGBD a dupliqué les films dans la base",
-        "Le SGBD n'accepte pas deux tables dans FROM"
-      ],
-      "reponse": 1,
-      "explication": "Absence de jointure."
-    },
-    {
-      "question": "Cas : on veut les films sortis après 2010 triés par nom. Quelle requête ?",
-      "choix": [
-        "SELECT nom_film FROM films WHERE annee > 2010 ORDER BY nom_film",
-        "SELECT nom_film FROM films ORDER BY annee > 2010",
-        "SELECT nom_film WHERE annee > 2010 FROM films",
-        "SELECT * FROM films ORDER BY WHERE annee > 2010"
-      ],
-      "reponse": 0,
-      "explication": "L'ordre est SELECT, FROM, WHERE, ORDER BY."
-    },
-    {
-      "question": "Quelle instruction VBA sélectionne la cellule A1 ?",
-      "choix": [
-        "Range(\"A1\").Select",
-        "Select(\"A1\").Range",
-        "Range[A1].Select",
-        "Cell(\"A1\").Select"
-      ],
-      "reponse": 0,
-      "explication": "Diapo « la sélection » : Range(\"A1\").select."
-    },
-    {
-      "question": "Quelle instruction VBA sélectionne le tableau allant de A1 à B8 ?",
-      "choix": [
-        "Cells(\"A1:B8\").Open",
-        "Range(\"A1:B8\").Select",
-        "Range(\"A1;B8\").Select",
-        "Range(A1:B8).Value"
-      ],
-      "reponse": 1,
-      "explication": "On met la plage entre guillemets, avec deux-points entre les cellules."
-    },
-    {
-      "question": "Que sélectionne l'instruction Cells(10,4).Select ?",
-      "choix": [
-        "La cellule de la colonne 10, ligne 4",
-        "La cellule de la ligne 10, colonne 4",
-        "Les cellules de la ligne 10 à la ligne 4",
-        "La cellule nommée Cells10 de la feuille 4"
-      ],
-      "reponse": 1,
-      "explication": "Cells(ligne, colonne) : ici D10."
-    },
-    {
-      "question": "Quelle instruction est équivalente à Range(\"C2\").Select ?",
-      "choix": [
-        "Cells(2,C).Select",
-        "Cells(C,2).Select",
-        "Cells(2,3).Select",
-        "Cells(3,2).Select"
-      ],
-      "reponse": 2,
-      "explication": "C2 = ligne 2, colonne 3, donc Cells(2,3)."
-    },
-    {
-      "question": "Quel est le type d'une variable VBA non déclarée par Dim ?",
-      "choix": [
-        "Variant, le type par défaut qui accepte tout type de données",
-        "Integer, le type entier habituel d'Excel",
-        "Object, le type des objets Microsoft",
-        "String, le type texte par défaut"
-      ],
-      "reponse": 0,
-      "explication": "Le Variant est le type par défaut quand la variable n'est pas déclarée."
-    },
-    {
-      "question": "Quel type de variable choisir pour stocker un texte, par exemple un nom ?",
-      "choix": [
-        "Variant, car il accepte les nombres",
-        "Object",
-        "Byte",
-        "String"
-      ],
-      "reponse": 3,
-      "explication": "String = Texte, symbole $."
-    },
-    {
-      "question": "Quel type de variable ne peut prendre que les valeurs True ou False ?",
-      "choix": [
-        "Currency",
-        "Boolean",
-        "Variant",
-        "Byte"
-      ],
-      "reponse": 1,
-      "explication": "Boolean = vrai ou faux."
-    },
-    {
-      "question": "Quel type de variable stocke une date et une heure ?",
-      "choix": [
-        "Date",
-        "String",
-        "Single",
-        "Object"
-      ],
-      "reponse": 0,
-      "explication": "Dans le TP : Dim dateValue As Date."
-    },
-    {
-      "question": "Un salarié a travaillé 40 000 minutes dans le mois. Que faire avec le type Integer ?",
-      "choix": [
-        "Choisir Byte, qui va jusqu'à 255",
-        "Garder Integer, qui accepte jusqu'à 2 milliards",
-        "Choisir plutôt Long, car Integer s'arrête à 32 767",
-        "Choisir Boolean, qui accepte tous les nombres"
-      ],
-      "reponse": 2,
-      "explication": "Integer : de −32 768 à 32 767. Long : jusqu'à 2 147 483 647."
-    },
-    {
-      "question": "Quelle est la différence entre Single et Double ?",
-      "choix": [
-        "Single sert au texte, Double aux nombres",
-        "Double couvre une plage de valeurs bien plus large",
-        "Single est entier, Double est décimal",
-        "Double ne gère que les dates"
-      ],
-      "reponse": 1,
-      "explication": "Les deux sont à virgule flottante."
-    },
-    {
-      "question": "Quel type convient pour un montant en euros à décimale fixe ?",
-      "choix": [
-        "Byte",
-        "Date",
-        "Currency",
-        "Boolean"
-      ],
-      "reponse": 2,
-      "explication": "Currency : nombre à décimale fixe, symbole @."
-    },
-    {
-      "question": "Quels types de variable VBA sont numériques ?",
-      "choix": [
-        "Currency",
-        "Integer",
-        "Double",
-        "String",
-        "Byte",
-        "Boolean"
-      ],
-      "reponse": [
-        "Byte",
-        "Integer",
-        "Currency",
-        "Double"
-      ],
-      "explication": "Numériques : Byte, Integer, Long, Currency, Single, Double. String = texte, Boolean = vrai/faux."
-    },
-    {
-      "question": "Quel symbole correspond à une variable de type String ?",
-      "choix": [
-        "Le dollar $",
-        "Le point d'exclamation !",
-        "Le pourcentage %",
-        "Le dièse #"
-      ],
-      "reponse": 0,
-      "explication": "% = Integer, & = Long, @ = Currency, ! = Single, # = Double, $ = String."
-    },
-    {
-      "question": "Quel symbole correspond à une variable de type Integer ?",
-      "choix": [
-        "Le arobase @",
-        "Le pourcentage %",
-        "Le dollar $",
-        "L'esperluette &"
-      ],
-      "reponse": 1,
-      "explication": "% = Integer, & = Long."
-    },
-    {
-      "question": "À quoi sert la partie Else dans If … Then … Else … End If ?",
-      "choix": [
-        "À tester une seconde condition en plus de la première",
-        "À exécuter des instructions quand la condition est fausse",
-        "À arrêter la macro quand la condition est vraie",
-        "À répéter les instructions tant que la condition est vraie"
-      ],
-      "reponse": 1,
-      "explication": "If condition Then (vrai) / Else (faux) / End If."
-    },
-    {
-      "question": "Cas : a vaut 45. Que fait ce code ?\nIf a > 60 Then\n  a = InputBox(\"Nombre d'heures ?\")\nElse\n  MsgBox(\"Vous avez travaillé moins de 60 heures\")\nEnd If",
-      "choix": [
-        "Il redemande le nombre d'heures",
-        "Il ferme la macro sans message",
-        "Il affiche le message « moins de 60 heures »",
-        "Il efface la cellule contenant a"
-      ],
-      "reponse": 2,
-      "explication": "a > 60 est faux : on passe dans le Else."
-    },
-    {
-      "question": "Cas : a vaut 70 au départ. Que fait ce code ?\nWhile a > 60\n  MsgBox(\"Plus de 60 heures\")\n  a = InputBox(\"Nombre d'heures ?\")\nWend",
-      "choix": [
-        "Il remplace a par 60 puis continue",
-        "Il ne fait rien car a est un nombre",
-        "Il affiche le message et redemande a tant que a dépasse 60",
-        "Il affiche le message une seule fois puis sort"
-      ],
-      "reponse": 2,
-      "explication": "Boucle tant que, avec vérification à l'infini."
-    },
-    {
-      "question": "Quel opérateur VBA signifie « est différent de » ?",
-      "choix": [
-        "=<",
-        "!=",
-        "==",
-        "<>"
-      ],
-      "reponse": 3,
-      "explication": "Comparaisons : =, <>, <, <=, >, >=."
-    },
-    {
-      "question": "Quelle condition VBA traduit « au moins 35 heures » ?",
-      "choix": [
-        "h =< 35",
-        "h > 35",
-        "h >= 35",
-        "h <> 35"
-      ],
-      "reponse": 2,
-      "explication": "« Au moins » = plus grand ou égal."
-    },
-    {
-      "question": "Que représente la syntaxe MsgBox([TEXTE], [BOUTONS], [TITRE]) ?",
-      "choix": [
-        "Les trois arguments possibles : le texte, les boutons et le titre",
-        "Trois cellules modifiées par la boîte de dialogue",
-        "Trois types de variables acceptés par MsgBox",
-        "Trois boîtes de message affichées à la suite"
-      ],
-      "reponse": 0,
-      "explication": "MsgBox(\"montexte\") est la version simple."
-    },
-    {
-      "question": "Quel argument de MsgBox affiche les boutons Oui et Non ?",
-      "choix": [
-        "vbYesNo",
-        "vbQuestion",
-        "vbOKOnly",
-        "vbTitle"
-      ],
-      "reponse": 0,
-      "explication": "On teste ensuite la réponse avec = vbYes."
-    },
-    {
-      "question": "Cas : l'utilisateur clique sur Non dans ce code. Que se passe-t-il ?\nIf MsgBox(\"Effacer A1 ?\", vbYesNo, \"Confirmation\") = vbYes Then\n  Range(\"A1\").ClearContents\n  MsgBox(\"A1 a été effacé !\")\nEnd If",
-      "choix": [
-        "Rien : A1 n'est pas effacé et aucun message ne s'affiche",
-        "A1 n'est pas effacé et un message d'erreur s'affiche",
-        "A1 est effacé mais sans message",
-        "La macro redemande la confirmation"
-      ],
-      "reponse": 0,
-      "explication": "La condition = vbYes est fausse, donc tout le bloc est ignoré."
-    },
-    {
-      "question": "Quelle instruction efface le contenu de la cellule A1 ?",
-      "choix": [
-        "Range(\"A1\").Remove",
-        "Range(\"A1\").ClearContents",
-        "Range(\"A1\").Delete",
-        "Clear(\"A1\").Range"
-      ],
-      "reponse": 1,
-      "explication": "ClearContents efface le contenu de la cellule."
-    },
-    {
-      "question": "Cas : on veut demander confirmation avant d'effacer la cellule de la prime. Quelle structure ?",
-      "choix": [
-        "Dim prime As Boolean, puis ClearContents",
-        "While MsgBox(\"...\") = vbNo, puis ClearContents",
-        "Sheets(\"Prime\").Select, puis ClearContents",
-        "If MsgBox(\"...\", vbYesNo, \"...\") = vbYes Then, puis ClearContents"
-      ],
-      "reponse": 3,
-      "explication": "Exemple de la diapo : demander d'effacer le contenu d'une cellule."
-    },
-    {
-      "question": "Quels arguments peut contenir un InputBox complet ?",
-      "choix": [
-        "La valeur par défaut",
-        "Les boutons",
-        "Le titre",
-        "Le texte"
-      ],
-      "reponse": [
-        "Le texte",
-        "Le titre",
-        "La valeur par défaut"
-      ],
-      "explication": "InputBox(\"Texte ?\", \"Titre\", \"Valeur par défaut\"). Les boutons sont propres à MsgBox."
-    },
-    {
-      "question": "Comment une macro VBA est-elle encadrée dans le code ?",
-      "choix": [
-        "Elle commence par Sub nom() et se termine par End Sub",
-        "Elle commence par If nom et se termine par End If",
-        "Elle commence par Dim nom et se termine par Wend",
-        "Elle commence par Macro nom et se termine par End"
-      ],
-      "reponse": 0,
-      "explication": "Exemple : Sub effacer_A1() … End Sub."
-    },
-    {
-      "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nRange(A1).Select",
-      "choix": [
-        "Invalide : Range ne sélectionne que des plages de plusieurs cellules",
-        "Invalide : A1 n'est pas entre guillemets",
-        "Invalide : Select doit s'écrire en majuscules",
-        "Valide : il sélectionne la cellule A1"
-      ],
-      "reponse": 1,
-      "explication": "En VBA, l'adresse de la cellule est un texte : Range(\"A1\").Select. Sans guillemets, A1 est lu comme une variable."
-    },
-    {
-      "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub aller_feuille3()\n  Sheets(\"Feuil3\").Select\n  Range(\"A1:B8\").Select\nEnd Sub",
-      "choix": [
-        "Invalide : Sheets doit venir après Range",
-        "Invalide : une plage s'écrit avec un point-virgule",
-        "Valide : la feuille et la plage sont entre guillemets",
-        "Invalide : on ne peut pas sélectionner une feuille"
-      ],
-      "reponse": 2,
-      "explication": "Diapo « la sélection » : Sheets(\"Feuil3\").select puis Range(\"A1:B8\").select."
-    },
-    {
-      "question": "Que se passe-t-il à l'exécution de ce code ?\nDim h As Byte\nh = 300",
-      "choix": [
-        "Une erreur : Byte ne stocke que du texte",
-        "Une erreur : 300 dépasse la limite de 255 d'un Byte",
-        "Aucune erreur : h vaut alors 255",
-        "Aucune erreur : h vaut bien 300"
-      ],
-      "reponse": 1,
-      "explication": "Byte = entier de 0 à 255. Au-delà, VBA renvoie une erreur de dépassement de capacité."
-    },
-    {
-      "question": "Que se passe-t-il à l'exécution de ce code ?\nDim n As Integer\nn = \"bonjour\"",
-      "choix": [
-        "Une erreur : la variable n n'a pas été déclarée avant utilisation",
-        "Une erreur : un texte ne peut pas aller dans un Integer",
-        "Aucune erreur : n vaut « bonjour »",
-        "Aucune erreur : n vaut 0"
-      ],
-      "reponse": 1,
-      "explication": "Integer = nombre entier. Pour du texte il faut un String (symbole $)."
-    },
-    {
-      "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  Dim a As Integer\n  a = 70\n  If a > 60 Then\n    MsgBox(\"Trop d'heures\")\nEnd Sub",
-      "choix": [
-        "Valide : End If est facultatif",
-        "Invalide : MsgBox ne peut pas être dans un If",
-        "Invalide : il manque End If pour fermer le bloc If",
-        "Invalide : il manque Else avant End Sub"
-      ],
-      "reponse": 2,
-      "explication": "Structure : If … Then … Else … End If. Le bloc doit toujours être refermé par End If."
-    },
-    {
-      "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  Dim a As Integer\n  a = 70\n  If a > 60\n    MsgBox(\"Trop d'heures\")\n  End If\nEnd Sub",
-      "choix": [
-        "Invalide : Dim doit se placer après le If",
-        "Valide : Then n'est utile qu'avec Else",
-        "Invalide : il manque Then à la fin de la ligne du If",
-        "Invalide : il manque Else après le MsgBox pour traiter le cas contraire"
-      ],
-      "reponse": 2,
-      "explication": "If [condition] Then : le mot Then est obligatoire (« si condition validée ALORS »)."
-    },
-    {
-      "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  Dim a As Integer\n  a = InputBox(\"Heures ?\")\n  if a > 60 then\n    a = InputBox(\"Nouvelle valeur ?\")\n  else\n    msgbox(\"Moins de 60 heures\")\n  end if\nEnd Sub",
-      "choix": [
-        "Valide : VBA ne distingue pas majuscules et minuscules",
-        "Invalide : MsgBox s'écrit toujours avec un B majuscule",
-        "Invalide : if et else ne s'emploient pas ensemble",
-        "Invalide : If, Then et Else doivent être en majuscules"
-      ],
-      "reponse": 0,
-      "explication": "La diapo elle-même écrit « If a>60 then … Else … End If » avec des casses mélangées : l'éditeur corrige la casse seul."
-    },
-    {
-      "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  Dim a As Integer\n  a = 70\n  If a != 60 Then\n    MsgBox(\"Différent de 60\")\n  End If\nEnd Sub",
-      "choix": [
-        "Valide : != est le symbole de la différence",
-        "Invalide : une condition ne peut pas contenir de chiffre",
-        "Invalide : il manque Else après la condition",
-        "Invalide : « différent de » s'écrit <> et non !="
-      ],
-      "reponse": 3,
-      "explication": "Comparaisons VBA : =, <>, <, <=, >, >=."
-    },
-    {
-      "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  Dim a As Integer\n  a = 60\n  While a == 60\n    a = InputBox(\"Nouvelle valeur ?\")\n  Wend\nEnd Sub",
-      "choix": [
-        "Valide : == compare deux valeurs en VBA",
-        "Invalide : InputBox est interdit dans un While",
-        "Invalide : « est égal à » s'écrit = et non ==",
-        "Invalide : il manque Then après la condition"
-      ],
-      "reponse": 2,
-      "explication": "En VBA, le signe = sert à la fois à comparer et à affecter. == n'existe pas."
-    },
-    {
-      "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  Dim a As Integer\n  a = 70\n  While a > 60\n    MsgBox(\"Plus de 60 heures\")\n    a = InputBox(\"Nouvelle valeur ?\")\nEnd Sub",
-      "choix": [
-        "Valide : Wend est facultatif",
-        "Invalide : il manque Then à la fin du While",
-        "Invalide : il manque Wend pour fermer la boucle While",
-        "Invalide : il faut remplacer While par If pour contrôler la valeur saisie"
-      ],
-      "reponse": 2,
-      "explication": "Boucle tant que : While [condition] … Wend."
-    },
-    {
-      "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  Dim a As Integer\n  a = 70\n  While a > 60 Then\n    a = InputBox(\"Nouvelle valeur ?\")\n  Wend\nEnd Sub",
-      "choix": [
-        "Invalide : Then s'emploie avec If, pas avec While",
-        "Valide : Then est obligatoire après While",
-        "Invalide : a > 60 n'est pas une condition",
-        "Invalide : Wend doit s'écrire End While"
-      ],
-      "reponse": 0,
-      "explication": "If … Then, mais While … Wend sans Then."
-    },
-    {
-      "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  Dim a As Integer\n  a = 70\n  While a > 60\n    MsgBox(\"Plus de 60 heures\")\n  End While\nEnd Sub",
-      "choix": [
-        "Valide : End While ferme bien une boucle While",
-        "Invalide : MsgBox est interdit dans un While",
-        "Invalide : il manque Then après la condition",
-        "Invalide : la boucle se termine par Wend, pas par End While"
-      ],
-      "reponse": 3,
-      "explication": "End While existe dans d'autres langages (VB.NET), mais en VBA la boucle se ferme par Wend."
-    },
-    {
-      "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  Dim a As Integer\n  a = 70\n  While a > 60\n    MsgBox(\"Plus de 60 heures\")\n  Wend\nEnd Sub",
-      "choix": [
-        "Valide : la boucle s'arrête après le premier message",
-        "Invalide : a vaut 70, donc la condition du While est fausse dès le départ",
-        "Valide, mais boucle infinie : a n'est jamais redemandé",
-        "Invalide : un While doit contenir un InputBox"
-      ],
-      "reponse": 2,
-      "explication": "Le code est correct dans sa syntaxe, mais a ne change jamais : il manque a = InputBox(...) dans la boucle."
-    },
-    {
-      "question": "On veut refuser toute valeur de h hors de 0 à 60. Que vaut ce code ?\nWhile h > 60 And h < 0\n  h = InputBox(\"Nouvelle valeur ?\")\nWend",
-      "choix": [
-        "Valide : il refuse bien les valeurs hors de 0 à 60",
-        "Invalide : And ne s'emploie pas dans un While",
-        "Valide, mais inutile : h ne peut pas être > 60 et < 0",
-        "Invalide : il faut écrire h > 60 And h > 0"
-      ],
-      "reponse": 2,
-      "explication": "Il faut Or : While (h > 60 Or h < 0). Avec And, la condition n'est jamais vraie et la boucle ne s'exécute jamais."
-    },
-    {
-      "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  Dim a As Integer\n  a = 70\n  If a > 60 Then\n    MsgBox(\"Trop d'heures\")\n  End If\n  Else\n    MsgBox(\"Ok\")\nEnd Sub",
-      "choix": [
-        "Invalide : MsgBox ne peut apparaître qu'une seule fois dans une macro",
-        "Invalide : Else est placé après End If, hors du bloc If",
-        "Invalide : Else doit toujours précéder Then",
-        "Valide : Else peut suivre End If"
-      ],
-      "reponse": 1,
-      "explication": "Else doit se trouver entre If … Then et End If."
-    },
-    {
-      "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nMsgBox(\"Effacer A1 ?\", \"Confirmation\", vbYesNo)",
-      "choix": [
-        "Valide : l'ordre des arguments est libre",
-        "Invalide : l'ordre est texte, boutons, titre",
-        "Invalide : MsgBox n'accepte qu'un argument",
-        "Invalide : vbYesNo n'existe pas en VBA"
-      ],
-      "reponse": 1,
-      "explication": "Syntaxe : MsgBox([TEXTE], [BOUTONS], [TITRE]). Ici le titre est à la place des boutons."
-    },
-    {
-      "question": "Ce code est-il valide ? Si non, quelle est la cause ?\na = InputBox(\"Texte ?\" \"Titre\")",
-      "choix": [
-        "Valide : les arguments se séparent par un espace",
-        "Invalide : il manque une virgule entre les deux arguments",
-        "Invalide : InputBox n'accepte pas de titre",
-        "Invalide : il manque une valeur par défaut"
-      ],
-      "reponse": 1,
-      "explication": "Syntaxe : InputBox(\"Texte ?\", \"Titre\", \"Valeur par défaut\")."
-    },
-    {
-      "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub effacer_A1()\n  Range(\"A1\").ClearContent\nEnd Sub",
-      "choix": [
-        "Invalide : la méthode s'appelle ClearContents, avec un s",
-        "Invalide : il manque une confirmation par MsgBox",
-        "Invalide : Range ne peut pas viser une seule cellule",
-        "Valide : ClearContent efface le contenu de A1"
-      ],
-      "reponse": 0,
-      "explication": "Instruction de la diapo : Range(\"A1\").ClearContents."
-    },
-    {
-      "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub effacer_A1()\n  Range(\"A1\").ClearContents\n  MsgBox(\"A1 a été effacé !\")",
-      "choix": [
-        "Invalide : MsgBox doit précéder ClearContents",
-        "Invalide : il manque End Sub pour fermer la macro",
-        "Valide : End Sub est facultatif",
-        "Invalide : il manque un If avant ClearContents"
-      ],
-      "reponse": 1,
-      "explication": "Une macro est encadrée par Sub nom() … End Sub."
-    },
-    {
-      "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub effacer A1()\n  Range(\"A1\").ClearContents\nEnd Sub",
-      "choix": [
-        "Invalide : ClearContents doit s'écrire en deux mots séparés par un point",
-        "Valide : un nom de macro peut contenir un espace",
-        "Invalide : le nom de la macro contient un espace",
-        "Invalide : il manque un argument entre les parenthèses de la macro"
-      ],
-      "reponse": 2,
-      "explication": "Un nom de macro ou de variable ne contient pas d'espace (utiliser _ comme dans effacer_A1)."
-    },
-    {
-      "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  Dim 1semaine As Integer\n  1semaine = 35\nEnd Sub",
-      "choix": [
-        "Valide : le nom d'une variable est libre",
-        "Invalide : il manque le symbole % après Integer",
-        "Invalide : Integer ne peut stocker que des nombres négatifs ou nuls",
-        "Invalide : un nom de variable ne peut pas commencer par un chiffre"
-      ],
-      "reponse": 3,
-      "explication": "Un nom de variable commence par une lettre (hSem1, par exemple)."
-    },
-    {
-      "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  MsgBox(\"Vous avez travaillé plus de 60 heures)\nEnd Sub",
-      "choix": [
-        "Invalide : il manque un titre à la boîte",
-        "Invalide : le guillemet fermant du texte est oublié",
-        "Invalide : MsgBox ne prend pas de texte",
-        "Valide : un seul guillemet suffit"
-      ],
-      "reponse": 1,
-      "explication": "Le texte d'un MsgBox est entouré de guillemets, ouverts et fermés."
-    },
-    {
-      "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nRange(\"A1\").Select\nMsgBox(\"Cellule A1 sélectionnée\")",
-      "choix": [
-        "Invalide : ces instructions sont écrites hors d'une macro Sub … End Sub",
-        "Invalide : MsgBox doit toujours précéder l'instruction Select dans une macro",
-        "Invalide : Select ne peut se trouver que dans un bloc If … End If",
-        "Valide : on peut écrire des instructions sans Sub"
-      ],
-      "reponse": 0,
-      "explication": "Toute instruction VBA doit se trouver dans une procédure encadrée par Sub … End Sub."
-    },
-    {
-      "question": "Un utilisateur saisit « abc » dans la boîte de ce code. Que se passe-t-il ?\nDim a As Integer\na = InputBox(\"Nombre d'heures ?\")",
-      "choix": [
-        "Une erreur : InputBox n'existe pas",
-        "Aucune erreur : a vaut 0",
-        "Aucune erreur : a vaut « abc »",
-        "Une erreur : un texte ne peut pas aller dans un Integer"
-      ],
-      "reponse": 3,
-      "explication": "InputBox renvoie ce que l'utilisateur tape. Un texte non numérique dans une variable Integer provoque une erreur."
-    },
-    {
-      "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  Dim d As Date\n  d = InputBox(\"Date ?\")\n  While d > Date\n    MsgBox(\"Date postérieure à aujourd'hui\")\n    d = InputBox(\"Nouvelle date ?\")\n  Wend\nEnd Sub",
-      "choix": [
-        "Invalide : il faut déclarer d en String",
-        "Invalide : une variable Date ne se compare pas avec >",
-        "Invalide : Date ne s'emploie pas dans un While",
-        "Valide : Date renvoie la date du jour, la boucle se ferme par Wend"
-      ],
-      "reponse": 3,
-      "explication": "Date = date du jour en VBA. Contrôle vu en TP : While dateValue > Date."
-    },
-    {
-      "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub effacer_prime()\n  If MsgBox(\"Effacer la prime ?\", vbYesNo, \"Confirmation\") = vbYes Then\n    Range(\"J12\").ClearContents\n    MsgBox(\"La prime a été effacée !\")\n  End If\nEnd Sub",
-      "choix": [
-        "Invalide : ClearContents est interdit dans un If",
-        "Invalide : vbYes ne peut pas être comparé à MsgBox",
-        "Invalide : il manque un Else pour gérer le cas où l'utilisateur clique sur Non",
-        "Valide : il efface J12 seulement si l'utilisateur clique sur Oui"
-      ],
-      "reponse": 3,
-      "explication": "Même structure que l'exemple de la diapo (effacer_A1) : MsgBox(..., vbYesNo, ...) = vbYes."
-    },
-    {
-      "question": "Ce code est valide. Que se passe-t-il si l'utilisateur clique sur Non ?\nIf MsgBox(\"Effacer A1 ?\", vbYesNo, \"Confirmation\") Then\n  Range(\"A1\").ClearContents\nEnd If",
-      "choix": [
-        "Le message se ferme et la macro redemande",
-        "A1 est effacé quand même : la réponse n'est pas comparée à vbYes",
-        "A1 n'est pas effacé : Non rend la condition fausse",
-        "Une erreur s'affiche : il manque = vbYes"
-      ],
-      "reponse": 1,
-      "explication": "Oui et Non renvoient tous deux une valeur non nulle, donc la condition est toujours vraie. Il faut écrire = vbYes."
-    },
-    {
-      "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  a = InputBox(\"Nombre d'heures ?\")\n  If a > 60 Then\n    MsgBox(\"Plus de 60 heures\")\n  End If\nEnd Sub",
-      "choix": [
-        "Invalide : a doit être un Integer pour un If",
-        "Invalide : une variable ne se crée pas avec InputBox",
-        "Invalide : toute variable doit être déclarée avec Dim",
-        "Valide : a, non déclarée, est un Variant, le type par défaut"
-      ],
-      "reponse": 3,
-      "explication": "Diapo « les variables » : Variant = type par défaut si la variable n'est pas déclarée."
-    },
-    {
-      "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  Dim a As Integer\n  Dim a As Integer\n  a = 35\nEnd Sub",
-      "choix": [
-        "Valide : Dim peut être répété à volonté",
-        "Invalide : une variable se déclare après sa valeur",
-        "Invalide : Integer ne peut pas stocker une valeur supérieure à 30",
-        "Invalide : la variable a est déclarée deux fois"
-      ],
-      "reponse": 3,
-      "explication": "Une variable ne se déclare qu'une fois par Dim dans une même macro."
-    },
-    {
-      "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  Dim a As Integr\n  a = 35\nEnd Sub",
-      "choix": [
-        "Invalide : le type s'écrit avec le symbole %",
-        "Invalide : Dim doit être suivi de Variant",
-        "Invalide : le type Integr n'existe pas, c'est Integer",
-        "Valide : VBA corrige seul les fautes de type"
-      ],
-      "reponse": 2,
-      "explication": "Types possibles : Byte, Integer, Long, Currency, Single, Double, String, Date, Boolean, Object, Variant."
-    },
-    {
-      "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  Dim ok As Boolean\n  ok = \"oui\"\nEnd Sub",
-      "choix": [
-        "Invalide : ok est un mot réservé de VBA",
-        "Invalide : Boolean ne s'emploie que dans un If",
-        "Valide : un Boolean accepte tout texte",
-        "Invalide : un Boolean ne vaut que True ou False"
-      ],
-      "reponse": 3,
-      "explication": "Boolean = True (vrai) ou False (faux)."
-    },
-    {
-      "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  Dim a As Integer\n  a = InputBox(\"Numéro du salarié ?\")\n  Range(\"J11\") = a\nEnd Sub",
-      "choix": [
-        "Invalide : on ne peut pas écrire a dans une cellule",
-        "Invalide : Range(\"J11\") exige l'instruction .Select",
-        "Invalide : InputBox ne peut pas alimenter une variable",
-        "Valide : la saisie est stockée dans a, puis écrite en J11"
-      ],
-      "reponse": 3,
-      "explication": "Extrait du TP : InputBox pour saisir le numéro, Range(\"J11\") = a pour l'écrire dans la feuille."
-    },
-    {
-      "question": "Ce code contient plusieurs erreurs. Lesquelles ?\nSub test()\n  Dim h As Integer\n  If h != 60 Then\n    MsgBox(\"Erreur)\n  End If\nEnd Sub",
-      "choix": [
-        "Dim doit être placé après le If",
-        "Il manque Then après la condition",
-        "L'opérateur != n'existe pas, il faut <>",
-        "Le guillemet fermant du message est oublié",
-        "Il manque End Sub à la fin du code"
-      ],
-      "reponse": [
-        "L'opérateur != n'existe pas, il faut <>",
-        "Le guillemet fermant du message est oublié"
-      ],
-      "explication": "Erreur 1 : != n'existe pas en VBA, « différent de » s'écrit <>. Erreur 2 : le texte du MsgBox n'est pas refermé. Then, End If et End Sub sont bien présents."
-    },
-    {
-      "question": "Ce code contient plusieurs erreurs. Lesquelles ?\nSub verif()\n  Dim a As Integer\n  a = 70\n  If a > 60\n    MsgBox(\"Trop d'heures\")\n  Else\n    MsgBox(\"Ok\")\nEnd Sub",
-      "choix": [
-        "Dim est mal placé avant le If",
-        "Else ne peut pas suivre un MsgBox",
-        "Il manque Then après la condition",
-        "Il manque End Sub à la fin",
-        "Il manque End If pour fermer le bloc"
-      ],
-      "reponse": [
-        "Il manque Then après la condition",
-        "Il manque End If pour fermer le bloc"
-      ],
-      "explication": "If [condition] Then … Else … End If : ici Then et End If sont oubliés. Else est bien placé et End Sub est présent."
-    },
-    {
-      "question": "Quelles instructions VBA sont valides ?",
-      "choix": [
-        "Range(\"C2\").Select",
-        "Range(A1:B8).Select",
-        "Sheets(\"Feuil3\").Select",
-        "Cells(10;4).Select",
-        "Sheets(Feuil3).Select",
-        "Cells(10,4).Select"
-      ],
-      "reponse": [
-        "Range(\"C2\").Select",
-        "Cells(10,4).Select",
-        "Sheets(\"Feuil3\").Select"
-      ],
-      "explication": "Les adresses et noms de feuille sont des textes entre guillemets, et les arguments de Cells se séparent par une virgule : Cells(ligne, colonne)."
-    },
-    {
-      "question": "Quelles conditions sont valides en VBA ?",
-      "choix": [
-        "a >= 60",
-        "a <> 60",
-        "a == 60",
-        "a <= 60",
-        "a != 60"
-      ],
-      "reponse": [
-        "a <> 60",
-        "a >= 60",
-        "a <= 60"
-      ],
-      "explication": "Comparaisons : =, <>, <, <=, >, >=. Les formes != et == n'existent pas en VBA."
-    },
-    {
-      "question": "Quel code permet de déclarer une variable h de type entier ?",
-      "choix": [
-        "Dim h = Integer",
-        "Dim h As Integer",
-        "Dim h Integer",
-        "Dim Integer h"
-      ],
-      "reponse": 1,
-      "explication": "Syntaxe : Dim nom As Type. Exemple de la diapo : Dim a as integer."
-    },
-    {
-      "question": "Quel code permet de stocker un montant en euros à décimale fixe dans une variable prix ?",
-      "choix": [
-        "Dim prix As String",
-        "Dim prix As Boolean",
-        "Dim prix As Currency",
-        "Dim prix As Byte"
-      ],
-      "reponse": 2,
-      "explication": "Currency = nombre à décimale fixe (symbole @). Byte = entier de 0 à 255, Boolean = vrai/faux, String = texte."
-    },
-    {
-      "question": "Quel code permet de déclarer une variable ok qui ne vaut que vrai ou faux ?",
-      "choix": [
-        "Dim ok As True",
-        "Dim ok As Boolean",
-        "Dim ok As Bool",
-        "Dim ok = Boolean"
-      ],
-      "reponse": 1,
-      "explication": "Le type s'appelle Boolean : True (vrai) ou False (faux)."
-    },
-    {
-      "question": "Quel code permet d'écrire la valeur 35 dans la cellule B2 ?",
-      "choix": [
-        "35 = Range(\"B2\")",
-        "Range(\"B2\") = 35",
-        "Range(\"B2\") == 35",
-        "Range(B2) = 35"
-      ],
-      "reponse": 1,
-      "explication": "Même principe que Range(\"J11\") = a dans le TP : adresse entre guillemets, puis =, puis la valeur."
-    },
-    {
-      "question": "Quel code permet de demander à l'utilisateur un nombre d'heures et le stocker dans h ?",
-      "choix": [
-        "h = InputBox(Nombre d'heures ?)",
-        "InputBox(\"Nombre d'heures ?\")",
-        "h = InputBox(\"Nombre d'heures ?\")",
-        "h = MsgBox(\"Nombre d'heures ?\")"
-      ],
-      "reponse": 2,
-      "explication": "InputBox demande une valeur, MsgBox informe seulement. La réponse se range dans la variable à gauche du signe =."
-    },
-    {
-      "question": "Quel code permet d'ouvrir une boîte de saisie avec le texte « Heures ? », le titre « Semaine 1 » et la valeur par défaut 35 ?",
-      "choix": [
-        "InputBox(\"Heures ?\" \"Semaine 1\" 35)",
-        "InputBox(Heures ?, Semaine 1, 35)",
-        "InputBox(\"Heures ?\", \"Semaine 1\", 35)",
-        "InputBox(\"Heures ?\";\"Semaine 1\";35)"
-      ],
-      "reponse": 2,
-      "explication": "Syntaxe : InputBox(\"Texte ?\", \"Titre\", \"Valeur par défaut\"), avec des virgules entre les arguments."
-    },
-    {
-      "question": "Quel code permet de poser la question « Continuer ? » avec les boutons Oui et Non et le titre « Confirmation » ?",
-      "choix": [
-        "MsgBox(\"Continuer ?\", vbYesNo, \"Confirmation\")",
-        "MsgBox(vbYesNo, \"Continuer ?\")",
-        "MsgBox(\"Continuer ?\", vbYesNo \"Confirmation\")",
-        "MsgBox(\"Continuer ?\", \"Confirmation\")"
-      ],
-      "reponse": 0,
-      "explication": "Syntaxe : MsgBox([TEXTE], [BOUTONS], [TITRE]). L'ordre est imposé."
-    },
-    {
-      "question": "Quel code permet de sélectionner la feuille « Primes » puis la cellule D4 ?",
-      "choix": [
-        "Sheets(Primes).Select\nRange(\"D4\").Select",
-        "Sheets(\"D4\").Select\nRange(\"Primes\").Select",
-        "Sheet(\"Primes\").Select\nRange(\"D4\").Select",
-        "Sheets(\"Primes\").Select\nRange(\"D4\").Select"
-      ],
-      "reponse": 3,
-      "explication": "Sheets(\"nom\").Select choisit la feuille, Range(\"adresse\").Select choisit la cellule : feuille d'abord, cellule ensuite."
-    },
-    {
-      "question": "Quel code permet de redemander h tant qu'il dépasse 60, avec un message d'erreur à chaque fois ?",
-      "choix": [
-        "While h > 60 Then\n  MsgBox(\"Trop d'heures\")\n  h = InputBox(\"Heures ?\")\nWend",
-        "While h > 60\n  MsgBox(\"Trop d'heures\")\n  h = InputBox(\"Heures ?\")\nEnd While",
-        "While h > 60\n  MsgBox(\"Trop d'heures\")\n  h = InputBox(\"Heures ?\")\nWend",
-        "If h > 60 Then\n  MsgBox(\"Trop d'heures\")\n  h = InputBox(\"Heures ?\")\nEnd If"
-      ],
-      "reponse": 2,
-      "explication": "While … Wend répète tant que la condition est vraie. Le If ne redemande qu'une fois, et While s'écrit sans Then ni End While."
-    },
-    {
-      "question": "Quel code permet d'avertir l'utilisateur une seule fois si la prime dépasse 500 €, sans l'empêcher de la garder ?",
-      "choix": [
-        "If prime > 500 Then\n  MsgBox(\"Prime trop élevée\")",
-        "If prime > 500\n  MsgBox(\"Prime trop élevée\")\nEnd If",
-        "If prime > 500 Then\n  MsgBox(\"Prime trop élevée\")\nEnd If",
-        "While prime > 500\n  MsgBox(\"Prime trop élevée\")\nWend"
-      ],
-      "reponse": 2,
-      "explication": "Mise en garde simple = If–Then. Un While sans nouvelle saisie boucle à l'infini, et il manque Then ou End If dans les autres."
-    },
-    {
-      "question": "Quel code permet d'interdire une valeur de h hors de 0 à 60 en la redemandant jusqu'à ce qu'elle soit correcte ?",
-      "choix": [
-        "While h < 0 Or h > 60\n  h = InputBox(\"Heures ?\")\nWend",
-        "If h < 0 Or h > 60 Then\n  h = InputBox(\"Heures ?\")\nEnd If",
-        "While h < 0 Or h > 60 Then\n  h = InputBox(\"Heures ?\")\nWend",
-        "While h < 0 And h > 60\n  h = InputBox(\"Heures ?\")\nWend"
-      ],
-      "reponse": 0,
-      "explication": "Hors de 0 à 60 = trop petit OU trop grand (Or). Avec And la condition n'est jamais vraie, et un If ne bloque pas."
-    },
-    {
-      "question": "Quel code permet de tester si h est compris entre 35 et 39 inclus ?",
-      "choix": [
-        "If h >= 35 Or h <= 39 Then",
-        "If h > 35 And h < 39 Then",
-        "If h >= 35 And <= 39 Then",
-        "If h >= 35 And h <= 39 Then"
-      ],
-      "reponse": 3,
-      "explication": "Les deux bornes doivent être vraies (And) et inclusives (>= et <=). Il faut répéter h dans chaque comparaison."
-    },
-    {
-      "question": "Quel code permet de redemander h s'il dépasse 60, et sinon afficher « Semaine validée » ?",
-      "choix": [
-        "If h > 60 Then\n  h = InputBox(\"Heures ?\")\nEnd If\nElse\n  MsgBox(\"Semaine validée\")",
-        "If h > 60 Then\n  h = InputBox(\"Heures ?\")\nElse\n  MsgBox(\"Semaine validée\")",
-        "If h > 60 Then\n  h = InputBox(\"Heures ?\")\nElse\n  MsgBox(\"Semaine validée\")\nEnd If",
-        "If h > 60 Then\n  MsgBox(\"Semaine validée\")\nElse\n  h = InputBox(\"Heures ?\")\nEnd If"
-      ],
-      "reponse": 2,
-      "explication": "Else se place entre Then et End If. Les instructions du Then s'exécutent si la condition est vraie, celles du Else si elle est fausse."
-    },
-    {
-      "question": "Quel code permet d'écrire une macro qui efface le contenu de la cellule B5 ?",
-      "choix": [
-        "Sub effacer_B5()\n  Range(\"B5\").ClearContents",
-        "Sub effacer B5()\n  Range(\"B5\").ClearContents\nEnd Sub",
-        "Sub effacer_B5()\n  Range(\"B5\").ClearContents\nEnd Sub",
-        "Sub effacer_B5()\n  Range(\"B5\").ClearContent\nEnd Sub"
-      ],
-      "reponse": 2,
-      "explication": "Modèle de la diapo : Sub nom() … End Sub, avec Range(\"…\").ClearContents (avec un s) à l'intérieur."
-    },
-    {
-      "question": "Quel code permet d'écrire une macro qui demande les heures et affiche « Plus de 60 heures » si h dépasse 60 ?",
-      "choix": [
-        "Sub controle()\n  Dim h As Integer\n  h = InputBox(\"Heures ?\")\n  If h > 60\n    MsgBox(\"Plus de 60 heures\")\n  End If\nEnd Sub",
-        "Sub controle()\n  Dim h As Integer\n  h = InputBox(\"Heures ?\")\n  If h > 60 Then\n    MsgBox(\"Plus de 60 heures\")\n  End If\nEnd Sub",
-        "Sub controle()\n  Dim h As Integer\n  h = InputBox(\"Heures ?\")\n  If h > 60 Then\n    MsgBox(\"Plus de 60 heures\")\nEnd Sub",
-        "Sub controle()\n  Dim h As Integer\n  InputBox(\"Heures ?\") = h\n  If h > 60 Then\n    MsgBox(\"Plus de 60 heures\")\n  End If\nEnd Sub"
-      ],
-      "reponse": 1,
-      "explication": "On enchaîne : Dim, InputBox, If … Then … End If, le tout encadré par Sub … End Sub. Chaque variante fausse oublie un élément ou inverse l'affectation."
-    },
-    {
-      "question": "Quel code permet de stocker la date du jour dans une variable d ?",
-      "choix": [
-        "Dim d As Date\nd = Today",
-        "Dim d As Date\nd = Date",
-        "Dim d As Date\nd = \"Date\"",
-        "Dim d As Date\nDate = d"
-      ],
-      "reponse": 1,
-      "explication": "En VBA, Date renvoie la date du jour. Today n'existe pas, et la variable à remplir se met à gauche du signe =."
-    },
-    {
-      "question": "Quel code permet de sélectionner la cellule de la ligne 20, colonne 2 ?",
-      "choix": [
-        "Cells(2,20).Select",
-        "Cells(20,2).Select",
-        "Cells(B,20).Select",
-        "Range(20,2).Select"
-      ],
-      "reponse": 1,
-      "explication": "Cells(ligne, colonne) : la ligne d'abord. Ici c'est la cellule B20."
-    },
-    {
-      "question": "Quel code permet d'écrire le texte « Bonjour » dans la cellule A1 ?",
-      "choix": [
-        "Range(\"A1\") = \"Bonjour\"",
-        "Range(A1) = \"Bonjour\"",
-        "Range \"A1\" = \"Bonjour\"",
-        "Range(\"A1\") = Bonjour"
-      ],
-      "reponse": 0,
-      "explication": "Un texte s'écrit entre guillemets. Sans guillemets, Bonjour serait lu comme une variable vide."
-    },
-    {
-      "question": "Quels codes déclarent correctement une variable ?",
-      "choix": [
-        "Dim As Integer h",
-        "Dim prix As Currency",
-        "Dim h As Integer",
-        "Dim 2h As Integer",
-        "Dim nom As String",
-        "Dim h Integer"
-      ],
-      "reponse": [
-        "Dim h As Integer",
-        "Dim nom As String",
-        "Dim prix As Currency"
-      ],
-      "explication": "Syntaxe : Dim nom As Type, avec un nom qui commence par une lettre."
-    },
-    {
-      "question": "Quels codes écrivent 35 dans la cellule B2 ?",
-      "choix": [
-        "Cells(2,2) = 35",
-        "Range(\"B2\") == 35",
-        "Range(B2) = 35",
-        "Cells(B,2) = 35",
-        "Range(\"B2\") = 35"
-      ],
-      "reponse": [
-        "Range(\"B2\") = 35",
-        "Cells(2,2) = 35"
-      ],
-      "explication": "B2 = ligne 2, colonne 2, donc Cells(2,2). L'adresse de Range est un texte entre guillemets et == n'existe pas."
-    }
-  ]
+ "titre": "Informatique de gestion (tableur et BDD) : QCM et mises en situation type examen",
+ "questions": [
+  {
+   "question": "Dans quel format faut-il obligatoirement enregistrer un classeur Excel contenant des macros ?",
+   "choix": [
+    "Le format .xlsm, sinon les macros sont effacées",
+    "Le format .xlsx, qui conserve les macros par défaut",
+    "Le format .pdf, qui fige les macros du classeur",
+    "Le format .csv, qui garde le code VBA en texte"
+   ],
+   "reponse": 0,
+   "explication": "Consigne de la séance 2 : sauvegarder en xlsm obligatoirement."
+  },
+  {
+   "question": "Que signifie VBA ?",
+   "choix": [
+    "Variable Basic Analysis",
+    "Virtual Binary Application",
+    "Visual Base Automation",
+    "Visual Basic for Applications"
+   ],
+   "reponse": 3,
+   "explication": "Langage de programmation intégré à Excel."
+  },
+  {
+   "question": "Qu'est-ce qu'une macro ?",
+   "choix": [
+    "Une formule qui calcule automatiquement un total",
+    "Un filtre qui trie les lignes d'une base de données",
+    "Un format de fichier qui compresse les classeurs",
+    "Une suite d'actions enregistrée sous forme de code VBA et rejouable"
+   ],
+   "reponse": 3,
+   "explication": "On peut l'enregistrer puis la modifier dans l'éditeur VBA."
+  },
+  {
+   "question": "Que fait la formule =IF(B22>35,35,B22) du bulletin ?",
+   "choix": [
+    "Elle ajoute 35 heures à chaque semaine travaillée",
+    "Elle plafonne les heures normales à 35 h",
+    "Elle calcule les heures supplémentaires à 25 %",
+    "Elle renvoie toujours 35 quelle que soit la valeur"
+   ],
+   "reponse": 1,
+   "explication": "Si le total dépasse 35, on garde 35, sinon on garde le total."
+  },
+  {
+   "question": "Une semaine à 42 h : combien d'heures normales, à 25 % et à 50 ?",
+   "choix": [
+    "39 h normales, 3 h à 25 %, 0 h à 50 %",
+    "35 h normales, 3 h à 25 %, 4 h à 50 %",
+    "35 h normales, 4 h à 25 %, 3 h à 50 %",
+    "35 h normales, 7 h à 25 %, 0 h à 50 %"
+   ],
+   "reponse": 2,
+   "explication": "42 − 35 = 7 ; les 4 premières à 25 %, les 3 autres à 50 %."
+  },
+  {
+   "question": "Comment se calcule le montant d'une cotisation sur le bulletin ?",
+   "choix": [
+    "Base ÷ taux",
+    "Base × taux",
+    "Base + taux",
+    "Plafond × taux"
+   ],
+   "reponse": 1,
+   "explication": "Exemple : D35 = B35 × C35."
+  },
+  {
+   "question": "Qu'est-ce qu'un filtre avancé ?",
+   "choix": [
+    "Un tableau croisé dynamique de synthèse",
+    "Un filtre piloté par une zone de critères, avec copie du résultat",
+    "Un tri alphabétique des colonnes de la base",
+    "Une mise en forme conditionnelle des cellules"
+   ],
+   "reponse": 1,
+   "explication": "Zone de liste + zone de critères + zone de destination."
+  },
+  {
+   "question": "Dans la zone de critères d'un filtre avancé, que doit contenir la cellule de titre ?",
+   "choix": [
+    "Le nom exact du champ filtré et la valeur cherchée",
+    "Le nom de la feuille de destination",
+    "La formule qui recopie toute la base de données",
+    "Le numéro de la ligne à filtrer"
+   ],
+   "reponse": 0,
+   "explication": "Exemple du TP : titre « No » et valeur 1."
+  },
+  {
+   "question": "Dans le code VBA du TP, que signifie Transpose:=True lors du collage ?",
+   "choix": [
+    "Les lignes sont collées en colonnes",
+    "Le collage ignore les cellules vides",
+    "Le collage se fait sans la mise en forme",
+    "Le collage conserve seulement les formules"
+   ],
+   "reponse": 0,
+   "explication": "Le résultat du filtre est transposé dans la feuille BULLETIN."
+  },
+  {
+   "question": "Que fait l'instruction Sheets(\"Salaries\").Select dans une macro ?",
+   "choix": [
+    "Elle copie la feuille Salaries dans un nouveau classeur",
+    "Elle protège la feuille Salaries par mot de passe",
+    "Elle sélectionne la feuille Salaries, utile depuis n'importe quelle page",
+    "Elle supprime la feuille Salaries du classeur"
+   ],
+   "reponse": 2,
+   "explication": "Consigne : modifier la macro pour qu'elle puisse se lancer de n'importe quelle page."
+  },
+  {
+   "question": "Que fait Dim a As Integer ?",
+   "choix": [
+    "Elle supprime la variable a",
+    "Elle affiche la valeur de a dans une boîte de message",
+    "Elle écrit a dans la cellule active",
+    "Elle déclare une variable a de type entier"
+   ],
+   "reponse": 3,
+   "explication": "Dim sert à déclarer les variables."
+  },
+  {
+   "question": "Que fait a = InputBox(\"Numéro du salarié?\") ?",
+   "choix": [
+    "Elle lit la cellule du numéro du salarié",
+    "Elle affiche un message sans attendre de réponse",
+    "Elle ouvre une boîte de dialogue et stocke la réponse",
+    "Elle vérifie que a est un entier"
+   ],
+   "reponse": 2,
+   "explication": "InputBox demande une valeur à l'utilisateur."
+  },
+  {
+   "question": "Que fait Range(\"J11\") = a ?",
+   "choix": [
+    "Elle copie a dans toute la colonne J",
+    "Elle écrit a dans la cellule J11",
+    "Elle lit la cellule J11 et la stocke dans a",
+    "Elle sélectionne les cellules de J à 11"
+   ],
+   "reponse": 1,
+   "explication": "Range désigne une cellule ou une plage."
+  },
+  {
+   "question": "À quoi sert MsgBox ?",
+   "choix": [
+    "À demander une valeur à l'utilisateur",
+    "À stocker une valeur dans une variable",
+    "À afficher un message, par exemple un avertissement",
+    "À lancer une macro depuis un bouton"
+   ],
+   "reponse": 2,
+   "explication": "InputBox saisit, MsgBox informe."
+  },
+  {
+   "question": "Quelle est la différence entre une boucle While–Wend et un contrôle If–Then ?",
+   "choix": [
+    "Aucune : les deux sont strictement équivalentes",
+    "While–Wend sert aux nombres, If–Then sert aux dates",
+    "While–Wend interdit les valeurs, If–Then prévient une seule fois",
+    "While–Wend prévient une seule fois, If–Then interdit les valeurs"
+   ],
+   "reponse": 2,
+   "explication": "Avec While, impossible de sortir tant que la condition n'est pas respectée."
+  },
+  {
+   "question": "Comment interdire une date postérieure à celle du jour dans la boucle ?",
+   "choix": [
+    "While dateValue > Date",
+    "While dateValue < Date",
+    "If dateValue > Date Then",
+    "While dateValue = Today"
+   ],
+   "reponse": 0,
+   "explication": "Date renvoie la date du jour en VBA."
+  },
+  {
+   "question": "Que fait la boucle ci-dessous ?\nWhile (h > 60 Or h < 0)\n  MsgBox(\"Erreur\")\n  h = InputBox(\"Nouvelle valeur\")\nWend",
+   "choix": [
+    "Elle redemande h tant qu'il est hors de 0 à 60",
+    "Elle accepte toute valeur supérieure à 60",
+    "Elle ferme la macro dès la première erreur",
+    "Elle redemande h une seule fois puis continue"
+   ],
+   "reponse": 0,
+   "explication": "Le test est vrai tant que h est hors de l'intervalle."
+  },
+  {
+   "question": "Que se passe-t-il avec If hSem2 > 60 Then ... InputBox ... End If si l'utilisateur saisit de nouveau 70 ?",
+   "choix": [
+    "La valeur est remplacée par 60",
+    "La macro s'arrête avec une erreur",
+    "Le message d'erreur s'affiche de nouveau",
+    "La valeur 70 est acceptée : le contrôle ne boucle pas"
+   ],
+   "reponse": 3,
+   "explication": "If–Then n'est qu'une mise en garde."
+  },
+  {
+   "question": "À quoi sert un bouton placé sur la feuille ?",
+   "choix": [
+    "À lancer une macro d'un clic",
+    "À convertir le classeur en xlsm",
+    "À trier automatiquement la base de données",
+    "À protéger la feuille contre les modifications"
+   ],
+   "reponse": 0,
+   "explication": "Le code est dans une procédure du type CommandButton1_Click()."
+  },
+  {
+   "question": "Dans le code CommandButton1_Click(), que représente _Click ?",
+   "choix": [
+    "Le nom de la macro appelée dans un module",
+    "Le type de la variable du bouton",
+    "L'événement qui la lance : le clic sur le bouton",
+    "Le format du classeur contenant le bouton"
+   ],
+   "reponse": 2,
+   "explication": "Procédure événementielle."
+  },
+  {
+   "question": "Pourquoi une macro n'est-elle pas conservée dans un fichier .xlsx ?",
+   "choix": [
+    "Parce que les macros ne marchent que sur Mac",
+    "Parce que le format xlsx est trop lourd",
+    "Parce que Excel supprime les macros inutilisées",
+    "Parce que ce format ne stocke pas de VBA"
+   ],
+   "reponse": 3,
+   "explication": "Seuls les formats avec macros (xlsm) conservent le code."
+  },
+  {
+   "question": "Que fait Range(\"A1:H10\").AdvancedFilter Action:=xlFilterCopy ... ?",
+   "choix": [
+    "Elle supprime les doublons de A1:H10",
+    "Elle trie la plage A1:H10 par ordre croissant",
+    "Elle protège la plage A1:H10",
+    "Elle filtre A1:H10 et copie le résultat ailleurs"
+   ],
+   "reponse": 3,
+   "explication": "CriteriaRange = zone de critères, CopyToRange = zone de destination."
+  },
+  {
+   "question": "Cas : la formule du bulletin dans Excel en français s'écrit avec quel mot et quel séparateur ?",
+   "choix": [
+    "IF et le point-virgule",
+    "SI et le point-virgule",
+    "SI et la virgule",
+    "IF et la virgule"
+   ],
+   "reponse": 1,
+   "explication": "Le fichier du TP montre la syntaxe anglaise, Excel français utilise SI et le point-virgule."
+  },
+  {
+   "question": "Quels éléments un contrôle de saisie While–Wend contient-il ?",
+   "choix": [
+    "Une nouvelle saisie",
+    "Une condition",
+    "Un message d'erreur",
+    "Un format de fichier"
+   ],
+   "reponse": [
+    "Une condition",
+    "Un message d'erreur",
+    "Une nouvelle saisie"
+   ],
+   "explication": "La boucle continue tant que la condition d'erreur est vraie."
+  },
+  {
+   "question": "Qu'est-ce qu'une base de données selon le cours ?",
+   "choix": [
+    "Un langage qui interroge les tables d'un serveur",
+    "Un logiciel qui crée des sites web administrables",
+    "Un tableau unique contenant toutes les données d'une entreprise",
+    "Un regroupement de tables hébergé sur un serveur avec SGBD"
+   ],
+   "reponse": 3,
+   "explication": "Le SGBD permet de créer, modifier ou supprimer des tables et des lignes."
+  },
+  {
+   "question": "Que signifie SGBD ?",
+   "choix": [
+    "Service global de bases de données",
+    "Système de gestion de base de données",
+    "Standard de gestion binaire des données",
+    "Système général de bases distribuées"
+   ],
+   "reponse": 1,
+   "explication": "Exemples : MySQL, Oracle, PostgreSQL, SQL Server."
+  },
+  {
+   "question": "Que signifie SQL ?",
+   "choix": [
+    "Structured Query Language, ou langage de requête structuré",
+    "Standard Query Library, ou bibliothèque de requêtes",
+    "Simple Query Logic, ou logique de requête simple",
+    "Structured Quality Language, ou langage de qualité"
+   ],
+   "reponse": 0,
+   "explication": "Tous les SGBD parlent ce même langage."
+  },
+  {
+   "question": "Quel est le problème d'un tableau unique de films à la main ?",
+   "choix": [
+    "On risque des doublons et il faut relire toutes les lignes",
+    "Il ne permet pas de classer les films par année",
+    "Il est impossible d'y mettre le nom du réalisateur",
+    "Il occupe moins de place qu'une base de données"
+   ],
+   "reponse": 0,
+   "explication": "Redondances et recherche lente : d'où les bases de données."
+  },
+  {
+   "question": "Parmi ces SGBD, lequel est payant et surtout utilisé en entreprise ?",
+   "choix": [
+    "PostgreSQL",
+    "phpMyAdmin",
+    "MySQL",
+    "Microsoft SQL Server"
+   ],
+   "reponse": 3,
+   "explication": "MySQL et PostgreSQL sont gratuits. phpMyAdmin n'est pas un SGBD."
+  },
+  {
+   "question": "Qu'est-ce que phpMyAdmin ?",
+   "choix": [
+    "Un langage de requête commun à tous les SGBD",
+    "Un outil d'administration pour consulter ou modifier la base",
+    "Un SGBD payant utilisé surtout en entreprise",
+    "Un algorithme de chiffrement des mots de passe"
+   ],
+   "reponse": 1,
+   "explication": "Très sécurisé mais peu pratique pour les requêtes."
+  },
+  {
+   "question": "Que renvoie SELECT * FROM films ?",
+   "choix": [
+    "Le nombre de lignes de la table films",
+    "Le nom de la base contenant la table films",
+    "Seulement la première ligne de la table films",
+    "Toutes les colonnes de la table films"
+   ],
+   "reponse": 3,
+   "explication": "L'étoile désigne toutes les colonnes."
+  },
+  {
+   "question": "Dans une requête SQL, que précise le mot-clé FROM ?",
+   "choix": [
+    "L'ordre de tri des résultats",
+    "Ce que l'on cherche à afficher",
+    "Les tables où se trouve l'information",
+    "La condition à respecter par les lignes"
+   ],
+   "reponse": 2,
+   "explication": "SELECT = quoi, FROM = où, WHERE = condition, ORDER BY = tri."
+  },
+  {
+   "question": "Quel mot-clé trie les résultats d'une requête ?",
+   "choix": [
+    "ORDER BY",
+    "SELECT",
+    "WHERE",
+    "GROUP"
+   ],
+   "reponse": 0,
+   "explication": "Il est facultatif."
+  },
+  {
+   "question": "Que renvoie la requête ci-dessous ?\nSELECT nom_film FROM films WHERE id_genre = 4 AND annee > 2010",
+   "choix": [
+    "Le nombre de films de genre 4",
+    "Les films de genre 4 sortis avant 2010",
+    "Tous les films de genre 4 ou sortis après 2010",
+    "Les noms des films de genre 4 sortis après 2010"
+   ],
+   "reponse": 3,
+   "explication": "AND ajoute une condition supplémentaire."
+  },
+  {
+   "question": "Pourquoi « 2013 » et « deux mille treize » donnent-ils des résultats différents dans une recherche ?",
+   "choix": [
+    "Parce que le SGBD est strict sur ces termes",
+    "Parce que le SGBD ne lit que les chiffres",
+    "Parce que le SGBD ignore les mots saisis en lettres",
+    "Parce que le SGBD convertit les mots en nombres"
+   ],
+   "reponse": 0,
+   "explication": "D'où l'importance de l'homogénéité des données."
+  },
+  {
+   "question": "Pourquoi éclater l'information dans plusieurs tables ?",
+   "choix": [
+    "Pour supprimer les redondances",
+    "Pour éviter d'utiliser le langage SQL",
+    "Pour rendre les données plus difficiles à lire",
+    "Pour supprimer la nécessité des clés"
+   ],
+   "reponse": 0,
+   "explication": "Dans les années 80, le stockage est le défi technique : 5 Mo pour un disque dur."
+  },
+  {
+   "question": "Qu'est-ce qu'une clé primaire ?",
+   "choix": [
+    "L'identifiant d'une ligne dans sa table",
+    "Un champ qui répète les données d'une autre table",
+    "Un mot de passe qui protège la table",
+    "Une colonne qui contient les noms des tables"
+   ],
+   "reponse": 0,
+   "explication": "Elle évite les doublons."
+  },
+  {
+   "question": "Qu'est-ce qu'une clé étrangère (ou « clé secondaire » dans le cours) ?",
+   "choix": [
+    "Un mot de passe partagé entre deux tables",
+    "La clé primaire d'une autre table, pour créer le lien",
+    "Un identifiant unique propre à sa table",
+    "Une colonne qui contient des valeurs chiffrées"
+   ],
+   "reponse": 1,
+   "explication": "Exemple : id_realisateur dans la table Films."
+  },
+  {
+   "question": "Que signifie MCD ?",
+   "choix": [
+    "Modèle conceptuel de données",
+    "Mémoire de contrôle des données",
+    "Modèle de conception dynamique",
+    "Méthode de codage des données"
+   ],
+   "reponse": 0,
+   "explication": "Sa bonne compréhension permet de mieux construire la base."
+  },
+  {
+   "question": "Comment est construite une relation 1 : 1 ?",
+   "choix": [
+    "On supprime la clé primaire dans une table",
+    "La même clé primaire dans les deux tables, avec fusion possible",
+    "On place la clé primaire côté N",
+    "On crée obligatoirement une table de jonction"
+   ],
+   "reponse": 1,
+   "explication": "C'est la relation la moins utilisée."
+  },
+  {
+   "question": "Comment est construite une relation 1 : N ?",
+   "choix": [
+    "La clé primaire du côté 1 devient clé étrangère côté N",
+    "On crée une table de jonction entre les deux tables",
+    "On fusionne les deux tables en une seule",
+    "La clé primaire du côté N se retrouve côté 1"
+   ],
+   "reponse": 0,
+   "explication": "Exemple : Realisateurs (1) et Films (N)."
+  },
+  {
+   "question": "Comment est construite une relation N : N ?",
+   "choix": [
+    "On ajoute une clé étrangère dans l'une des deux tables",
+    "Une table de jonction reprend les clés primaires des deux tables",
+    "On supprime les clés primaires des deux tables",
+    "On fusionne les deux tables pour éviter la redondance"
+   ],
+   "reponse": 1,
+   "explication": "Exemple : la table Casting entre Films et Acteurs."
+  },
+  {
+   "question": "Quelle table de l'exemple des films est une table de jonction ?",
+   "choix": [
+    "Genre_film",
+    "Films",
+    "Casting",
+    "Commentaires"
+   ],
+   "reponse": 2,
+   "explication": "Casting = Id_film + Id_acteur."
+  },
+  {
+   "question": "Dans une table de jonction, qu'est-ce qui ne se répète jamais ?",
+   "choix": [
+    "Le même couple de clés",
+    "Une clé prise isolément",
+    "Une clé étrangère de l'une des tables",
+    "Le nom de la table"
+   ],
+   "reponse": 0,
+   "explication": "Une clé seule peut se répéter plusieurs fois."
+  },
+  {
+   "question": "Quel est le type de relation le plus courant ?",
+   "choix": [
+    "La relation 1 : 1",
+    "La relation N : N",
+    "La relation 0 : 0",
+    "La relation 1 : N"
+   ],
+   "reponse": 3,
+   "explication": "Elle permet d'aller chercher un complément d'information dans une autre table."
+  },
+  {
+   "question": "Quel est un intérêt de la relation 1 : N ?",
+   "choix": [
+    "Supprimer automatiquement les lignes côté N",
+    "Garder l'information côté N si le côté 1 est supprimé",
+    "Éviter d'utiliser une clé primaire",
+    "Fusionner les deux tables en une seule"
+   ],
+   "reponse": 1,
+   "explication": "Selon le cours, l'information reste en cas de suppression côté 1."
+  },
+  {
+   "question": "Quelle table est la moins lisible pour l'humain ?",
+   "choix": [
+    "La table qui contient les désignations",
+    "La table de jonction d'un N : N",
+    "Une table fusionnée d'une relation 1 : 1",
+    "La table côté 1 d'une relation 1 : N"
+   ],
+   "reponse": 1,
+   "explication": "Elle ne contient que des couples de clés."
+  },
+  {
+   "question": "Qu'est-ce qu'une jointure ?",
+   "choix": [
+    "Le tri des lignes d'une table sur une colonne",
+    "La suppression des doublons dans une table",
+    "La fusion définitive de deux tables en une seule",
+    "Le rapprochement de deux tables sur un champ commun"
+   ],
+   "reponse": 3,
+   "explication": "Les noms de champs ont peu d'importance."
+  },
+  {
+   "question": "Que se passe-t-il si on oublie la condition de jointure dans un SELECT sur deux tables ?",
+   "choix": [
+    "Le SGBD joint automatiquement sur la clé primaire",
+    "Le SGBD renvoie uniquement la première table",
+    "Le SGBD renvoie toutes les combinaisons possibles",
+    "Le SGBD renvoie une erreur de syntaxe"
+   ],
+   "reponse": 2,
+   "explication": "Produit de toutes les lignes de l'une avec toutes celles de l'autre."
+  },
+  {
+   "question": "Dans la requête ci-dessous, quelle condition réalise la jointure ?\nSELECT nom_film, designation_genre FROM film, genre_film WHERE film.id_genre = genre_film.id_genre AND designation_genre = 'horreur'",
+   "choix": [
+    "FROM film, genre_film",
+    "SELECT nom_film, designation_genre",
+    "designation_genre = 'horreur'",
+    "film.id_genre = genre_film.id_genre"
+   ],
+   "reponse": 3,
+   "explication": "Égalité clé primaire / clé étrangère. La seconde condition filtre."
+  },
+  {
+   "question": "Dans cette même requête, à quoi sert designation_genre = 'horreur' ?",
+   "choix": [
+    "À joindre les tables film et genre_film",
+    "À trier les films par genre",
+    "À garder uniquement les films « horreur »",
+    "À afficher le genre de tous les films"
+   ],
+   "reponse": 2,
+   "explication": "C'est une condition de filtre ajoutée avec AND."
+  },
+  {
+   "question": "Quelle jointure faut-il pour obtenir le nom du réalisateur d'un film à partir de la table Films ?",
+   "choix": [
+    "Films.Id_realisateur = Realisateurs.Id_realisateur",
+    "Films.Id_genre = Realisateurs.Id_realisateur",
+    "Films.Id_film = Realisateurs.Id_realisateur",
+    "Films.Nom_film = Realisateurs.Nom_realisateur"
+   ],
+   "reponse": 0,
+   "explication": "Clé étrangère de Films = clé primaire de Realisateurs."
+  },
+  {
+   "question": "Pour savoir dans quels films joue un acteur, par quelle table faut-il passer ?",
+   "choix": [
+    "Par la table Genre_film, qui contient les désignations",
+    "Par la table Casting, qui relie Films et Acteurs",
+    "Par la table Commentaires, qui contient les avis",
+    "Par la table Realisateurs, qui contient les dates"
+   ],
+   "reponse": 1,
+   "explication": "Relation N : N entre Films et Acteurs."
+  },
+  {
+   "question": "Cas : un film a plusieurs acteurs et un acteur joue dans plusieurs films. Quelle relation ?",
+   "choix": [
+    "1 : N, avec clé étrangère dans Acteurs",
+    "1 : N, avec clé étrangère dans Films",
+    "N : N, avec une table de jonction",
+    "1 : 1, avec fusion des tables"
+   ],
+   "reponse": 2,
+   "explication": "Chaque côté peut avoir plusieurs correspondances."
+  },
+  {
+   "question": "Cas : un film a un seul réalisateur, mais un réalisateur peut avoir réalisé plusieurs films. Quelle relation ?",
+   "choix": [
+    "1 : N, avec l'identifiant du film dans Realisateurs",
+    "1 : 1, avec fusion des tables",
+    "N : N, avec une table de jonction",
+    "1 : N, avec l'identifiant du réalisateur dans Films"
+   ],
+   "reponse": 3,
+   "explication": "La clé étrangère se met côté N."
+  },
+  {
+   "question": "Cas : un client a un seul compte et un compte appartient à un seul client. Quelle relation ?",
+   "choix": [
+    "N : 1, avec fusion impossible",
+    "1 : 1, avec fusion possible",
+    "N : N, avec une table de jonction",
+    "1 : N, avec une clé étrangère côté 1"
+   ],
+   "reponse": 1,
+   "explication": "Même clé primaire dans les deux tables."
+  },
+  {
+   "question": "Pourquoi le champ Genre est-il rangé dans une table séparée Genre_film ?",
+   "choix": [
+    "Pour empêcher de joindre les tables entre elles",
+    "Pour que le genre ne puisse jamais être modifié",
+    "Pour ne pas répéter la désignation sur chaque film",
+    "Pour pouvoir saisir deux genres dans la même case"
+   ],
+   "reponse": 2,
+   "explication": "Films ne garde que Id_genre."
+  },
+  {
+   "question": "Comment sécurise-t-on l'accès à une base de données ?",
+   "choix": [
+    "Par l'absence de mise à jour pour éviter les bugs",
+    "Par un mot de passe simple facile à retenir",
+    "Par une adresse de base de données secrète et rien d'autre",
+    "Par login / mot de passe, mises à jour et interface sécurisée"
+   ],
+   "reponse": 3,
+   "explication": "Il faut aussi connaître l'adresse de la base."
+  },
+  {
+   "question": "Qu'est-ce qu'un mot de passe « fort » selon le cours ?",
+   "choix": [
+    "Un mot de passe avec minuscule, majuscule, chiffre, symbole",
+    "Un mot de passe identique pour tous les sites",
+    "Un mot de passe composé d'un mot du dictionnaire",
+    "Un mot de passe contenant sa date de naissance"
+   ],
+   "reponse": 0,
+   "explication": "Éviter 12345678, AZERTY, etc."
+  },
+  {
+   "question": "Que désigne le social engineering dans le cours ?",
+   "choix": [
+    "Concevoir un MCD avec les utilisateurs",
+    "Chiffrer les données personnelles d'une base",
+    "Récupérer des informations personnelles (réseaux sociaux) pour deviner un mot de passe",
+    "Programmer une interface d'administration"
+   ],
+   "reponse": 2,
+   "explication": "Date de naissance, ville, conjoint, nom du chien…"
+  },
+  {
+   "question": "Que font les robots et pirates avec les dictionnaires de données ?",
+   "choix": [
+    "Ils testent tous les mots du dictionnaire et les mots de passe connus",
+    "Ils effacent les tables pour libérer de la place",
+    "Ils chiffrent les données du serveur",
+    "Ils cherchent l'adresse de la base de données"
+   ],
+   "reponse": 0,
+   "explication": "Exemple : GODBLESSYOU, utilisé sur 1 serveur sur 10 dans les années 2000 aux États-Unis."
+  },
+  {
+   "question": "Pourquoi un outil développé en interne peut-il poser un problème de sécurité ?",
+   "choix": [
+    "Un outil interne ne peut pas accéder à la base",
+    "Un outil interne n'a pas besoin de mot de passe",
+    "Un mauvais développement peut permettre des actions non voulues, comme vider la base",
+    "Un outil interne est toujours plus sûr qu'un outil externe"
+   ],
+   "reponse": 2,
+   "explication": "Il ne faut pas pouvoir vider la base par erreur."
+  },
+  {
+   "question": "Peut-on garantir à 100 % la sécurité d'une base de données ?",
+   "choix": [
+    "Oui, avec un mot de passe fort et un antivirus",
+    "Non, aucune personne ni entreprise ne peut le garantir",
+    "Oui, si le SGBD est payant",
+    "Oui, si la base est hébergée dans une entreprise"
+   ],
+   "reponse": 1,
+   "explication": "Tout ce que l'homme fait, il peut le défaire."
+  },
+  {
+   "question": "Pourquoi la plupart des requêtes d'un site sont-elles écrites dans le code de l'outil ?",
+   "choix": [
+    "Pour éviter d'utiliser le langage SQL",
+    "Pour empêcher l'utilisateur de lire les données",
+    "Pour automatiser des saisies fastidieuses, souvent avec des arguments",
+    "Pour remplacer le SGBD par une page web"
+   ],
+   "reponse": 2,
+   "explication": "Exemple : trier selon une ville ou un moyen de paiement."
+  },
+  {
+   "question": "Pourquoi une requête simple fonctionne-t-elle sur tous les SGBD alors qu'une requête pointue peut nécessiter une adaptation ?",
+   "choix": [
+    "Parce que certaines fonctionnalités ont été développées selon le contexte de chaque SGBD",
+    "Parce que les requêtes simples sont ignorées par les SGBD",
+    "Parce que les requêtes pointues ne s'écrivent pas en SQL",
+    "Parce que chaque SGBD utilise un langage différent"
+   ],
+   "reponse": 0,
+   "explication": "Surtout au niveau de la syntaxe."
+  },
+  {
+   "question": "Pourquoi les SGBD sont-ils mis à jour en permanence ?",
+   "choix": [
+    "Pour augmenter la capacité des disques",
+    "Pour combler des failles de sécurité du code source",
+    "Pour changer le langage de requête",
+    "Pour supprimer les mots de passe"
+   ],
+   "reponse": 1,
+   "explication": "Éviter que quelqu'un profite d'un bug pour accéder aux données."
+  },
+  {
+   "question": "Cas : on veut afficher les films d'horreur avec leur genre. Quelle requête est correcte ?",
+   "choix": [
+    "SELECT nom_film, designation_genre FROM film, genre_film WHERE film.id_genre = genre_film.id_genre AND designation_genre = 'horreur'",
+    "SELECT * FROM genre_film WHERE id_genre = horreur",
+    "SELECT nom_film FROM film WHERE designation_genre = 'horreur'",
+    "SELECT nom_film, designation_genre FROM film, genre_film"
+   ],
+   "reponse": 0,
+   "explication": "Il faut la jointure et le filtre."
+  },
+  {
+   "question": "Cas : la requête SELECT nom_film, designation_genre FROM film, genre_film renvoie un très grand nombre de lignes. Pourquoi ?",
+   "choix": [
+    "La clé primaire est manquante dans film",
+    "Il n'y a pas de condition de jointure, donc toutes les combinaisons apparaissent",
+    "Le SGBD a dupliqué les films dans la base",
+    "Le SGBD n'accepte pas deux tables dans FROM"
+   ],
+   "reponse": 1,
+   "explication": "Absence de jointure."
+  },
+  {
+   "question": "Cas : on veut les films sortis après 2010 triés par nom. Quelle requête ?",
+   "choix": [
+    "SELECT nom_film FROM films WHERE annee > 2010 ORDER BY nom_film",
+    "SELECT nom_film FROM films ORDER BY annee > 2010",
+    "SELECT nom_film WHERE annee > 2010 FROM films",
+    "SELECT * FROM films ORDER BY WHERE annee > 2010"
+   ],
+   "reponse": 0,
+   "explication": "L'ordre est SELECT, FROM, WHERE, ORDER BY."
+  },
+  {
+   "question": "Quelle instruction VBA sélectionne la cellule A1 ?",
+   "choix": [
+    "Range(\"A1\").Select",
+    "Select(\"A1\").Range",
+    "Range[A1].Select",
+    "Cell(\"A1\").Select"
+   ],
+   "reponse": 0,
+   "explication": "Diapo « la sélection » : Range(\"A1\").select."
+  },
+  {
+   "question": "Quelle instruction VBA sélectionne le tableau allant de A1 à B8 ?",
+   "choix": [
+    "Cells(\"A1:B8\").Open",
+    "Range(\"A1:B8\").Select",
+    "Range(\"A1;B8\").Select",
+    "Range(A1:B8).Value"
+   ],
+   "reponse": 1,
+   "explication": "On met la plage entre guillemets, avec deux-points entre les cellules."
+  },
+  {
+   "question": "Que sélectionne l'instruction Cells(10,4).Select ?",
+   "choix": [
+    "La cellule de la colonne 10, ligne 4",
+    "La cellule de la ligne 10, colonne 4",
+    "Les cellules de la ligne 10 à la ligne 4",
+    "La cellule nommée Cells10 de la feuille 4"
+   ],
+   "reponse": 1,
+   "explication": "Cells(ligne, colonne) : ici D10."
+  },
+  {
+   "question": "Quelle instruction est équivalente à Range(\"C2\").Select ?",
+   "choix": [
+    "Cells(2,C).Select",
+    "Cells(C,2).Select",
+    "Cells(2,3).Select",
+    "Cells(3,2).Select"
+   ],
+   "reponse": 2,
+   "explication": "C2 = ligne 2, colonne 3, donc Cells(2,3)."
+  },
+  {
+   "question": "Quel est le type d'une variable VBA non déclarée par Dim ?",
+   "choix": [
+    "Variant, le type par défaut qui accepte tout type de données",
+    "Integer, le type entier habituel d'Excel",
+    "Object, le type des objets Microsoft",
+    "String, le type texte par défaut"
+   ],
+   "reponse": 0,
+   "explication": "Le Variant est le type par défaut quand la variable n'est pas déclarée."
+  },
+  {
+   "question": "Quel type de variable choisir pour stocker un texte, par exemple un nom ?",
+   "choix": [
+    "Variant, car il accepte les nombres",
+    "Object",
+    "Byte",
+    "String"
+   ],
+   "reponse": 3,
+   "explication": "String = Texte, symbole $."
+  },
+  {
+   "question": "Quel type de variable ne peut prendre que les valeurs True ou False ?",
+   "choix": [
+    "Currency",
+    "Boolean",
+    "Variant",
+    "Byte"
+   ],
+   "reponse": 1,
+   "explication": "Boolean = vrai ou faux."
+  },
+  {
+   "question": "Quel type de variable stocke une date et une heure ?",
+   "choix": [
+    "Date",
+    "String",
+    "Single",
+    "Object"
+   ],
+   "reponse": 0,
+   "explication": "Dans le TP : Dim dateValue As Date."
+  },
+  {
+   "question": "Un salarié a travaillé 40 000 minutes dans le mois. Que faire avec le type Integer ?",
+   "choix": [
+    "Choisir Byte, qui va jusqu'à 255",
+    "Garder Integer, qui accepte jusqu'à 2 milliards",
+    "Choisir plutôt Long, car Integer s'arrête à 32 767",
+    "Choisir Boolean, qui accepte tous les nombres"
+   ],
+   "reponse": 2,
+   "explication": "Integer : de −32 768 à 32 767. Long : jusqu'à 2 147 483 647."
+  },
+  {
+   "question": "Quel type convient pour un montant en euros à décimale fixe ?",
+   "choix": [
+    "Byte",
+    "Date",
+    "Currency",
+    "Boolean"
+   ],
+   "reponse": 2,
+   "explication": "Currency : nombre à décimale fixe, symbole @."
+  },
+  {
+   "question": "Quels types de variable VBA sont numériques ?",
+   "choix": [
+    "Currency",
+    "Integer",
+    "Double",
+    "String",
+    "Byte",
+    "Boolean"
+   ],
+   "reponse": [
+    "Byte",
+    "Integer",
+    "Currency",
+    "Double"
+   ],
+   "explication": "Numériques : Byte, Integer, Long, Currency, Single, Double. String = texte, Boolean = vrai/faux."
+  },
+  {
+   "question": "Quel symbole correspond à une variable de type String ?",
+   "choix": [
+    "Le dollar $",
+    "Le point d'exclamation !",
+    "Le pourcentage %",
+    "Le dièse #"
+   ],
+   "reponse": 0,
+   "explication": "% = Integer, & = Long, @ = Currency, ! = Single, # = Double, $ = String."
+  },
+  {
+   "question": "À quoi sert la partie Else dans If … Then … Else … End If ?",
+   "choix": [
+    "À tester une seconde condition en plus de la première",
+    "À exécuter des instructions quand la condition est fausse",
+    "À arrêter la macro quand la condition est vraie",
+    "À répéter les instructions tant que la condition est vraie"
+   ],
+   "reponse": 1,
+   "explication": "If condition Then (vrai) / Else (faux) / End If."
+  },
+  {
+   "question": "Cas : a vaut 45. Que fait ce code ?\nIf a > 60 Then\n  a = InputBox(\"Nombre d'heures ?\")\nElse\n  MsgBox(\"Vous avez travaillé moins de 60 heures\")\nEnd If",
+   "choix": [
+    "Il redemande le nombre d'heures",
+    "Il ferme la macro sans message",
+    "Il affiche le message « moins de 60 heures »",
+    "Il efface la cellule contenant a"
+   ],
+   "reponse": 2,
+   "explication": "a > 60 est faux : on passe dans le Else."
+  },
+  {
+   "question": "Cas : a vaut 70 au départ. Que fait ce code ?\nWhile a > 60\n  MsgBox(\"Plus de 60 heures\")\n  a = InputBox(\"Nombre d'heures ?\")\nWend",
+   "choix": [
+    "Il remplace a par 60 puis continue",
+    "Il ne fait rien car a est un nombre",
+    "Il affiche le message et redemande a tant que a dépasse 60",
+    "Il affiche le message une seule fois puis sort"
+   ],
+   "reponse": 2,
+   "explication": "Boucle tant que, avec vérification à l'infini."
+  },
+  {
+   "question": "Quel opérateur VBA signifie « est différent de » ?",
+   "choix": [
+    "=<",
+    "!=",
+    "==",
+    "<>"
+   ],
+   "reponse": 3,
+   "explication": "Comparaisons : =, <>, <, <=, >, >=."
+  },
+  {
+   "question": "Quelle condition VBA traduit « au moins 35 heures » ?",
+   "choix": [
+    "h =< 35",
+    "h > 35",
+    "h >= 35",
+    "h <> 35"
+   ],
+   "reponse": 2,
+   "explication": "« Au moins » = plus grand ou égal."
+  },
+  {
+   "question": "Que représente la syntaxe MsgBox([TEXTE], [BOUTONS], [TITRE]) ?",
+   "choix": [
+    "Les trois arguments possibles : le texte, les boutons et le titre",
+    "Trois cellules modifiées par la boîte de dialogue",
+    "Trois types de variables acceptés par MsgBox",
+    "Trois boîtes de message affichées à la suite"
+   ],
+   "reponse": 0,
+   "explication": "MsgBox(\"montexte\") est la version simple."
+  },
+  {
+   "question": "Quel argument de MsgBox affiche les boutons Oui et Non ?",
+   "choix": [
+    "vbYesNo",
+    "vbQuestion",
+    "vbOKOnly",
+    "vbTitle"
+   ],
+   "reponse": 0,
+   "explication": "On teste ensuite la réponse avec = vbYes."
+  },
+  {
+   "question": "Cas : l'utilisateur clique sur Non dans ce code. Que se passe-t-il ?\nIf MsgBox(\"Effacer A1 ?\", vbYesNo, \"Confirmation\") = vbYes Then\n  Range(\"A1\").ClearContents\n  MsgBox(\"A1 a été effacé !\")\nEnd If",
+   "choix": [
+    "Rien : A1 n'est pas effacé et aucun message ne s'affiche",
+    "A1 n'est pas effacé et un message d'erreur s'affiche",
+    "A1 est effacé mais sans message",
+    "La macro redemande la confirmation"
+   ],
+   "reponse": 0,
+   "explication": "La condition = vbYes est fausse, donc tout le bloc est ignoré."
+  },
+  {
+   "question": "Quelle instruction efface le contenu de la cellule A1 ?",
+   "choix": [
+    "Range(\"A1\").Remove",
+    "Range(\"A1\").ClearContents",
+    "Range(\"A1\").Delete",
+    "Clear(\"A1\").Range"
+   ],
+   "reponse": 1,
+   "explication": "ClearContents efface le contenu de la cellule."
+  },
+  {
+   "question": "Cas : on veut demander confirmation avant d'effacer la cellule de la prime. Quelle structure ?",
+   "choix": [
+    "Dim prime As Boolean, puis ClearContents",
+    "While MsgBox(\"...\") = vbNo, puis ClearContents",
+    "Sheets(\"Prime\").Select, puis ClearContents",
+    "If MsgBox(\"...\", vbYesNo, \"...\") = vbYes Then, puis ClearContents"
+   ],
+   "reponse": 3,
+   "explication": "Exemple de la diapo : demander d'effacer le contenu d'une cellule."
+  },
+  {
+   "question": "Quels arguments peut contenir un InputBox complet ?",
+   "choix": [
+    "La valeur par défaut",
+    "Les boutons",
+    "Le titre",
+    "Le texte"
+   ],
+   "reponse": [
+    "Le texte",
+    "Le titre",
+    "La valeur par défaut"
+   ],
+   "explication": "InputBox(\"Texte ?\", \"Titre\", \"Valeur par défaut\"). Les boutons sont propres à MsgBox."
+  },
+  {
+   "question": "Comment une macro VBA est-elle encadrée dans le code ?",
+   "choix": [
+    "Elle commence par Sub nom() et se termine par End Sub",
+    "Elle commence par If nom et se termine par End If",
+    "Elle commence par Dim nom et se termine par Wend",
+    "Elle commence par Macro nom et se termine par End"
+   ],
+   "reponse": 0,
+   "explication": "Exemple : Sub effacer_A1() … End Sub."
+  },
+  {
+   "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nRange(A1).Select",
+   "choix": [
+    "Invalide : Range ne sélectionne que des plages de plusieurs cellules",
+    "Invalide : A1 n'est pas entre guillemets",
+    "Invalide : Select doit s'écrire en majuscules",
+    "Valide : il sélectionne la cellule A1"
+   ],
+   "reponse": 1,
+   "explication": "En VBA, l'adresse de la cellule est un texte : Range(\"A1\").Select. Sans guillemets, A1 est lu comme une variable."
+  },
+  {
+   "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub aller_feuille3()\n  Sheets(\"Feuil3\").Select\n  Range(\"A1:B8\").Select\nEnd Sub",
+   "choix": [
+    "Invalide : Sheets doit venir après Range",
+    "Invalide : une plage s'écrit avec un point-virgule",
+    "Valide : la feuille et la plage sont entre guillemets",
+    "Invalide : on ne peut pas sélectionner une feuille"
+   ],
+   "reponse": 2,
+   "explication": "Diapo « la sélection » : Sheets(\"Feuil3\").select puis Range(\"A1:B8\").select."
+  },
+  {
+   "question": "Que se passe-t-il à l'exécution de ce code ?\nDim h As Byte\nh = 300",
+   "choix": [
+    "Une erreur : Byte ne stocke que du texte",
+    "Une erreur : 300 dépasse la limite de 255 d'un Byte",
+    "Aucune erreur : h vaut alors 255",
+    "Aucune erreur : h vaut bien 300"
+   ],
+   "reponse": 1,
+   "explication": "Byte = entier de 0 à 255. Au-delà, VBA renvoie une erreur de dépassement de capacité."
+  },
+  {
+   "question": "Que se passe-t-il à l'exécution de ce code ?\nDim n As Integer\nn = \"bonjour\"",
+   "choix": [
+    "Une erreur : la variable n n'a pas été déclarée avant utilisation",
+    "Une erreur : un texte ne peut pas aller dans un Integer",
+    "Aucune erreur : n vaut « bonjour »",
+    "Aucune erreur : n vaut 0"
+   ],
+   "reponse": 1,
+   "explication": "Integer = nombre entier. Pour du texte il faut un String (symbole $)."
+  },
+  {
+   "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  Dim a As Integer\n  a = 70\n  If a > 60 Then\n    MsgBox(\"Trop d'heures\")\nEnd Sub",
+   "choix": [
+    "Valide : End If est facultatif",
+    "Invalide : MsgBox ne peut pas être dans un If",
+    "Invalide : il manque End If pour fermer le bloc If",
+    "Invalide : il manque Else avant End Sub"
+   ],
+   "reponse": 2,
+   "explication": "Structure : If … Then … Else … End If. Le bloc doit toujours être refermé par End If."
+  },
+  {
+   "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  Dim a As Integer\n  a = 70\n  If a > 60\n    MsgBox(\"Trop d'heures\")\n  End If\nEnd Sub",
+   "choix": [
+    "Invalide : Dim doit se placer après le If",
+    "Valide : Then n'est utile qu'avec Else",
+    "Invalide : il manque Then à la fin de la ligne du If",
+    "Invalide : il manque Else après le MsgBox pour traiter le cas contraire"
+   ],
+   "reponse": 2,
+   "explication": "If [condition] Then : le mot Then est obligatoire (« si condition validée ALORS »)."
+  },
+  {
+   "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  Dim a As Integer\n  a = InputBox(\"Heures ?\")\n  if a > 60 then\n    a = InputBox(\"Nouvelle valeur ?\")\n  else\n    msgbox(\"Moins de 60 heures\")\n  end if\nEnd Sub",
+   "choix": [
+    "Valide : VBA ne distingue pas majuscules et minuscules",
+    "Invalide : MsgBox s'écrit toujours avec un B majuscule",
+    "Invalide : if et else ne s'emploient pas ensemble",
+    "Invalide : If, Then et Else doivent être en majuscules"
+   ],
+   "reponse": 0,
+   "explication": "La diapo elle-même écrit « If a>60 then … Else … End If » avec des casses mélangées : l'éditeur corrige la casse seul."
+  },
+  {
+   "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  Dim a As Integer\n  a = 70\n  If a != 60 Then\n    MsgBox(\"Différent de 60\")\n  End If\nEnd Sub",
+   "choix": [
+    "Valide : != est le symbole de la différence",
+    "Invalide : une condition ne peut pas contenir de chiffre",
+    "Invalide : il manque Else après la condition",
+    "Invalide : « différent de » s'écrit <> et non !="
+   ],
+   "reponse": 3,
+   "explication": "Comparaisons VBA : =, <>, <, <=, >, >=."
+  },
+  {
+   "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  Dim a As Integer\n  a = 70\n  While a > 60\n    MsgBox(\"Plus de 60 heures\")\n    a = InputBox(\"Nouvelle valeur ?\")\nEnd Sub",
+   "choix": [
+    "Valide : Wend est facultatif",
+    "Invalide : il manque Then à la fin du While",
+    "Invalide : il manque Wend pour fermer la boucle While",
+    "Invalide : il faut remplacer While par If pour contrôler la valeur saisie"
+   ],
+   "reponse": 2,
+   "explication": "Boucle tant que : While [condition] … Wend."
+  },
+  {
+   "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  Dim a As Integer\n  a = 70\n  While a > 60 Then\n    a = InputBox(\"Nouvelle valeur ?\")\n  Wend\nEnd Sub",
+   "choix": [
+    "Invalide : Then s'emploie avec If, pas avec While",
+    "Valide : Then est obligatoire après While",
+    "Invalide : a > 60 n'est pas une condition",
+    "Invalide : Wend doit s'écrire End While"
+   ],
+   "reponse": 0,
+   "explication": "If … Then, mais While … Wend sans Then."
+  },
+  {
+   "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  Dim a As Integer\n  a = 70\n  While a > 60\n    MsgBox(\"Plus de 60 heures\")\n  End While\nEnd Sub",
+   "choix": [
+    "Valide : End While ferme bien une boucle While",
+    "Invalide : MsgBox est interdit dans un While",
+    "Invalide : il manque Then après la condition",
+    "Invalide : la boucle se termine par Wend, pas par End While"
+   ],
+   "reponse": 3,
+   "explication": "End While existe dans d'autres langages (VB.NET), mais en VBA la boucle se ferme par Wend."
+  },
+  {
+   "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  Dim a As Integer\n  a = 70\n  While a > 60\n    MsgBox(\"Plus de 60 heures\")\n  Wend\nEnd Sub",
+   "choix": [
+    "Valide : la boucle s'arrête après le premier message",
+    "Invalide : a vaut 70, donc la condition du While est fausse dès le départ",
+    "Valide, mais boucle infinie : a n'est jamais redemandé",
+    "Invalide : un While doit contenir un InputBox"
+   ],
+   "reponse": 2,
+   "explication": "Le code est correct dans sa syntaxe, mais a ne change jamais : il manque a = InputBox(...) dans la boucle."
+  },
+  {
+   "question": "On veut refuser toute valeur de h hors de 0 à 60. Que vaut ce code ?\nWhile h > 60 And h < 0\n  h = InputBox(\"Nouvelle valeur ?\")\nWend",
+   "choix": [
+    "Valide : il refuse bien les valeurs hors de 0 à 60",
+    "Invalide : And ne s'emploie pas dans un While",
+    "Valide, mais inutile : h ne peut pas être > 60 et < 0",
+    "Invalide : il faut écrire h > 60 And h > 0"
+   ],
+   "reponse": 2,
+   "explication": "Il faut Or : While (h > 60 Or h < 0). Avec And, la condition n'est jamais vraie et la boucle ne s'exécute jamais."
+  },
+  {
+   "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  Dim a As Integer\n  a = 70\n  If a > 60 Then\n    MsgBox(\"Trop d'heures\")\n  End If\n  Else\n    MsgBox(\"Ok\")\nEnd Sub",
+   "choix": [
+    "Invalide : MsgBox ne peut apparaître qu'une seule fois dans une macro",
+    "Invalide : Else est placé après End If, hors du bloc If",
+    "Invalide : Else doit toujours précéder Then",
+    "Valide : Else peut suivre End If"
+   ],
+   "reponse": 1,
+   "explication": "Else doit se trouver entre If … Then et End If."
+  },
+  {
+   "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nMsgBox(\"Effacer A1 ?\", \"Confirmation\", vbYesNo)",
+   "choix": [
+    "Valide : l'ordre des arguments est libre",
+    "Invalide : l'ordre est texte, boutons, titre",
+    "Invalide : MsgBox n'accepte qu'un argument",
+    "Invalide : vbYesNo n'existe pas en VBA"
+   ],
+   "reponse": 1,
+   "explication": "Syntaxe : MsgBox([TEXTE], [BOUTONS], [TITRE]). Ici le titre est à la place des boutons."
+  },
+  {
+   "question": "Ce code est-il valide ? Si non, quelle est la cause ?\na = InputBox(\"Texte ?\" \"Titre\")",
+   "choix": [
+    "Valide : les arguments se séparent par un espace",
+    "Invalide : il manque une virgule entre les deux arguments",
+    "Invalide : InputBox n'accepte pas de titre",
+    "Invalide : il manque une valeur par défaut"
+   ],
+   "reponse": 1,
+   "explication": "Syntaxe : InputBox(\"Texte ?\", \"Titre\", \"Valeur par défaut\")."
+  },
+  {
+   "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub effacer_A1()\n  Range(\"A1\").ClearContent\nEnd Sub",
+   "choix": [
+    "Invalide : la méthode s'appelle ClearContents, avec un s",
+    "Invalide : il manque une confirmation par MsgBox",
+    "Invalide : Range ne peut pas viser une seule cellule",
+    "Valide : ClearContent efface le contenu de A1"
+   ],
+   "reponse": 0,
+   "explication": "Instruction de la diapo : Range(\"A1\").ClearContents."
+  },
+  {
+   "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub effacer_A1()\n  Range(\"A1\").ClearContents\n  MsgBox(\"A1 a été effacé !\")",
+   "choix": [
+    "Invalide : MsgBox doit précéder ClearContents",
+    "Invalide : il manque End Sub pour fermer la macro",
+    "Valide : End Sub est facultatif",
+    "Invalide : il manque un If avant ClearContents"
+   ],
+   "reponse": 1,
+   "explication": "Une macro est encadrée par Sub nom() … End Sub."
+  },
+  {
+   "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub effacer A1()\n  Range(\"A1\").ClearContents\nEnd Sub",
+   "choix": [
+    "Invalide : ClearContents doit s'écrire en deux mots séparés par un point",
+    "Valide : un nom de macro peut contenir un espace",
+    "Invalide : le nom de la macro contient un espace",
+    "Invalide : il manque un argument entre les parenthèses de la macro"
+   ],
+   "reponse": 2,
+   "explication": "Un nom de macro ou de variable ne contient pas d'espace (utiliser _ comme dans effacer_A1)."
+  },
+  {
+   "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  Dim 1semaine As Integer\n  1semaine = 35\nEnd Sub",
+   "choix": [
+    "Valide : le nom d'une variable est libre",
+    "Invalide : il manque le symbole % après Integer",
+    "Invalide : Integer ne peut stocker que des nombres négatifs ou nuls",
+    "Invalide : un nom de variable ne peut pas commencer par un chiffre"
+   ],
+   "reponse": 3,
+   "explication": "Un nom de variable commence par une lettre (hSem1, par exemple)."
+  },
+  {
+   "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  MsgBox(\"Vous avez travaillé plus de 60 heures)\nEnd Sub",
+   "choix": [
+    "Invalide : il manque un titre à la boîte",
+    "Invalide : le guillemet fermant du texte est oublié",
+    "Invalide : MsgBox ne prend pas de texte",
+    "Valide : un seul guillemet suffit"
+   ],
+   "reponse": 1,
+   "explication": "Le texte d'un MsgBox est entouré de guillemets, ouverts et fermés."
+  },
+  {
+   "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nRange(\"A1\").Select\nMsgBox(\"Cellule A1 sélectionnée\")",
+   "choix": [
+    "Invalide : ces instructions sont écrites hors d'une macro Sub … End Sub",
+    "Invalide : MsgBox doit toujours précéder l'instruction Select dans une macro",
+    "Invalide : Select ne peut se trouver que dans un bloc If … End If",
+    "Valide : on peut écrire des instructions sans Sub"
+   ],
+   "reponse": 0,
+   "explication": "Toute instruction VBA doit se trouver dans une procédure encadrée par Sub … End Sub."
+  },
+  {
+   "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  Dim d As Date\n  d = InputBox(\"Date ?\")\n  While d > Date\n    MsgBox(\"Date postérieure à aujourd'hui\")\n    d = InputBox(\"Nouvelle date ?\")\n  Wend\nEnd Sub",
+   "choix": [
+    "Invalide : il faut déclarer d en String",
+    "Invalide : une variable Date ne se compare pas avec >",
+    "Invalide : Date ne s'emploie pas dans un While",
+    "Valide : Date renvoie la date du jour, la boucle se ferme par Wend"
+   ],
+   "reponse": 3,
+   "explication": "Date = date du jour en VBA. Contrôle vu en TP : While dateValue > Date."
+  },
+  {
+   "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub effacer_prime()\n  If MsgBox(\"Effacer la prime ?\", vbYesNo, \"Confirmation\") = vbYes Then\n    Range(\"J12\").ClearContents\n    MsgBox(\"La prime a été effacée !\")\n  End If\nEnd Sub",
+   "choix": [
+    "Invalide : ClearContents est interdit dans un If",
+    "Invalide : vbYes ne peut pas être comparé à MsgBox",
+    "Invalide : il manque un Else pour gérer le cas où l'utilisateur clique sur Non",
+    "Valide : il efface J12 seulement si l'utilisateur clique sur Oui"
+   ],
+   "reponse": 3,
+   "explication": "Même structure que l'exemple de la diapo (effacer_A1) : MsgBox(..., vbYesNo, ...) = vbYes."
+  },
+  {
+   "question": "Ce code est valide. Que se passe-t-il si l'utilisateur clique sur Non ?\nIf MsgBox(\"Effacer A1 ?\", vbYesNo, \"Confirmation\") Then\n  Range(\"A1\").ClearContents\nEnd If",
+   "choix": [
+    "Le message se ferme et la macro redemande",
+    "A1 est effacé quand même : la réponse n'est pas comparée à vbYes",
+    "A1 n'est pas effacé : Non rend la condition fausse",
+    "Une erreur s'affiche : il manque = vbYes"
+   ],
+   "reponse": 1,
+   "explication": "Oui et Non renvoient tous deux une valeur non nulle, donc la condition est toujours vraie. Il faut écrire = vbYes."
+  },
+  {
+   "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  a = InputBox(\"Nombre d'heures ?\")\n  If a > 60 Then\n    MsgBox(\"Plus de 60 heures\")\n  End If\nEnd Sub",
+   "choix": [
+    "Invalide : a doit être un Integer pour un If",
+    "Invalide : une variable ne se crée pas avec InputBox",
+    "Invalide : toute variable doit être déclarée avec Dim",
+    "Valide : a, non déclarée, est un Variant, le type par défaut"
+   ],
+   "reponse": 3,
+   "explication": "Diapo « les variables » : Variant = type par défaut si la variable n'est pas déclarée."
+  },
+  {
+   "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  Dim a As Integr\n  a = 35\nEnd Sub",
+   "choix": [
+    "Invalide : le type s'écrit avec le symbole %",
+    "Invalide : Dim doit être suivi de Variant",
+    "Invalide : le type Integr n'existe pas, c'est Integer",
+    "Valide : VBA corrige seul les fautes de type"
+   ],
+   "reponse": 2,
+   "explication": "Types possibles : Byte, Integer, Long, Currency, Single, Double, String, Date, Boolean, Object, Variant."
+  },
+  {
+   "question": "Ce code est-il valide ? Si non, quelle est la cause ?\nSub test()\n  Dim a As Integer\n  a = InputBox(\"Numéro du salarié ?\")\n  Range(\"J11\") = a\nEnd Sub",
+   "choix": [
+    "Invalide : on ne peut pas écrire a dans une cellule",
+    "Invalide : Range(\"J11\") exige l'instruction .Select",
+    "Invalide : InputBox ne peut pas alimenter une variable",
+    "Valide : la saisie est stockée dans a, puis écrite en J11"
+   ],
+   "reponse": 3,
+   "explication": "Extrait du TP : InputBox pour saisir le numéro, Range(\"J11\") = a pour l'écrire dans la feuille."
+  },
+  {
+   "question": "Ce code contient plusieurs erreurs. Lesquelles ?\nSub test()\n  Dim h As Integer\n  If h != 60 Then\n    MsgBox(\"Erreur)\n  End If\nEnd Sub",
+   "choix": [
+    "Dim doit être placé après le If",
+    "Il manque Then après la condition",
+    "L'opérateur != n'existe pas, il faut <>",
+    "Le guillemet fermant du message est oublié",
+    "Il manque End Sub à la fin du code"
+   ],
+   "reponse": [
+    "L'opérateur != n'existe pas, il faut <>",
+    "Le guillemet fermant du message est oublié"
+   ],
+   "explication": "Erreur 1 : != n'existe pas en VBA, « différent de » s'écrit <>. Erreur 2 : le texte du MsgBox n'est pas refermé. Then, End If et End Sub sont bien présents."
+  },
+  {
+   "question": "Ce code contient plusieurs erreurs. Lesquelles ?\nSub verif()\n  Dim a As Integer\n  a = 70\n  If a > 60\n    MsgBox(\"Trop d'heures\")\n  Else\n    MsgBox(\"Ok\")\nEnd Sub",
+   "choix": [
+    "Dim est mal placé avant le If",
+    "Else ne peut pas suivre un MsgBox",
+    "Il manque Then après la condition",
+    "Il manque End Sub à la fin",
+    "Il manque End If pour fermer le bloc"
+   ],
+   "reponse": [
+    "Il manque Then après la condition",
+    "Il manque End If pour fermer le bloc"
+   ],
+   "explication": "If [condition] Then … Else … End If : ici Then et End If sont oubliés. Else est bien placé et End Sub est présent."
+  },
+  {
+   "question": "Quelles instructions VBA sont valides ?",
+   "choix": [
+    "Range(\"C2\").Select",
+    "Range(A1:B8).Select",
+    "Sheets(\"Feuil3\").Select",
+    "Cells(10;4).Select",
+    "Sheets(Feuil3).Select",
+    "Cells(10,4).Select"
+   ],
+   "reponse": [
+    "Range(\"C2\").Select",
+    "Cells(10,4).Select",
+    "Sheets(\"Feuil3\").Select"
+   ],
+   "explication": "Les adresses et noms de feuille sont des textes entre guillemets, et les arguments de Cells se séparent par une virgule : Cells(ligne, colonne)."
+  },
+  {
+   "question": "Quelles conditions sont valides en VBA ?",
+   "choix": [
+    "a >= 60",
+    "a <> 60",
+    "a == 60",
+    "a <= 60",
+    "a != 60"
+   ],
+   "reponse": [
+    "a <> 60",
+    "a >= 60",
+    "a <= 60"
+   ],
+   "explication": "Comparaisons : =, <>, <, <=, >, >=. Les formes != et == n'existent pas en VBA."
+  },
+  {
+   "question": "Quel code permet de déclarer une variable h de type entier ?",
+   "choix": [
+    "Dim h = Integer",
+    "Dim h As Integer",
+    "Dim h Integer",
+    "Dim Integer h"
+   ],
+   "reponse": 1,
+   "explication": "Syntaxe : Dim nom As Type. Exemple de la diapo : Dim a as integer."
+  },
+  {
+   "question": "Quel code permet de stocker un montant en euros à décimale fixe dans une variable prix ?",
+   "choix": [
+    "Dim prix As String",
+    "Dim prix As Boolean",
+    "Dim prix As Currency",
+    "Dim prix As Byte"
+   ],
+   "reponse": 2,
+   "explication": "Currency = nombre à décimale fixe (symbole @). Byte = entier de 0 à 255, Boolean = vrai/faux, String = texte."
+  },
+  {
+   "question": "Quel code permet d'écrire la valeur 35 dans la cellule B2 ?",
+   "choix": [
+    "35 = Range(\"B2\")",
+    "Range(\"B2\") = 35",
+    "Range(\"B2\") == 35",
+    "Range(B2) = 35"
+   ],
+   "reponse": 1,
+   "explication": "Même principe que Range(\"J11\") = a dans le TP : adresse entre guillemets, puis =, puis la valeur."
+  },
+  {
+   "question": "Quel code permet de demander à l'utilisateur un nombre d'heures et le stocker dans h ?",
+   "choix": [
+    "h = InputBox(Nombre d'heures ?)",
+    "InputBox(\"Nombre d'heures ?\")",
+    "h = InputBox(\"Nombre d'heures ?\")",
+    "h = MsgBox(\"Nombre d'heures ?\")"
+   ],
+   "reponse": 2,
+   "explication": "InputBox demande une valeur, MsgBox informe seulement. La réponse se range dans la variable à gauche du signe =."
+  },
+  {
+   "question": "Quel code permet d'ouvrir une boîte de saisie avec le texte « Heures ? », le titre « Semaine 1 » et la valeur par défaut 35 ?",
+   "choix": [
+    "InputBox(\"Heures ?\" \"Semaine 1\" 35)",
+    "InputBox(Heures ?, Semaine 1, 35)",
+    "InputBox(\"Heures ?\", \"Semaine 1\", 35)",
+    "InputBox(\"Heures ?\";\"Semaine 1\";35)"
+   ],
+   "reponse": 2,
+   "explication": "Syntaxe : InputBox(\"Texte ?\", \"Titre\", \"Valeur par défaut\"), avec des virgules entre les arguments."
+  },
+  {
+   "question": "Quel code permet de poser la question « Continuer ? » avec les boutons Oui et Non et le titre « Confirmation » ?",
+   "choix": [
+    "MsgBox(\"Continuer ?\", vbYesNo, \"Confirmation\")",
+    "MsgBox(vbYesNo, \"Continuer ?\")",
+    "MsgBox(\"Continuer ?\", vbYesNo \"Confirmation\")",
+    "MsgBox(\"Continuer ?\", \"Confirmation\")"
+   ],
+   "reponse": 0,
+   "explication": "Syntaxe : MsgBox([TEXTE], [BOUTONS], [TITRE]). L'ordre est imposé."
+  },
+  {
+   "question": "Quel code permet de sélectionner la feuille « Primes » puis la cellule D4 ?",
+   "choix": [
+    "Sheets(Primes).Select\nRange(\"D4\").Select",
+    "Sheets(\"D4\").Select\nRange(\"Primes\").Select",
+    "Sheet(\"Primes\").Select\nRange(\"D4\").Select",
+    "Sheets(\"Primes\").Select\nRange(\"D4\").Select"
+   ],
+   "reponse": 3,
+   "explication": "Sheets(\"nom\").Select choisit la feuille, Range(\"adresse\").Select choisit la cellule : feuille d'abord, cellule ensuite."
+  },
+  {
+   "question": "Quel code permet de redemander h tant qu'il dépasse 60, avec un message d'erreur à chaque fois ?",
+   "choix": [
+    "While h > 60 Then\n  MsgBox(\"Trop d'heures\")\n  h = InputBox(\"Heures ?\")\nWend",
+    "While h > 60\n  MsgBox(\"Trop d'heures\")\n  h = InputBox(\"Heures ?\")\nEnd While",
+    "While h > 60\n  MsgBox(\"Trop d'heures\")\n  h = InputBox(\"Heures ?\")\nWend",
+    "If h > 60 Then\n  MsgBox(\"Trop d'heures\")\n  h = InputBox(\"Heures ?\")\nEnd If"
+   ],
+   "reponse": 2,
+   "explication": "While … Wend répète tant que la condition est vraie. Le If ne redemande qu'une fois, et While s'écrit sans Then ni End While."
+  },
+  {
+   "question": "Quel code permet d'avertir l'utilisateur une seule fois si la prime dépasse 500 €, sans l'empêcher de la garder ?",
+   "choix": [
+    "If prime > 500 Then\n  MsgBox(\"Prime trop élevée\")",
+    "If prime > 500\n  MsgBox(\"Prime trop élevée\")\nEnd If",
+    "If prime > 500 Then\n  MsgBox(\"Prime trop élevée\")\nEnd If",
+    "While prime > 500\n  MsgBox(\"Prime trop élevée\")\nWend"
+   ],
+   "reponse": 2,
+   "explication": "Mise en garde simple = If–Then. Un While sans nouvelle saisie boucle à l'infini, et il manque Then ou End If dans les autres."
+  },
+  {
+   "question": "Quel code permet d'interdire une valeur de h hors de 0 à 60 en la redemandant jusqu'à ce qu'elle soit correcte ?",
+   "choix": [
+    "While h < 0 Or h > 60\n  h = InputBox(\"Heures ?\")\nWend",
+    "If h < 0 Or h > 60 Then\n  h = InputBox(\"Heures ?\")\nEnd If",
+    "While h < 0 Or h > 60 Then\n  h = InputBox(\"Heures ?\")\nWend",
+    "While h < 0 And h > 60\n  h = InputBox(\"Heures ?\")\nWend"
+   ],
+   "reponse": 0,
+   "explication": "Hors de 0 à 60 = trop petit OU trop grand (Or). Avec And la condition n'est jamais vraie, et un If ne bloque pas."
+  },
+  {
+   "question": "Quel code permet de tester si h est compris entre 35 et 39 inclus ?",
+   "choix": [
+    "If h >= 35 Or h <= 39 Then",
+    "If h > 35 And h < 39 Then",
+    "If h >= 35 And <= 39 Then",
+    "If h >= 35 And h <= 39 Then"
+   ],
+   "reponse": 3,
+   "explication": "Les deux bornes doivent être vraies (And) et inclusives (>= et <=). Il faut répéter h dans chaque comparaison."
+  },
+  {
+   "question": "Quel code permet de redemander h s'il dépasse 60, et sinon afficher « Semaine validée » ?",
+   "choix": [
+    "If h > 60 Then\n  h = InputBox(\"Heures ?\")\nEnd If\nElse\n  MsgBox(\"Semaine validée\")",
+    "If h > 60 Then\n  h = InputBox(\"Heures ?\")\nElse\n  MsgBox(\"Semaine validée\")",
+    "If h > 60 Then\n  h = InputBox(\"Heures ?\")\nElse\n  MsgBox(\"Semaine validée\")\nEnd If",
+    "If h > 60 Then\n  MsgBox(\"Semaine validée\")\nElse\n  h = InputBox(\"Heures ?\")\nEnd If"
+   ],
+   "reponse": 2,
+   "explication": "Else se place entre Then et End If. Les instructions du Then s'exécutent si la condition est vraie, celles du Else si elle est fausse."
+  },
+  {
+   "question": "Quel code permet d'écrire une macro qui efface le contenu de la cellule B5 ?",
+   "choix": [
+    "Sub effacer_B5()\n  Range(\"B5\").ClearContents",
+    "Sub effacer B5()\n  Range(\"B5\").ClearContents\nEnd Sub",
+    "Sub effacer_B5()\n  Range(\"B5\").ClearContents\nEnd Sub",
+    "Sub effacer_B5()\n  Range(\"B5\").ClearContent\nEnd Sub"
+   ],
+   "reponse": 2,
+   "explication": "Modèle de la diapo : Sub nom() … End Sub, avec Range(\"…\").ClearContents (avec un s) à l'intérieur."
+  },
+  {
+   "question": "Quel code permet d'écrire une macro qui demande les heures et affiche « Plus de 60 heures » si h dépasse 60 ?",
+   "choix": [
+    "Sub controle()\n  Dim h As Integer\n  h = InputBox(\"Heures ?\")\n  If h > 60\n    MsgBox(\"Plus de 60 heures\")\n  End If\nEnd Sub",
+    "Sub controle()\n  Dim h As Integer\n  h = InputBox(\"Heures ?\")\n  If h > 60 Then\n    MsgBox(\"Plus de 60 heures\")\n  End If\nEnd Sub",
+    "Sub controle()\n  Dim h As Integer\n  h = InputBox(\"Heures ?\")\n  If h > 60 Then\n    MsgBox(\"Plus de 60 heures\")\nEnd Sub",
+    "Sub controle()\n  Dim h As Integer\n  InputBox(\"Heures ?\") = h\n  If h > 60 Then\n    MsgBox(\"Plus de 60 heures\")\n  End If\nEnd Sub"
+   ],
+   "reponse": 1,
+   "explication": "On enchaîne : Dim, InputBox, If … Then … End If, le tout encadré par Sub … End Sub. Chaque variante fausse oublie un élément ou inverse l'affectation."
+  },
+  {
+   "question": "Quel code permet de stocker la date du jour dans une variable d ?",
+   "choix": [
+    "Dim d As Date\nd = Today",
+    "Dim d As Date\nd = Date",
+    "Dim d As Date\nd = \"Date\"",
+    "Dim d As Date\nDate = d"
+   ],
+   "reponse": 1,
+   "explication": "En VBA, Date renvoie la date du jour. Today n'existe pas, et la variable à remplir se met à gauche du signe =."
+  },
+  {
+   "question": "Quels codes déclarent correctement une variable ?",
+   "choix": [
+    "Dim As Integer h",
+    "Dim prix As Currency",
+    "Dim h As Integer",
+    "Dim 2h As Integer",
+    "Dim nom As String",
+    "Dim h Integer"
+   ],
+   "reponse": [
+    "Dim h As Integer",
+    "Dim nom As String",
+    "Dim prix As Currency"
+   ],
+   "explication": "Syntaxe : Dim nom As Type, avec un nom qui commence par une lettre."
+  },
+  {
+   "question": "Quels codes écrivent 35 dans la cellule B2 ?",
+   "choix": [
+    "Cells(2,2) = 35",
+    "Range(\"B2\") == 35",
+    "Range(B2) = 35",
+    "Cells(B,2) = 35",
+    "Range(\"B2\") = 35"
+   ],
+   "reponse": [
+    "Range(\"B2\") = 35",
+    "Cells(2,2) = 35"
+   ],
+   "explication": "B2 = ligne 2, colonne 2, donc Cells(2,2). L'adresse de Range est un texte entre guillemets et == n'existe pas."
+  },
+  {
+   "question": "Quelle requête permet d'afficher toutes les colonnes de la table realisateurs ?",
+   "choix": [
+    "SELECT realisateurs FROM *",
+    "SELECT * realisateurs",
+    "FROM realisateurs SELECT *",
+    "SELECT * FROM realisateurs"
+   ],
+   "reponse": 3,
+   "explication": "SELECT = ce que l'on affiche (* = toutes les colonnes), FROM = la table. Le SELECT vient toujours en premier."
+  },
+  {
+   "question": "Quelle requête permet d'afficher uniquement les noms des films de la table films ?",
+   "choix": [
+    "SELECT nom_film FROM films",
+    "SELECT * FROM nom_film",
+    "SELECT nom_film WHERE films",
+    "SELECT films FROM nom_film"
+   ],
+   "reponse": 0,
+   "explication": "On met la colonne à afficher après SELECT et la table après FROM."
+  },
+  {
+   "question": "Quelle requête permet d'afficher les noms des films de genre 2 ?",
+   "choix": [
+    "SELECT nom_film FROM films WHERE id_genre = 2",
+    "SELECT id_genre FROM films WHERE nom_film = 2",
+    "SELECT nom_film FROM films id_genre = 2",
+    "SELECT nom_film WHERE id_genre = 2 FROM films"
+   ],
+   "reponse": 0,
+   "explication": "Ordre imposé : SELECT, FROM, WHERE. La condition filtre sur la colonne id_genre."
+  },
+  {
+   "question": "Quelle requête permet d'afficher les films de genre 1 sortis avant 2000 ?",
+   "choix": [
+    "SELECT nom_film FROM films WHERE id_genre = 1, annee < 2000",
+    "SELECT nom_film FROM films WHERE id_genre = 1 AND WHERE annee < 2000",
+    "SELECT nom_film FROM films WHERE id_genre = 1 AND annee < 2000",
+    "SELECT nom_film FROM films WHERE id_genre = 1 AND annee > 2000"
+   ],
+   "reponse": 2,
+   "explication": "La première condition suit WHERE, les suivantes s'ajoutent avec AND (pas de virgule, pas de second WHERE). « Avant » = <."
+  },
+  {
+   "question": "Cette requête SQL est-elle valide ? Si non, quelle est la cause ?\nSELECT nom_film\nWHERE id_genre = 4",
+   "choix": [
+    "Invalide : il manque ORDER BY pour trier",
+    "Invalide : il manque FROM pour indiquer la table",
+    "Invalide : WHERE ne peut pas suivre SELECT",
+    "Valide : la table est déduite de la colonne"
+   ],
+   "reponse": 1,
+   "explication": "Une requête contient toujours SELECT (quoi) et FROM (dans quelle table). WHERE et ORDER BY s'ajoutent ensuite."
+  },
+  {
+   "question": "Cette requête SQL est-elle valide ? Si non, quelle est la cause ?\nSELECT nom_film\nWHERE id_genre = 4\nFROM films",
+   "choix": [
+    "Valide : l'ordre des mots-clés est libre",
+    "Invalide : FROM doit se placer avant WHERE",
+    "Invalide : SELECT doit être écrit en dernier",
+    "Invalide : une requête ne peut pas contenir WHERE"
+   ],
+   "reponse": 1,
+   "explication": "Ordre du cours : SELECT, FROM, WHERE (puis AND), ORDER BY. Le SGBD est très strict sur la syntaxe."
+  },
+  {
+   "question": "Cette requête SQL est-elle valide ? Si non, quelle est la cause ?\nSELECT nom_film\nFROM films\nWHERE id_genre = 4, annee > 2010",
+   "choix": [
+    "Invalide : il manque ORDER BY pour trier",
+    "Valide : la virgule sépare deux conditions",
+    "Invalide : annee > 2010 n'est pas une condition",
+    "Invalide : les conditions s'enchaînent avec AND, pas avec une virgule"
+   ],
+   "reponse": 3,
+   "explication": "Première condition après WHERE, puis AND pour chaque condition supplémentaire."
+  },
+  {
+   "question": "Cette requête SQL est-elle valide ? Si non, quelle est la cause ?\nSELECT nom_film\nFROM films\nWHERE annee > 2010\nORDER BY nom_film",
+   "choix": [
+    "Valide : le tri ORDER BY vient en dernier",
+    "Invalide : il manque AND avant ORDER BY",
+    "Invalide : ORDER BY doit précéder WHERE",
+    "Invalide : ORDER BY est interdit avec WHERE"
+   ],
+   "reponse": 0,
+   "explication": "ORDER BY est facultatif et se place à la fin de la requête."
+  },
+  {
+   "question": "Quelle requête permet d'afficher les noms des acteurs d'un film nommé 'Inception' ?",
+   "choix": [
+    "SELECT nom_acteur\nFROM films, casting, acteurs\nWHERE films.id_film = casting.id_film\nAND casting.id_acteur = acteurs.id_acteur\nAND nom_film = 'Inception'",
+    "SELECT nom_acteur\nFROM films, acteurs\nWHERE films.id_film = acteurs.id_acteur\nAND nom_film = 'Inception'",
+    "SELECT nom_acteur\nFROM films, casting, acteurs\nWHERE films.id_film = casting.id_film\nAND nom_film = 'Inception'",
+    "SELECT nom_acteur\nFROM acteurs\nWHERE nom_film = 'Inception'"
+   ],
+   "reponse": 0,
+   "explication": "Relation N : N : il faut passer par la table de jonction casting, avec une jointure pour chaque lien (films – casting, casting – acteurs), puis le filtre sur le titre."
+  },
+  {
+   "question": "Quelle requête permet d'afficher les films réalisés par le réalisateur 'Nolan' ?",
+   "choix": [
+    "SELECT nom_film\nFROM films, realisateurs\nWHERE films.id_realisateur = realisateurs.id_realisateur\nAND nom_realisateur = Nolan",
+    "SELECT nom_film\nFROM films, realisateurs\nWHERE films.id_realisateur = realisateurs.id_realisateur\nAND nom_realisateur = 'Nolan'",
+    "SELECT nom_film\nFROM films\nWHERE films.id_realisateur = realisateurs.id_realisateur",
+    "SELECT nom_film\nFROM films, realisateurs\nWHERE nom_realisateur = 'Nolan'"
+   ],
+   "reponse": 1,
+   "explication": "Jointure (clé étrangère = clé primaire) + filtre. Sans jointure, on obtient toutes les combinaisons. Le texte cherché est entre apostrophes."
+  },
+  {
+   "question": "Un client passe plusieurs commandes, mais une commande appartient à un seul client. Où place-t-on id_client ?",
+   "choix": [
+    "Dans la table Commandes, comme clé étrangère",
+    "Dans la table Clients, comme clé étrangère",
+    "Dans une table de jonction Clients_Commandes",
+    "Dans les deux tables, comme clé primaire"
+   ],
+   "reponse": 0,
+   "explication": "Relation 1 : N : la clé primaire du côté 1 (Clients) devient clé étrangère du côté N (Commandes)."
+  },
+  {
+   "question": "La table Commandes contient id_commande, id_client et date. Que représente id_client dans cette table ?",
+   "choix": [
+    "Une table de jonction entre deux tables",
+    "Une clé étrangère : la clé primaire de la table Clients",
+    "Un champ qui doit rester vide",
+    "La clé primaire de la table Commandes"
+   ],
+   "reponse": 1,
+   "explication": "id_commande identifie la ligne (clé primaire). id_client est l'exportation de la clé primaire de Clients : c'est elle qui lie les deux tables."
+  },
+  {
+   "question": "Une table Films contient une colonne acteurs avec « Bruce Willis, Demi Moore ». Pourquoi est-ce une mauvaise conception ?",
+   "choix": [
+    "Il faut mettre le nom de l'acteur en clé primaire",
+    "Il faut fusionner Films et Acteurs en une table",
+    "Une colonne ne peut contenir que des nombres",
+    "Plusieurs acteurs par film et plusieurs films par acteur : il faut une table de jonction"
+   ],
+   "reponse": 3,
+   "explication": "Un film a plusieurs acteurs et un acteur plusieurs films : relation N : N, donc table Casting avec Id_film et Id_acteur."
+  },
+  {
+   "question": "Que renvoie cette requête ?\nSELECT * FROM acteurs WHERE nom = 'Willis'",
+   "choix": [
+    "Tous les acteurs, quel que soit leur nom",
+    "Toutes les colonnes des acteurs dont le nom est Willis",
+    "Le nombre d'acteurs nommés Willis",
+    "Uniquement la colonne nom des acteurs"
+   ],
+   "reponse": 1,
+   "explication": "* = toutes les colonnes, WHERE filtre les lignes dont nom vaut 'Willis'."
+  },
+  {
+   "question": "Laquelle de ces requêtes est mal écrite ?",
+   "choix": [
+    "SELECT nom_film FROM films ORDER BY nom_film",
+    "SELECT * FROM films",
+    "SELECT nom_film FROM films WHERE annee > 2010",
+    "SELECT nom_film\nFROM films\nORDER BY nom_film\nWHERE annee > 2010"
+   ],
+   "reponse": 3,
+   "explication": "ORDER BY se place après WHERE, jamais avant. Les trois autres respectent l'ordre SELECT, FROM, WHERE, ORDER BY."
+  },
+  {
+   "question": "Quelles requêtes sont valides ?",
+   "choix": [
+    "SELECT * FROM films",
+    "SELECT nom_film FROM films WHERE annee > 2010",
+    "FROM films SELECT *",
+    "SELECT nom_film FROM films ORDER BY nom_film",
+    "SELECT nom_film WHERE annee > 2010"
+   ],
+   "reponse": [
+    "SELECT * FROM films",
+    "SELECT nom_film FROM films WHERE annee > 2010",
+    "SELECT nom_film FROM films ORDER BY nom_film"
+   ],
+   "explication": "Il faut au minimum SELECT puis FROM, dans cet ordre. WHERE et ORDER BY s'ajoutent après."
+  },
+  {
+   "question": "Quelle requête permet de filtrer les films dont le genre est « horreur » ?",
+   "choix": [
+    "WHERE designation_genre = 'horreur'",
+    "WHERE designation_genre 'horreur'",
+    "WHERE designation_genre == 'horreur'",
+    "WHERE designation_genre = horreur"
+   ],
+   "reponse": 0,
+   "explication": "Un texte se met entre apostrophes, et la comparaison utilise un seul signe =."
+  },
+  {
+   "question": "Peut-on joindre deux tables dont les champs communs n'ont pas le même nom ?",
+   "choix": [
+    "Oui : mais seulement avec une table de jonction",
+    "Oui : la jointure se fait sur un champ commun, les noms ont peu d'importance",
+    "Non : les deux champs doivent porter le même nom",
+    "Non : seules les clés primaires peuvent être jointes"
+   ],
+   "reponse": 1,
+   "explication": "Selon le cours, une jointure se fait sur un champ commun entre deux tables et les noms de champs ont peu d'importance."
+  }
+ ]
 }
